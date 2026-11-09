@@ -600,7 +600,8 @@ export default function StudentDashboardComponent() {
     ? 0
     : Math.min(100, Math.round((selectedHistory.length / totalSteps) * 100));
 
-  // Lock logic: Academic Background -> Rapid Fire -> Detailed Assessment -> Chatbot -> Careers -> Roadmap
+  // Career matches unlock once the assessment and Rapid Fire profile are ready.
+  // The AI counsellor remains available for exploration, but does not gate access.
   const isAcademicCompleted = Boolean(
     userProfile?.academicCompleted ||
     (userProfile?.educationLevel && (userProfile?.schoolName || userProfile?.collegeName || userProfile?.age || userProfile?.academicStream || userProfile?.degree))
@@ -609,11 +610,10 @@ export default function StudentDashboardComponent() {
   const isAssessmentUnlocked = isAcademicCompleted && isRapidFireCompleted;
   const isAssessmentCompleted = stage === 'results' && selectedHistory.length >= QUESTIONS.length && Boolean(traitStats?.isStarted);
   const isChatbotCompleted = Boolean(chatbotSessionCompleted || userProfile?.chatbotCompleted);
-  // The user can ONLY access Careers AFTER the Chatbot consultation is completed!
-  const isCareersUnlocked = isAssessmentCompleted && isRapidFireCompleted && isChatbotCompleted;
+  const isCareersUnlocked = isAssessmentCompleted && isRapidFireCompleted;
   const isRoadmapUnlocked = Boolean(selectedCareer) && isCareersUnlocked;
 
-  // Handler to unlock Career Matches after Chatbot consultation
+  // Store counsellor signals and open Career Matches when explicitly requested.
   const handleUnlockCareerMatches = (chatData = {}) => {
     setChatbotSessionCompleted(true);
     if (chatData?.keywords) {
@@ -1082,10 +1082,10 @@ export default function StudentDashboardComponent() {
                 <div className="mt-0.5 flex items-center gap-1 text-[0.65rem] text-amber-300/90 font-medium bg-amber-500/10 border border-amber-500/20 px-2 py-0.5 rounded-md">
                   <Lock className="h-3 w-3 text-amber-400 shrink-0" />
                   <span className="truncate">
-                    {!isAssessmentCompleted
+                    {!isRapidFireCompleted
+                      ? 'Complete Rapid Fire to unlock'
+                      : !isAssessmentCompleted
                       ? 'Complete assessment to unlock'
-                      : !isChatbotCompleted
-                      ? 'Chat with Counsellor to unlock'
                       : 'Complete previous steps'}
                   </span>
                 </div>
@@ -2779,14 +2779,18 @@ export default function StudentDashboardComponent() {
                     Career Matches Locked
                   </h4>
                   <p className={`text-xs sm:text-sm mt-1.5 leading-relaxed ${isDark ? 'text-slate-400' : 'text-stone-600'}`}>
-                    {!isAssessmentCompleted
-                      ? 'Please complete your Detailed Assessment first to discover your traits and consult your AI Counsellor.'
-                      : 'Your assessment is complete! Please consult with your AI Counsellor chatbot to calibrate your discussion signals and unlock your matched pathways.'}
+                    {!isRapidFireCompleted
+                      ? 'Complete Rapid Fire first to unlock your matched pathways.'
+                      : 'Please complete your Detailed Assessment first to discover your traits and matched pathways.'}
                   </p>
                 </div>
                 <button
                   type="button"
                   onClick={() => {
+                    if (!isRapidFireCompleted) {
+                      window.location.href = '/rapid-fire';
+                      return;
+                    }
                     handleNavClick('assessment');
                     if (isAssessmentCompleted) {
                       setStage('results');
@@ -2795,7 +2799,7 @@ export default function StudentDashboardComponent() {
                   className="inline-flex items-center gap-2 px-6 py-3 rounded-full bg-gradient-to-r from-[#B8860B] to-[#D4A034] text-white font-mono text-xs font-bold shadow-md hover:scale-105 transition-all cursor-pointer"
                 >
                   <Sparkles className="h-4 w-4" />
-                  <span>{!isAssessmentCompleted ? 'Take Assessment' : 'Chat with AI Counsellor to Unlock'}</span>
+                  <span>{!isRapidFireCompleted ? 'Complete Rapid Fire' : 'Take Assessment'}</span>
                   <ArrowRight className="h-3.5 w-3.5" />
                 </button>
               </div>
