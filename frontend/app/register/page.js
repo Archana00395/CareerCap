@@ -510,16 +510,21 @@ function RegisterFormContent() {
                     <div className="relative flex-1">
                       <Phone className="absolute left-3.5 top-1/2 -translate-y-1/2 h-4 w-4 text-fog/50" />
                       <input
-                        type="tel"
-                        required
-                        value={phone}
-                        onChange={(e) => {
-                          setPhone(e.target.value);
-                          if (passError) setPassError('');
-                        }}
-                        placeholder="Phone Number"
-                        className="w-full rounded-xl border border-parchment/20 bg-ink/60 pl-10 pr-4 py-3 text-sm text-parchment placeholder-fog/30 focus:border-brass focus:outline-none focus:ring-1 focus:ring-brass transition-colors font-mono"
-                      />
+  type="tel"
+  required
+  value={phone}
+  maxLength={10}
+  minLength={10}
+  inputMode="numeric"
+  pattern="[0-9]{10}"
+  onChange={(e) => {
+    const digits = e.target.value.replace(/\D/g, '').slice(0, 10);
+    setPhone(digits);
+    if (passError) setPassError('');
+  }}
+  placeholder="10-digit Phone Number"
+  className="w-full rounded-xl border border-parchment/20 bg-ink/60 pl-10 pr-4 py-3 text-sm text-parchment placeholder-fog/30 focus:border-brass focus:outline-none focus:ring-1 focus:ring-brass transition-colors font-mono"
+/>
                     </div>
                   </div>
                 </div>
