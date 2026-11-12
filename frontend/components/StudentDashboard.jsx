@@ -501,12 +501,9 @@ export default function StudentDashboardComponent() {
   }, [answers, selectedHistory]);
 
   // Chatbot completion & discussion keywords state
-  const [chatbotSessionCompleted, setChatbotSessionCompleted] = useState(() => {
-    if (typeof window !== 'undefined') {
-      return localStorage.getItem('pathfinders_chatbot_completed') === 'true' || Boolean(userProfile?.chatbotCompleted);
-    }
-    return Boolean(userProfile?.chatbotCompleted);
-  });
+  const [chatbotSessionCompleted, setChatbotSessionCompleted] = useState(
+  () => Boolean(userProfile?.chatbotCompleted)
+);
   const [chatbotKeywords, setChatbotKeywords] = useState(() => userProfile?.chatbotKeywords || []);
 
   // All 12 careers synthesized across: Assessment (Holland Code), Rapid Fire (Cognitive Reflexes), and Chatbot
@@ -1184,26 +1181,26 @@ export default function StudentDashboardComponent() {
                     <span>Notifications</span>
                     <button onClick={() => setNotificationsOpen(false)} className="text-slate-400 hover:text-white">✕</button>
                   </div>
-                  {linkState?.status === 'pending' && (
-                    <div className="p-3 rounded-xl border border-[#D4A034]/60 bg-[#C5922E]/15 text-slate-100 space-y-2 text-xs font-mono">
+                  {linkState?.isSynthetic && linkState?.activeUser?.role === 'student' && linkState.requests?.filter((item) => item.status === 'pending').map((requestItem) => (
+                    <div key={requestItem.id} className="p-3 rounded-xl border border-[#D4A034]/60 bg-[#C5922E]/15 text-slate-100 space-y-2 text-xs font-mono">
                       <div className="flex items-center justify-between">
                         <span className="font-bold text-[#D4A034] flex items-center gap-1.5">
                           <HeartHandshake className="h-4 w-4 text-[#D4A034]" />
-                          Parent Link Request
+                          Synthetic Demo Link Request
                         </span>
                         <span className="text-[0.65rem] bg-[#D4A034]/20 border border-[#D4A034]/40 text-[#D4A034] px-1.5 py-0.5 rounded font-bold">
                           Pending
                         </span>
                       </div>
                       <p className="text-[0.72rem] text-white leading-snug font-body">
-                        <strong>{linkState?.parentName || 'Your parent'}</strong> wants to link as your parent.
+                        <strong>{requestItem.parentName || 'Your parent'}</strong> wants to link as your parent.
                       </p>
 
                       <div className="space-y-1 pt-1 border-t border-[#D4A034]/20 text-[0.7rem]">
                         <label className="block text-slate-300 font-semibold">Choose Sharing Level:</label>
                         <select
-                          value={linkState?.sharingLevel || 'summary_only'}
-                          onChange={(e) => linkService.updateSharingLevel(e.target.value)}
+                          value={requestItem.sharingLevel || 'summary_only'}
+                          onChange={(e) => linkService.updateSharingLevel(e.target.value, requestItem.id).catch((error) => showToast(error.message))}
                           className="w-full rounded bg-slate-950 border border-slate-700 p-1 text-[#D4A034] font-mono text-[0.7rem] font-bold"
                         >
                           <option value="summary_only">Summary only (Default)</option>
@@ -1218,7 +1215,12 @@ export default function StudentDashboardComponent() {
                         <button
                           type="button"
                           onClick={async () => {
-                            await linkService.approveLinkRequest(linkState?.sharingLevel || 'summary_only');
+                            try {
+                              await linkService.approveLinkRequest(requestItem.sharingLevel || 'summary_only', requestItem.id);
+                            } catch (error) {
+                              showToast(error.message);
+                              return;
+                            }
                             showToast('🎉 Parent link approved!');
                           }}
                           className="flex-1 py-1.5 rounded-lg bg-emerald-600 hover:bg-emerald-500 text-white font-bold text-[0.72rem] text-center cursor-pointer shadow-xs"
@@ -1228,7 +1230,12 @@ export default function StudentDashboardComponent() {
                         <button
                           type="button"
                           onClick={async () => {
-                            await linkService.declineLinkRequest();
+                            try {
+                              await linkService.declineLinkRequest(requestItem.id);
+                            } catch (error) {
+                              showToast(error.message);
+                              return;
+                            }
                             showToast('ℹ️ Parent link request declined.');
                           }}
                           className="py-1.5 px-3 rounded-lg bg-slate-800 border border-slate-700 text-slate-300 hover:bg-slate-700 text-[0.72rem] text-center cursor-pointer"
@@ -1249,7 +1256,7 @@ export default function StudentDashboardComponent() {
                         Settings → Privacy &amp; Sharing
                       </button>
                     </div>
-                  )}
+                  ))}
 
                   <div className="p-2 rounded bg-slate-900/80 text-slate-300 space-y-0.5 text-[0.72rem]">
                     <span className="font-bold text-white block">Assessment Started</span>
@@ -2808,7 +2815,7 @@ export default function StudentDashboardComponent() {
               </div>
             ) : (
               <div className="grid grid-cols-1 md:grid-cols-3 gap-6">
-                {allScoredCareers.map((career) => (
+                {recommendedCareers.map((career) => (
                   <div key={career.title} className={`border rounded-3xl p-6 shadow-sm flex flex-col justify-between transition-colors ${
                     isDark ? 'bg-[#101B2E] border-slate-700/80 text-white hover:border-[#D4A034]' : 'bg-white border-[#E6DCC8] text-[#1C2536] hover:border-[#B8860B]'
                   }`}>

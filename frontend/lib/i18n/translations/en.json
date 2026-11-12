@@ -1,4 +1,4 @@
-﻿{
+{
   "_meta": {
     "language": "en",
     "name": "English",
@@ -47,25 +47,25 @@
     "titlePart1": "Where",
     "titleHighlight": "dreams",
     "titlePart2": "meet direction.",
-    "description": "PathFinders reads your academics, interests, and personality, then talks it through with you â€” so the career path you choose is actually yours.",
+    "description": "PathFinders reads your academics, interests, and personality, then talks it through with you — so the career path you choose is actually yours.",
     "ctaPrimary": "Begin the ascent",
     "ctaSecondary": "See the map",
-    "badgeEst": "EST. 2026 â„– 001"
+    "badgeEst": "EST. 2026 № 001"
   },
   "waypoints": {
     "eyebrow": "The route",
     "title": "Four waypoints from confusion to clarity.",
     "subtitle": "No generic quiz. PathFinders builds a picture of you camp by camp, checking its understanding with you at every stop.",
-    "wp1Elev": "WAYPOINT 01 â€” START",
+    "wp1Elev": "WAYPOINT 01 — START",
     "wp1Title": "Tell us about you",
-    "wp1Body": "Academic record, personal background, and where you're starting from â€” the map's first pin.",
-    "wp2Elev": "WAYPOINT 02 â€” ASCENT",
+    "wp1Body": "Academic record, personal background, and where you're starting from — the map's first pin.",
+    "wp2Elev": "WAYPOINT 02 — ASCENT",
     "wp2Title": "Explore your fit",
     "wp2Body": "Interest and personality assessments surface what actually pulls at your attention, not just what you're good at.",
-    "wp3Elev": "WAYPOINT 03 â€” RIDGE",
+    "wp3Elev": "WAYPOINT 03 — RIDGE",
     "wp3Title": "Talk it through",
-    "wp3Body": "An AI conversation digs into your goals and doubts the way a good mentor would â€” patiently, and in your words.",
-    "wp4Elev": "WAYPOINT 04 â€” SUMMIT",
+    "wp3Body": "An AI conversation digs into your goals and doubts the way a good mentor would — patiently, and in your words.",
+    "wp4Elev": "WAYPOINT 04 — SUMMIT",
     "wp4Title": "Get your direction",
     "wp4Body": "A shortlist of career paths, matched and ranked, with the reasoning behind every one made visible to you."
   },
@@ -75,7 +75,7 @@
     "feat1Title": "Whole-profile matching",
     "feat1Body": "Academics, interests, personality, and goals are weighed together, not scored in separate silos.",
     "feat2Title": "Living AI conversations",
-    "feat2Body": "Ask questions, push back, change your mind â€” the guidance adapts in real time as you talk.",
+    "feat2Body": "Ask questions, push back, change your mind — the guidance adapts in real time as you talk.",
     "feat3Title": "Transparent reasoning",
     "feat3Body": "Every recommendation comes with the \"why\" behind it, so you can trust it or challenge it.",
     "feat4Title": "A plan, not just a title",
@@ -115,7 +115,7 @@
   },
   "postcard": {
     "quote": "I didn't need another quiz that called me an 'ENFP creative type.' I needed something to ask why I actually kept opening those biology tabs at 1am.",
-    "author": "â€” A PathFinders student, three months before choosing her major"
+    "author": "— A PathFinders student, three months before choosing her major"
   },
   "trailhead": {
     "badge": "Start Your Trail Today",
@@ -136,7 +136,7 @@
     "linkContact": "Contact",
     "linkPrivacy": "Privacy",
     "linkTerms": "Terms",
-    "copyright": "Â© 2026 PathFinders. Where dreams meet direction.",
+    "copyright": "© 2026 PathFinders. Where dreams meet direction.",
     "tagline": "Made for students and professionals everywhere.",
     "languageLabel": "Choose Language"
   },
@@ -171,7 +171,7 @@
   "studentDashboard": {
     "title": "Student Expedition Dashboard",
     "tagline": "Discover your career direction through personalized insights",
-    "activeWaypoint": "WAYPOINT 02 â€” EXPLORE YOUR FIT",
+    "activeWaypoint": "WAYPOINT 02 — EXPLORE YOUR FIT",
     "overviewTab": "Overview & Stats",
     "assessmentTab": "Fit Assessment",
     "topMatchesTab": "Top Career Matches",
@@ -304,4 +304,3 @@
     "exploreAllCareers": "Explore all careers"
   }
 }
-

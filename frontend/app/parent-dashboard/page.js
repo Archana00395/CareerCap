@@ -685,6 +685,33 @@ export default function ParentDashboardPage() {
             </div>
           )}
 
+          {linkState.isSynthetic && linkState.requests?.length > 0 && (
+            <div className="rounded-xl border border-sky-400/25 bg-sky-950/20 p-3 space-y-2">
+              <div className="flex items-center justify-between gap-2">
+                <span className="text-[0.65rem] font-mono font-bold uppercase tracking-wider text-sky-200">Synthetic demo links</span>
+                <span className="text-[0.58rem] font-mono text-sky-200/70">LOCAL ONLY</span>
+              </div>
+              {linkState.requests.map((requestItem) => (
+                <div key={requestItem.id} className="flex items-center gap-2 border-t border-sky-200/10 pt-2 text-[0.68rem]">
+                  <span className="min-w-0 flex-1 truncate text-parchment" title={requestItem.studentEmail}>
+                    <span className="block truncate">{requestItem.studentProfile?.fullName || requestItem.studentEmail}</span>
+                    <span className="block truncate text-[0.58rem] text-fog/55">
+                      {requestItem.status === 'accepted'
+                        ? [requestItem.studentProfile?.grade, requestItem.studentProfile?.streamCode].filter(Boolean).join(' • ') || requestItem.studentEmail
+                        : requestItem.studentEmail}
+                    </span>
+                  </span>
+                  <span className={`shrink-0 rounded-full border px-1.5 py-0.5 font-mono text-[0.58rem] uppercase ${
+                    requestItem.status === 'accepted' ? 'border-emerald-400/30 text-emerald-300'
+                      : requestItem.status === 'pending' ? 'border-amber-400/30 text-amber-300'
+                        : requestItem.status === 'declined' ? 'border-rose-400/30 text-rose-300'
+                          : 'border-slate-400/30 text-slate-300'
+                  }`}>{requestItem.status}</span>
+                </div>
+              ))}
+            </div>
+          )}
+
           {/* Trigger 1: Unified Sidebar Link Button */}
           <button
             type="button"
@@ -715,6 +742,9 @@ export default function ParentDashboardPage() {
             <div>
               <div className="flex flex-wrap items-center gap-2 text-xs font-mono uppercase tracking-widest text-[#B8860B] mb-2 font-bold">
                 <HeartHandshake className="h-4 w-4 text-[#B8860B]" /> Official Parent Guidance Portal
+                {linkState.isSynthetic && (
+                  <span className="text-[0.62rem] bg-sky-100 text-sky-900 border border-sky-300 px-2 py-0.5 rounded-full font-bold">SYNTHETIC DEMO</span>
+                )}
                 {linkState.status !== 'linked' && (
                   <span className="text-[0.68rem] bg-amber-200/80 text-amber-900 border border-amber-300 px-2 py-0.5 rounded-full font-bold lowercase">
                     {linkState.status === 'pending' ? 'link request pending' : 'standalone mode (no child account)'}

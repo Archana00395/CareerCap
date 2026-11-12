@@ -26,7 +26,6 @@ export default function LinkChildModal({ isOpen, onClose, onNotification }) {
   const [emailInput, setEmailInput] = useState('');
   const [copied, setCopied] = useState(false);
   const [isSubmitting, setIsSubmitting] = useState(false);
-  const [confirmationShown, setConfirmationShown] = useState(false);
 
   const modalRef = useRef(null);
 
@@ -94,7 +93,8 @@ export default function LinkChildModal({ isOpen, onClose, onNotification }) {
     setIsSubmitting(true);
     try {
       await linkService.createLinkRequestByEmail(emailInput.trim());
-      setConfirmationShown(true);
+      setEmailInput('');
+      onNotification?.('Synthetic demo link request saved. The matching student can review it in their notifications.');
     } catch (error) {
       onNotification?.(error.message);
     } finally {
@@ -103,17 +103,6 @@ export default function LinkChildModal({ isOpen, onClose, onNotification }) {
   };
 
   // Handle Option 2: Generate Invite Link
-  const handleGenerateInvite = async () => {
-    setIsSubmitting(true);
-    try {
-      await linkService.createInviteLink();
-    } catch (error) {
-      onNotification?.(error.message);
-    } finally {
-      setIsSubmitting(false);
-    }
-  };
-
   // Copy Invite Link to Clipboard
   const handleCopyLink = () => {
     if (!linkState.inviteUrl) return;
@@ -128,28 +117,35 @@ export default function LinkChildModal({ isOpen, onClose, onNotification }) {
   // Handle Cancel Request
   const handleCancelRequest = async () => {
     setIsSubmitting(true);
-    await linkService.cancelLinkRequest();
-    setIsSubmitting(false);
-    setConfirmationShown(false);
-    if (onNotification) {
-      onNotification('Cancelled pending link request.');
+    try {
+      await linkService.cancelLinkRequest(linkState.focusedRequestId);
+      onNotification?.('Cancelled pending link request.');
+    } catch (error) {
+      onNotification?.(error.message);
+    } finally {
+      setIsSubmitting(false);
     }
   };
 
   // Handle Resend Request
   const handleResendRequest = async () => {
     setIsSubmitting(true);
-    await linkService.resendLinkRequest();
-    setIsSubmitting(false);
-    if (onNotification) {
-      onNotification('ðŸ”„ Link request notification resent to your child.');
+    try {
+      await linkService.resendLinkRequest(linkState.focusedRequestId);
+      onNotification?.('This demo request is visible in the matching student account notifications.');
+    } catch (error) {
+      onNotification?.(error.message);
+    } finally {
+      setIsSubmitting(false);
     }
   };
 
   const handleUnlink = async () => {
-    await linkService.unlinkChild();
-    if (onNotification) {
-      onNotification('Child account unlinked. Operating in Standalone Parent Mode.');
+    try {
+      await linkService.unlinkChild(linkState.focusedRequestId);
+      onNotification?.('Synthetic demo connection removed.');
+    } catch (error) {
+      onNotification?.(error.message);
     }
   };
 
@@ -203,10 +199,55 @@ export default function LinkChildModal({ isOpen, onClose, onNotification }) {
             </p>
           </div>
 
+          {!linkState.isSynthetic && (
+            <div className="rounded-xl border border-slate-400/20 bg-slate-900/60 p-3 text-xs text-fog/75">
+              Synthetic demo connections are available only in the development demo environment. Real account linking remains on the Supabase integration path.
+            </div>
+          )}
+
+          {linkState.isSynthetic && linkState.activeUser?.role === 'parent' && (
+            <div className="space-y-3 rounded-xl border border-sky-400/25 bg-sky-950/20 p-4">
+              <div className="flex items-center justify-between gap-2">
+                <h3 className="text-xs font-mono font-bold uppercase tracking-wider text-sky-200">Synthetic demo connections</h3>
+                <span className="rounded-full border border-sky-300/30 px-2 py-0.5 text-[0.62rem] font-mono text-sky-200">LOCAL ONLY</span>
+              </div>
+              {linkState.requests?.length ? (
+                <div className="space-y-2">
+                  {linkState.requests.map((item) => (
+                    <div key={item.id} className="flex items-center gap-2 rounded-lg border border-white/10 bg-[#141A26] p-2.5 text-xs">
+                      <div className="min-w-0 flex-1">
+                        <span className="block truncate font-semibold text-[#F3EAD3]">{item.studentProfile?.fullName || item.studentEmail}</span>
+                        <span className="block truncate text-[0.66rem] font-mono text-fog/65">{item.studentEmail}</span>
+                      </div>
+                      <span className={`shrink-0 rounded-full border px-2 py-0.5 text-[0.62rem] font-mono font-bold ${
+                        item.status === 'accepted' ? 'border-emerald-400/30 bg-emerald-500/10 text-emerald-300'
+                          : item.status === 'pending' ? 'border-amber-400/30 bg-amber-500/10 text-amber-200'
+                            : item.status === 'declined' ? 'border-rose-400/30 bg-rose-500/10 text-rose-200'
+                              : 'border-slate-400/30 bg-slate-500/10 text-slate-300'
+                      }`}>{item.status}</span>
+                      {item.status === 'pending' && (
+                        <button type="button" onClick={async () => {
+                          try { await linkService.cancelLinkRequest(item.id); onNotification?.('Cancelled pending link request.'); }
+                          catch (error) { onNotification?.(error.message); }
+                        }} className="shrink-0 text-[0.65rem] text-rose-300 underline">Cancel</button>
+                      )}
+                      {item.status === 'accepted' && (
+                        <button type="button" onClick={async () => {
+                          try { await linkService.unlinkChild(item.id); onNotification?.('Synthetic demo connection removed.'); }
+                          catch (error) { onNotification?.(error.message); }
+                        }} className="shrink-0 text-[0.65rem] text-rose-300 underline">Unlink</button>
+                      )}
+                    </div>
+                  ))}
+                </div>
+              ) : <p className="text-xs text-fog/70">No synthetic student requests yet.</p>}
+            </div>
+          )}
+
           {/* ======================================================== */}
           {/* STATE 1: NOT LINKED (Select Option A or B) */}
           {/* ======================================================== */}
-          {linkState.status === 'not_linked' && (
+          {linkState.isSynthetic && linkState.activeUser?.role === 'parent' && (
             <div className="space-y-5">
               {/* Option Selector Tabs */}
               <div className="grid grid-cols-2 gap-2 bg-[#141A26] p-1.5 rounded-xl border border-[#F3EAD3]/15 text-xs font-mono">
@@ -223,10 +264,7 @@ export default function LinkChildModal({ isOpen, onClose, onNotification }) {
                 </button>
                 <button
                   type="button"
-                  onClick={() => {
-                    setActiveTab('new');
-                    if (!linkState.inviteUrl) handleGenerateInvite();
-                  }}
+                  onClick={() => setActiveTab('new')}
                   className={`py-2.5 px-3 rounded-lg font-bold transition-all text-center cursor-pointer ${
                     activeTab === 'new'
                       ? 'bg-[#B8860B] text-[#18202F] shadow-sm'
@@ -283,44 +321,8 @@ export default function LinkChildModal({ isOpen, onClose, onNotification }) {
               {activeTab === 'new' && (
                 <div className="space-y-4">
                   <p className="text-xs text-fog/80 leading-relaxed font-body">
-                    Generate a personalized 7-day invite link for your child. When they register using this link, a parent connection request will be created automatically.
+                    Demo requests can only target an existing synthetic student account. Ask the student to create a demo account first, then use the email they registered with.
                   </p>
-
-                  {linkState.inviteUrl ? (
-                    <div className="space-y-3">
-                      <label className="block text-[0.7rem] font-mono uppercase tracking-wider text-fog/70">
-                        7-Day Student Invite URL
-                      </label>
-                      <div className="flex items-center gap-2 bg-[#141A26] border border-[#B8860B]/40 p-2.5 rounded-xl font-mono text-xs">
-                        <span className="flex-1 truncate text-[#F3EAD3] text-[0.75rem]">
-                          {linkState.inviteUrl}
-                        </span>
-                        <button
-                          type="button"
-                          onClick={handleCopyLink}
-                          className="px-3 py-1.5 rounded-lg bg-[#B8860B] text-[#18202F] hover:bg-[#D9A548] font-bold text-xs flex items-center gap-1.5 shrink-0 transition-all cursor-pointer"
-                        >
-                          {copied ? <Check className="h-3.5 w-3.5 text-[#18202F]" /> : <Copy className="h-3.5 w-3.5" />}
-                          <span>{copied ? 'Copied!' : 'Copy Link'}</span>
-                        </button>
-                      </div>
-
-                      <div className="text-[0.68rem] font-mono text-emerald-400 bg-emerald-500/10 border border-emerald-500/20 p-2 rounded-lg flex items-center gap-1.5">
-                        <Clock className="h-3.5 w-3.5 text-emerald-400" />
-                        <span>Valid for 7 days. Automatic connection created on signup.</span>
-                      </div>
-                    </div>
-                  ) : (
-                    <button
-                      type="button"
-                      onClick={handleGenerateInvite}
-                      disabled={isSubmitting}
-                      className="w-full py-3 rounded-xl bg-[#B8860B] text-[#18202F] hover:bg-[#D9A548] text-xs font-mono font-bold shadow-md cursor-pointer flex items-center justify-center gap-2"
-                    >
-                      <Sparkles className="h-4 w-4" />
-                      <span>Generate 7-Day Student Invite Link</span>
-                    </button>
-                  )}
 
                   <div className="flex justify-end gap-3 pt-2">
                     <button
