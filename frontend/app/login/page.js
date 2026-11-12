@@ -9,6 +9,7 @@ import GrainOverlay from '@/components/GrainOverlay';
 
 import { useLanguage } from '@/lib/i18n/LanguageContext';
 import LanguageSwitcher from '@/components/LanguageSwitcher';
+import { localizeErrorMessage } from '@/lib/i18n/errorMessages';
 import { useAuth } from '@/components/AuthContext';
 import { signInWithPassword } from '@/lib/auth/session-client';
 import { getLoginDestination } from '@/lib/auth/navigation';
@@ -141,7 +142,7 @@ export default function LoginPage() {
             ) : (
               <form onSubmit={handleSubmit} className="space-y-5">
                 {notice && <p role="status" className="rounded-lg border border-amber-400/30 bg-amber-500/10 px-3 py-2 text-sm text-amber-100">{notice}</p>}
-                {error && <p role="alert" className="rounded-lg border border-red-400/30 bg-red-500/10 px-3 py-2 text-sm text-red-200">{error}</p>}
+                {error && <p role="alert" className="rounded-lg border border-red-400/30 bg-red-500/10 px-3 py-2 text-sm text-red-200">{localizeErrorMessage(error, t)}</p>}
                 <div>
                   <label className="block text-xs font-mono uppercase tracking-wider text-fog/75 mb-2">
                     {t('auth.emailLabel', {}, 'Email Address')}

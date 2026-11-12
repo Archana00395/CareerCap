@@ -31,6 +31,7 @@ import { userProfileService } from '@/lib/userProfileService';
 import { getRoleHome } from '@/lib/auth/navigation';
 import LanguageSwitcher from '@/components/LanguageSwitcher';
 import { useLanguage } from '@/lib/i18n/LanguageContext';
+import { localizeErrorMessage } from '@/lib/i18n/errorMessages';
 
 const ROLES = [
   { id: 'student', title: 'Student', desc: 'High school, college, or recent grad', icon: GraduationCap },
@@ -298,7 +299,7 @@ function RegisterFormContent() {
               >
                 {isResending ? 'Sending…' : 'Resend verification email'}
               </button>
-              {passError && <p role="alert" className="mt-4 text-sm text-red-300">{passError}</p>}
+              {passError && <p role="alert" className="mt-4 text-sm text-red-300">{localizeErrorMessage(passError, t)}</p>}
               {transitMessage.includes('new verification') && <p role="status" className="mt-3 text-sm text-emerald-300">{transitMessage}</p>}
             </div>
           ) : (
@@ -306,17 +307,17 @@ function RegisterFormContent() {
             <div className="space-y-5">
               <div className="text-center sm:text-left mb-4">
                 <h2 className="font-display text-xl sm:text-2xl font-semibold text-parchment">
-                  Account Info &amp; Role Selection
+                  {t('auth.registerTitle', {}, 'Begin Your Journey')}
                 </h2>
                 <p className="text-xs text-fog/60">
-                  Set up your secure credentials to begin your PathFinders journey.
+                  {t('auth.registerSubtitle', {}, 'Set up your personalized profile camp by camp')}
                 </p>
               </div>
 
               {/* Role Selector */}
               <div>
                 <label className="block text-xs font-mono uppercase tracking-wider text-fog/75 mb-2 font-semibold">
-                  I am registering as a *
+                  {t('auth.roleLabel', {}, 'Select Your Role')} *
                 </label>
                 <div className="grid grid-cols-1 sm:grid-cols-3 gap-3">
                   {ROLES.map((r) => {
@@ -335,7 +336,7 @@ function RegisterFormContent() {
                       >
                         <Icon className={`h-5 w-5 mb-2 ${isSel ? 'text-brass-bright' : 'text-fog/60'}`} />
                         <div>
-                          <div className={`font-semibold text-xs ${isSel ? 'text-parchment' : 'text-fog'}`}>{r.title}</div>
+                          <div className={`font-semibold text-xs ${isSel ? 'text-parchment' : 'text-fog'}`}>{t(r.id === 'student' ? 'auth.studentRole' : r.id === 'parent' ? 'auth.parentRole' : 'auth.switcherRole', {}, r.title)}</div>
                           <div className="text-[0.68rem] text-fog/50 leading-tight mt-0.5">{r.desc}</div>
                         </div>
                       </button>
@@ -352,7 +353,7 @@ function RegisterFormContent() {
                   className="p-3.5 rounded-xl border border-red-500/40 bg-red-500/10 text-red-300 text-xs font-mono flex items-start gap-2"
                 >
                   <AlertCircle className="h-4 w-4 text-red-400 shrink-0 mt-0.5" />
-                  <span>{passError}</span>
+                  <span>{localizeErrorMessage(passError, t)}</span>
                 </motion.div>
               )}
 
@@ -484,7 +485,7 @@ function RegisterFormContent() {
               <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
                 <div>
                   <label className="block text-xs font-mono uppercase tracking-wider text-fog/75 mb-1.5 font-semibold">
-                    Email Address *
+                    {t('auth.emailLabel', {}, 'Email Address')} *
                   </label>
                   <div className="relative">
                     <Mail className="absolute left-3.5 top-1/2 -translate-y-1/2 h-4 w-4 text-fog/50" />
@@ -503,7 +504,7 @@ function RegisterFormContent() {
                 </div>
                 <div>
                   <label className="block text-xs font-mono uppercase tracking-wider text-fog/75 mb-1.5 font-semibold">
-                    Contact / Phone Number *
+                    {t('auth.phoneLabel', {}, 'Mobile Phone')} *
                   </label>
                   <div className="flex items-center gap-2">
                     <CountryCodeSelect value={countryCode} onChange={setCountryCode} />
@@ -534,7 +535,7 @@ function RegisterFormContent() {
               <div className="space-y-4">
                 <div>
                   <label className="block text-xs font-mono uppercase tracking-wider text-fog/75 mb-1.5 font-semibold">
-                    Create Password *
+                    {t('auth.passwordLabel', {}, 'Password')} *
                   </label>
                   <div className="relative">
                     <Lock className="absolute left-3.5 top-1/2 -translate-y-1/2 h-4 w-4 text-fog/50" />
@@ -546,7 +547,7 @@ function RegisterFormContent() {
                         setPassword(e.target.value);
                         if (passError) setPassError('');
                       }}
-                      placeholder="Create Password"
+                      placeholder={t('auth.passwordLabel', {}, 'Create Password')}
                       className="w-full rounded-xl border border-parchment/20 bg-ink/60 pl-10 pr-10 py-3 text-sm text-parchment placeholder-fog/30 focus:border-brass focus:outline-none"
                     />
                     <button
@@ -635,7 +636,7 @@ function RegisterFormContent() {
                     </>
                   ) : (
                     <>
-                      <span>Continue Route</span>
+                      <span>{t('auth.continueBtn', {}, 'Continue')}</span>
                       <ArrowRight className="h-4 w-4" />
                     </>
                   )}

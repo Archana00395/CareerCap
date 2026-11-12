@@ -4,10 +4,13 @@ import { useState } from 'react';
 import { useRouter } from 'next/navigation';
 import { LogOut } from 'lucide-react';
 import { useAuth } from '@/components/AuthContext';
+import { useLanguage } from '@/lib/i18n/LanguageContext';
+import { localizeErrorMessage } from '@/lib/i18n/errorMessages';
 
 export default function LogoutButton({ className = '', onLoggedOut }) {
   const router = useRouter();
   const { logout } = useAuth();
+  const { t } = useLanguage();
   const [error, setError] = useState('');
   const [loading, setLoading] = useState(false);
 
@@ -31,7 +34,7 @@ export default function LogoutButton({ className = '', onLoggedOut }) {
         <LogOut className="h-4 w-4" />
         <span>{loading ? 'Signing out…' : 'Log out'}</span>
       </button>
-      {error && <p role="alert" className="mt-2 text-xs text-red-300">{error}</p>}
+      {error && <p role="alert" className="mt-2 text-xs text-red-300">{localizeErrorMessage(error, t)}</p>}
     </>
   );
 }

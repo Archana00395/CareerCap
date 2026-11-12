@@ -32,6 +32,7 @@ import {
   Award
 } from 'lucide-react';
 import { useLanguage } from '@/lib/i18n/LanguageContext';
+import { localizeErrorMessage } from '@/lib/i18n/errorMessages';
 
 // Holland Trait plain-word descriptions
 const TRAIT_DESCRIPTIONS = {
@@ -1046,7 +1047,7 @@ export default function ResultsChatbot({
         {/* Error notification banner */}
         {errorState && (
           <div className="rounded-xl border border-rose-500/40 bg-rose-500/10 p-3 text-xs text-rose-300 flex items-center justify-between gap-2">
-            <span>{errorState}</span>
+            <span>{localizeErrorMessage(errorState, t)}</span>
             <button
               type="button"
               onClick={() => handleSendMessage(inputText || 'Can you review my results again?')}

@@ -1,15 +1,20 @@
+
 'use client';
 
 import { useState } from 'react';
 import { useRouter } from 'next/navigation';
 import Link from 'next/link';
 import { motion, AnimatePresence } from 'framer-motion';
-import { Compass, Mail, Lock, Eye, EyeOff, ArrowRight, CheckCircle2, ShieldCheck, Sparkles, X } from 'lucide-react';
+import {
+  Compass, Mail, Lock, Eye, EyeOff, ArrowRight,
+  CheckCircle2, Sparkles, X
+} from 'lucide-react';
 import GrainOverlay from '@/components/GrainOverlay';
 import { useRegister } from '@/components/RegisterContext';
 import { useAuth } from '@/components/AuthContext';
 import { useLanguage } from '@/lib/i18n/LanguageContext';
 import LanguageSwitcher from '@/components/LanguageSwitcher';
+import { localizeErrorMessage } from '@/lib/i18n/errorMessages';
 import { signInWithPassword } from '@/lib/auth/session-client';
 import { getLoginDestination } from '@/lib/auth/navigation';
 
@@ -18,6 +23,7 @@ export default function LoginDrawer() {
   const { isLoginOpen, closeLogin, switchToRegister } = useRegister();
   const { setAuthenticatedUser } = useAuth();
   const { t } = useLanguage();
+
   const [showPassword, setShowPassword] = useState(false);
   const [email, setEmail] = useState('');
   const [password, setPassword] = useState('');
@@ -31,14 +37,18 @@ export default function LoginDrawer() {
     e.preventDefault();
     setLoading(true);
     setError('');
+
     try {
       const profile = await signInWithPassword(email, password, rememberMe);
       setAuthenticatedUser(profile);
+
       const next = new URLSearchParams(window.location.search).get('next');
       const redirectTo = getLoginDestination(profile, next);
+
       setDestination(redirectTo);
       setSubmitted(true);
       setLoading(false);
+
       setTimeout(() => {
         closeLogin();
         router.replace(redirectTo);
@@ -73,7 +83,10 @@ export default function LoginDrawer() {
 
           {/* Top Bar Header */}
           <header className="relative z-50 mx-auto w-full max-w-[1180px] px-6 py-6 flex items-center justify-between">
-            <button onClick={closeLogin} className="flex items-center gap-2.5 font-display text-[1.22rem] font-semibold text-parchment group cursor-pointer">
+            <button
+              onClick={closeLogin}
+              className="flex items-center gap-2.5 font-display text-[1.22rem] font-semibold text-parchment group cursor-pointer"
+            >
               <span className="flex h-9 w-9 items-center justify-center rounded-full border-[1.5px] border-brass-bright group-hover:bg-brass/20 transition-all shadow-[0_0_15px_rgba(217,165,72,0.2)]">
                 <svg width="18" height="18" viewBox="0 0 16 16" fill="none">
                   <path d="M8 2 L9.6 7.6 L8 14 L6.4 7.6 Z" fill="#d9a548" />
@@ -98,7 +111,6 @@ export default function LoginDrawer() {
           {/* Main Login Card */}
           <main className="relative z-10 mx-auto w-full max-w-[440px] px-6 py-10 my-auto">
             <div className="rounded-2xl border border-parchment/15 bg-ink-deep/85 p-8 sm:p-9 shadow-[0_25px_60px_rgba(0,0,0,0.6)] backdrop-blur-xl relative overflow-hidden">
-              {/* Decorative Corner Accent */}
               <div className="absolute top-0 right-0 h-16 w-16 bg-gradient-to-bl from-brass/20 to-transparent pointer-events-none rounded-bl-full" />
 
               <div className="text-center mb-8">
@@ -144,7 +156,12 @@ export default function LoginDrawer() {
                   </motion.div>
                 ) : (
                   <form onSubmit={handleSubmit} className="space-y-5">
-                    {error && <p role="alert" className="rounded-lg border border-red-400/30 bg-red-500/10 px-3 py-2 text-sm text-red-200">{error}</p>}
+                    {error && (
+                      <p role="alert" className="rounded-lg border border-red-400/30 bg-red-500/10 px-3 py-2 text-sm text-red-200">
+                        {localizeErrorMessage(error, t)}
+                      </p>
+                    )}
+
                     <div>
                       <label className="block text-xs font-mono uppercase tracking-wider text-fog/75 mb-2">
                         {t('auth.emailLabel', {}, 'Email Address')}
@@ -211,7 +228,7 @@ export default function LoginDrawer() {
                             <circle className="opacity-25" cx="12" cy="12" r="10" stroke="currentColor" strokeWidth="4" />
                             <path className="opacity-75" fill="currentColor" d="M4 12a8 8 0 018-8v8H4z" />
                           </svg>
-                          ...
+                          {t('common.loading', {}, 'Please wait...')}
                         </span>
                       ) : (
                         <>

@@ -24,7 +24,9 @@
     "returnHome": "ഹോം പേജിലേക്ക് മടങ്ങുക",
     "availableEnglishOnly": "ഇംഗ്ലീഷിൽ മാത്രം ലഭ്യമാണ്",
     "suggested": "നിർദ്ദേശിച്ചത്",
-    "stepProgress": "ഘട്ടം {current} / {total}"
+    "stepProgress": "ഘട്ടം {current} / {total}",
+    "logout": "Log out",
+    "loggingOut": "Signing out?"
   },
   "navigation": {
     "brand": "PathFinders",
@@ -258,7 +260,11 @@
   "errors": {
     "generic": "പ്രതീക്ഷിക്കാത്ത എന്തോ സംഭവിച്ചു. ദയവായി വീണ്ടും ശ്രമിക്കുക.",
     "network": "കണക്ഷൻ നഷ്ടപ്പെട്ടു. ദയവായി ഇന്റർനെറ്റ് പരിശോധിക്കുക.",
-    "notFound": "നിങ്ങൾ തിരയുന്ന പേജ് നിലവിലില്ല."
+    "notFound": "നിങ്ങൾ തിരയുന്ന പേജ് നിലവിലില്ല.",
+    "validation": "അടയാളപ്പെടുത്തിയ വിവരങ്ങൾ പരിശോധിച്ച് വീണ്ടും ശ്രമിക്കുക.",
+    "signIn": "സൈൻ ഇൻ ചെയ്യാനായില്ല. ഇമെയിലും പാസ്‌വേഡും പരിശോധിക്കുക.",
+    "account": "അക്കൗണ്ട് അഭ്യർത്ഥന പൂർത്തിയാക്കാനായില്ല. വീണ്ടും ശ്രമിക്കുക.",
+    "verification": "ഫോൺ സ്ഥിരീകരിക്കാനായില്ല. പുതിയ കോഡ് ആവശ്യപ്പെട്ട് വീണ്ടും ശ്രമിക്കുക."
   },
   "switcher": {
     "title": "നിങ്ങളുടെ ഭാഷ തിരഞ്ഞെടുക്കുക",
@@ -325,5 +331,49 @@
     "savedToList": "ലിസ്റ്റിൽ സേവ് ചെയ്തു",
     "roadmapUnlocked": "റോഡ്മാപ്പ് അൺലോക്ക് ചെയ്തു",
     "topInterestsMatch": "നിങ്ങളുടെ പ്രധാന താൽപ്പര്യങ്ങൾ: {traits} ഈ കരിയർ പാതയുമായി പൊരുത്തപ്പെടുന്നു"
+  },
+  "rapidFire": {
+    "title": "Welcome to Rapid Fire, {name}!",
+    "intro": "Before the detailed questionnaire, explore how you naturally think, make decisions, weigh options, and respond to unexpected situations."
+  },
+  "verification": {
+    "title": "Verify your phone",
+    "description": "Your email is verified. Confirm your mobile number to finish setting up your account.",
+    "sendCode": "Send or resend SMS code",
+    "sendingCode": "Sending code...",
+    "codeLabel": "SMS verification code",
+    "verifyButton": "Verify and finish registration",
+    "verifying": "Verifying...",
+    "restartPrompt": "Need to start over?",
+    "returnRegistration": "Return to registration"
+  },
+  "adaptiveAssessment": {
+    "eyebrow": "Person B - Adaptive Assessment",
+    "title": "A Few More Questions",
+    "completedCount": "{count} completed",
+    "completed": "Adaptive questions completed!",
+    "saved": "Your responses have been saved to your student profile.",
+    "question": "QUESTION {number}",
+    "instruction": "Choose the answer that best describes your approach. There are no right or wrong answers."
+  },
+  "parentLink": {
+    "title": "Link Child Account",
+    "privacyHeading": "Student Ownership & Privacy First",
+    "hasAccount": "My child has an account",
+    "noAccount": "Doesn't have an account yet",
+    "emailLabel": "Child's Registered PathFinders Email",
+    "inviteButton": "Generate 7-Day Student Invite Link",
+    "resend": "Resend Notification",
+    "denied": "Request Not Approved"
+  },
+  "academicBackground": {
+    "badge": "Student Academic Background",
+    "welcome": "Welcome, {name}! Map your academic coordinates.",
+    "description": "PathFinders uses your education level, year or class, and favorite subjects to recommend career routes that fit you.",
+    "educationPrompt": "1. Where are you currently studying?",
+    "personalPrompt": "2. Personal Details & Institution",
+    "age": "Age",
+    "submit": "Complete Academic Profile & Start Rapid Fire",
+    "loading": "Loading Academic Profile..."
   }
 }

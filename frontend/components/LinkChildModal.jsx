@@ -1,4 +1,4 @@
-﻿'use client';
+'use client';
 
 import { useState, useEffect, useRef } from 'react';
 import { motion, AnimatePresence } from 'framer-motion';
@@ -19,8 +19,11 @@ import {
   ExternalLink
 } from 'lucide-react';
 import { linkService } from '@/lib/linkService';
+import { useLanguage } from '@/lib/i18n/LanguageContext';
+import { localizeErrorMessage } from '@/lib/i18n/errorMessages';
 
 export default function LinkChildModal({ isOpen, onClose, onNotification }) {
+  const { t } = useLanguage();
   const [linkState, setLinkState] = useState(linkService.getState());
   const [activeTab, setActiveTab] = useState('existing'); // 'existing' | 'new'
   const [emailInput, setEmailInput] = useState('');
@@ -96,13 +99,23 @@ export default function LinkChildModal({ isOpen, onClose, onNotification }) {
       setEmailInput('');
       onNotification?.('Synthetic demo link request saved. The matching student can review it in their notifications.');
     } catch (error) {
-      onNotification?.(error.message);
+      onNotification?.(localizeErrorMessage(error.message, t));
     } finally {
       setIsSubmitting(false);
     }
   };
 
   // Handle Option 2: Generate Invite Link
+const handleGenerateInvite = async () => {
+  setIsSubmitting(true);
+  try {
+    await linkService.createInviteLink();
+  } catch (error) {
+    onNotification?.(localizeErrorMessage(error.message, t));
+  } finally {
+    setIsSubmitting(false);
+  }
+};
   // Copy Invite Link to Clipboard
   const handleCopyLink = () => {
     if (!linkState.inviteUrl) return;
@@ -167,7 +180,7 @@ export default function LinkChildModal({ isOpen, onClose, onNotification }) {
           {/* Close button */}
           <button
             onClick={onClose}
-            aria-label="Close modal"
+            aria-label={t('common.close', {}, 'Close')}
             className="absolute top-4 right-4 h-9 w-9 rounded-full bg-[#1C2536] border border-[#F3EAD3]/20 text-fog hover:text-[#F3EAD3] hover:border-[#B8860B] transition-all flex items-center justify-center text-sm font-bold cursor-pointer"
           >
             <X className="h-4 w-4" />
@@ -180,7 +193,7 @@ export default function LinkChildModal({ isOpen, onClose, onNotification }) {
             </span>
             <div>
               <h2 id="link-modal-title" className="font-serif font-bold text-xl text-[#F3EAD3] tracking-wide">
-                Link Child Account
+                {t('parentLink.title', {}, 'Link Child Account')}
               </h2>
               <p className="text-xs text-fog/70 font-mono mt-0.5">
                 Connect your child&apos;s PathFinders profile with student consent
@@ -192,7 +205,7 @@ export default function LinkChildModal({ isOpen, onClose, onNotification }) {
           <div className="p-3.5 rounded-xl border border-[#B8860B]/30 bg-[#B8860B]/10 text-xs text-fog/90 space-y-1 font-body">
             <div className="font-semibold text-[#F3EAD3] flex items-center gap-1.5 font-mono text-[0.75rem]">
               <ShieldCheck className="h-4 w-4 text-[#B8860B]" />
-              <span>Student Ownership &amp; Privacy First</span>
+              <span>{t('parentLink.privacyHeading', {}, 'Student Ownership & Privacy First')}</span>
             </div>
             <p className="text-[0.72rem] leading-relaxed text-[#F3EAD3]/80">
               Your child always approves any account link request and chooses how much information to share with you. You can return to Standalone Parent Mode anytime.
@@ -260,7 +273,7 @@ export default function LinkChildModal({ isOpen, onClose, onNotification }) {
                       : 'text-fog hover:text-[#F3EAD3]'
                   }`}
                 >
-                  My child has an account
+                  {t('parentLink.hasAccount', {}, 'My child has an account')}
                 </button>
                 <button
                   type="button"
@@ -271,7 +284,7 @@ export default function LinkChildModal({ isOpen, onClose, onNotification }) {
                       : 'text-fog hover:text-[#F3EAD3]'
                   }`}
                 >
-                  Doesn&apos;t have account yet
+                  {t('parentLink.noAccount', {}, "Doesn't have account yet")}
                 </button>
               </div>
 
@@ -280,7 +293,7 @@ export default function LinkChildModal({ isOpen, onClose, onNotification }) {
                 <form onSubmit={handleSendEmailRequest} className="space-y-4">
                   <div>
                     <label className="block text-xs font-mono uppercase tracking-wider text-fog/80 mb-2">
-                      Child&apos;s Registered PathFinders Email
+                      {t('parentLink.emailLabel', {}, "Child's Registered PathFinders Email")}
                     </label>
                     <input
                       type="email"
@@ -324,6 +337,45 @@ export default function LinkChildModal({ isOpen, onClose, onNotification }) {
                     Demo requests can only target an existing synthetic student account. Ask the student to create a demo account first, then use the email they registered with.
                   </p>
 
+<<<<<<< HEAD
+=======
+                  {linkState.inviteUrl ? (
+                    <div className="space-y-3">
+                      <label className="block text-[0.7rem] font-mono uppercase tracking-wider text-fog/70">
+                        7-Day Student Invite URL
+                      </label>
+                      <div className="flex items-center gap-2 bg-[#141A26] border border-[#B8860B]/40 p-2.5 rounded-xl font-mono text-xs">
+                        <span className="flex-1 truncate text-[#F3EAD3] text-[0.75rem]">
+                          {linkState.inviteUrl}
+                        </span>
+                        <button
+                          type="button"
+                          onClick={handleCopyLink}
+                          className="px-3 py-1.5 rounded-lg bg-[#B8860B] text-[#18202F] hover:bg-[#D9A548] font-bold text-xs flex items-center gap-1.5 shrink-0 transition-all cursor-pointer"
+                        >
+                          {copied ? <Check className="h-3.5 w-3.5 text-[#18202F]" /> : <Copy className="h-3.5 w-3.5" />}
+                          <span>{copied ? 'Copied!' : 'Copy Link'}</span>
+                        </button>
+                      </div>
+
+                      <div className="text-[0.68rem] font-mono text-emerald-400 bg-emerald-500/10 border border-emerald-500/20 p-2 rounded-lg flex items-center gap-1.5">
+                        <Clock className="h-3.5 w-3.5 text-emerald-400" />
+                        <span>Valid for 7 days. Automatic connection created on signup.</span>
+                      </div>
+                    </div>
+                  ) : (
+                    <button
+                      type="button"
+                      onClick={handleGenerateInvite}
+                      disabled={isSubmitting}
+                      className="w-full py-3 rounded-xl bg-[#B8860B] text-[#18202F] hover:bg-[#D9A548] text-xs font-mono font-bold shadow-md cursor-pointer flex items-center justify-center gap-2"
+                    >
+                      <Sparkles className="h-4 w-4" />
+                      <span>{t('parentLink.inviteButton', {}, 'Generate 7-Day Student Invite Link')}</span>
+                    </button>
+                  )}
+
+>>>>>>> 69b6f8a (Improve multilingual support across PATHFINDERS)
                   <div className="flex justify-end gap-3 pt-2">
                     <button
                       type="button"
@@ -389,7 +441,7 @@ export default function LinkChildModal({ isOpen, onClose, onNotification }) {
                   className="px-5 py-2.5 rounded-xl border border-[#B8860B]/50 bg-[#B8860B]/20 text-[#F3EAD3] hover:bg-[#B8860B]/30 font-bold flex items-center gap-1.5"
                 >
                   <RefreshCw className="h-3.5 w-3.5" />
-                  <span>Resend Notification</span>
+                  <span>{t('parentLink.resend', {}, 'Resend Notification')}</span>
                 </button>
               </div>
             </div>
@@ -403,7 +455,7 @@ export default function LinkChildModal({ isOpen, onClose, onNotification }) {
               <div className="p-5 rounded-2xl border border-stone-500/30 bg-[#141A26] space-y-3 text-stone-200">
                 <div className="flex items-center gap-2 font-serif text-base font-bold text-[#F3EAD3]">
                   <UserX className="h-5 w-5 text-amber-400" />
-                  <span>Request Not Approved</span>
+                  <span>{t('parentLink.denied', {}, 'Request Not Approved')}</span>
                 </div>
                 <p className="text-xs text-fog/90 leading-relaxed font-body">
                   The request wasn&apos;t approved this time. You can keep using standalone mode, and nothing you&apos;ve done is lost. Your parent assessment, mindsets, and counselling access remain completely intact.

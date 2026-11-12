@@ -71,7 +71,9 @@ export function LanguageProvider({ children }) {
         const profile = userProfileService.getProfile();
         const profileLang = profile?.preferredLanguage;
 
-        const candidate = queryLang || profileLang || storedLang || DEFAULT_LANGUAGE;
+        // A user's explicit selection must survive route changes and reloads.
+        // Keep URL/profile values as first-visit defaults only.
+        const candidate = storedLang || queryLang || profileLang || DEFAULT_LANGUAGE;
         if (isValidLanguage(candidate)) {
           setLanguageState(candidate);
           document.documentElement.lang = candidate;
@@ -89,15 +91,28 @@ export function LanguageProvider({ children }) {
     }
   }, []);
 
+  // Keep document metadata and other tabs in sync with the single shared state.
+  useEffect(() => {
+    document.documentElement.lang = language;
+    document.documentElement.dir = getLanguage(language).dir || 'ltr';
+  }, [language]);
+
+  useEffect(() => {
+    function handleStorage(event) {
+      if (event.key === STORAGE_KEY && isValidLanguage(event.newValue)) {
+        setLanguageState(event.newValue);
+      }
+    }
+    window.addEventListener('storage', handleStorage);
+    return () => window.removeEventListener('storage', handleStorage);
+  }, []);
+
   const changeLanguage = useCallback((code, role = null) => {
     if (!isValidLanguage(code)) return;
     setLanguageState(code);
     try {
       if (typeof window !== 'undefined') {
         window.localStorage.setItem(STORAGE_KEY, code);
-        document.documentElement.lang = code;
-        document.documentElement.dir = getLanguage(code).dir || 'ltr';
-
         // Persist language to user profile for independent role preference
         const activeRole = role || userProfileService.getProfile()?.role || 'student';
         userProfileService.setLanguageForRole(activeRole, code);
@@ -123,13 +138,13 @@ export function LanguageProvider({ children }) {
       const activeDict = translations[language];
       let text = resolveKey(activeDict, key);
 
-      // 2. Fallback to English if not found, and log in development
+      // 2. Keep missing non-English content explicit instead of silently
+      // showing an English string as though it had been translated.
       if (text === undefined && language !== DEFAULT_LANGUAGE) {
         if (process.env.NODE_ENV !== 'production') {
-          console.warn(`[i18n] Missing translation key: "${key}" in language "${language}". Showing English fallback.`);
+          console.warn(`[i18n] Missing translation key: "${key}" in language "${language}".`);
         }
-        const fallbackDict = translations[DEFAULT_LANGUAGE];
-        text = resolveKey(fallbackDict, key);
+        text = resolveKey(activeDict, 'common.availableEnglishOnly');
       }
 
       // 3. Fallback to provided default text or key name (never blank)
@@ -149,6 +164,8 @@ export function LanguageProvider({ children }) {
     [language]
   );
 
+  const hasTranslation = useCallback((key) => Boolean(resolveKey(translations[language], key)), [language]);
+
   const value = useMemo(
     () => ({
       language,
@@ -156,9 +173,10 @@ export function LanguageProvider({ children }) {
       languages: LANGUAGES,
       setLanguage: changeLanguage,
       t,
+      hasTranslation,
       isInitialized,
     }),
-    [language, currentLanguage, changeLanguage, t, isInitialized]
+    [language, currentLanguage, changeLanguage, t, hasTranslation, isInitialized]
   );
 
   return <LanguageContext.Provider value={value}>{children}</LanguageContext.Provider>;

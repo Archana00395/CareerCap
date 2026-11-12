@@ -47,6 +47,9 @@ import { linkService } from '@/lib/linkService';
 import { userProfileService } from '@/lib/userProfileService';
 import LogoutButton from '@/components/LogoutButton';
 import LinkChildModal from '@/components/LinkChildModal';
+import { useLanguage } from '@/lib/i18n/LanguageContext';
+import { careerTranslation } from '@/lib/i18n/careerCatalog';
+import { VERIFIED_CAREER_DATABASE } from '@/lib/verifiedCareerDatabase';
 
 // 12 Parent Perspective Assessment Questions (4 Dimensions, 3 Questions Each)
 const PARENT_QUESTIONS = [
@@ -128,6 +131,7 @@ const LIKERT_OPTIONS = [
 ];
 
 export default function ParentDashboardPage() {
+  const { language, t, hasTranslation } = useLanguage();
   const [activeTab, setActiveTab] = useState('overview'); // 'overview' | 'assessment' | 'counseling' | 'streams'
   const [mobileSidebarOpen, setMobileSidebarOpen] = useState(false);
 
@@ -752,12 +756,12 @@ export default function ParentDashboardPage() {
                 )}
               </div>
               <h1 className="font-serif text-2xl sm:text-3xl font-bold text-[#1C2536] mb-2">
-                Parent Expedition Dashboard
+                {t('parentDashboard.title', {}, 'Parent Counseling Portal')}
               </h1>
               <p className="text-sm text-[#524636] max-w-2xl leading-relaxed">
                 {linkState.status === 'linked'
                   ? `Take the Parent Perspective Assessment, balance security with student autonomy, and monitor real-time academic milestones for ${linkState.childProfile.fullName}.`
-                  : 'Take the Parent Perspective Assessment to evaluate your own career mindset, explore stream options for your child, and book 1-on-1 expert counsellor sessions.'}
+                  : t('parentDashboard.tagline', {}, "Support your child's exploration with clear summaries")}
               </p>
             </div>
 
@@ -1013,7 +1017,7 @@ export default function ParentDashboardPage() {
                           <strong className="text-[#1C2536] block font-bold text-sm">Top Career Pathways</strong>
                           {linkState.childProfile.topCareerMatches.map((career) => (
                             <div key={career.title} className="flex justify-between items-center">
-                              <span className="text-stone-600 font-semibold">{career.title}</span>
+                              <span className="text-stone-600 font-semibold">{careerTranslation(t, career.slug || Object.keys(VERIFIED_CAREER_DATABASE).find((slug) => VERIFIED_CAREER_DATABASE[slug].title === career.title), 'verified', 'title', career.title, language, hasTranslation)}</span>
                               <span className="font-bold text-emerald-700">{career.matchPct}% match</span>
                             </div>
                           ))}

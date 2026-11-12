@@ -27,6 +27,7 @@ import {
 } from 'lucide-react';
 import GrainOverlay from '@/components/GrainOverlay';
 import LanguageSwitcher from '@/components/LanguageSwitcher';
+import { useLanguage } from '@/lib/i18n/LanguageContext';
 import { userProfileService } from '@/lib/userProfileService';
 import { getQuestionsForEducationLevel } from '@/lib/rapidFireQuestionBank';
 import { analyzeRapidFireSession } from '@/lib/rapidFireEngine';
@@ -35,6 +36,7 @@ import { generateAdaptiveFollowupQuestions } from '@/lib/adaptiveFollowupEngine'
 const SESSION_STORAGE_KEY = 'pathfinders_rapid_fire_active_session_v1';
 
 function RapidFireAssessmentContent() {
+  const { t } = useLanguage();
   const router = useRouter();
   const [profile, setProfile] = useState(null);
   const [trackInfo, setTrackInfo] = useState({
@@ -475,12 +477,12 @@ setProfile(userProfileService.getProfile());
                 <h1 className={`font-display text-2xl sm:text-4xl font-semibold mb-3 tracking-tight ${
                   isDark ? 'text-parchment' : 'text-[#1C2536]'
                 }`}>
-                  Welcome to Rapid Fire, {studentName}!
+                  {t('rapidFire.title', { name: studentName }, 'Welcome to Rapid Fire, {name}!')}
                 </h1>
                 <p className={`text-sm max-w-2xl leading-relaxed ${
                   isDark ? 'text-slate-300' : 'text-[#4A5568]'
                 }`}>
-                  Before you begin the Detailed Career Questionnaire, we want to see how you naturally think, make decisions, evaluate trade-offs, and handle unexpected moments.
+                  {t('rapidFire.intro', {}, 'Explore how you naturally think, make decisions, weigh options, and respond to unexpected situations.')}
                 </p>
               </div>
 

@@ -22,7 +22,9 @@
     "returnHome": "Return to Home",
     "availableEnglishOnly": "Available in English only",
     "suggested": "Suggested",
-    "stepProgress": "Step {current} of {total}"
+    "stepProgress": "Step {current} of {total}",
+    "logout": "Log out",
+    "loggingOut": "Signing out?"
   },
   "navigation": {
     "brand": "PathFinders",
@@ -243,12 +245,22 @@
   "errors": {
     "generic": "Something unexpected occurred. Please try again.",
     "network": "Connection lost. Please check your internet connection.",
-    "notFound": "The page you are looking for does not exist."
+    "notFound": "The page you are looking for does not exist.",
+    "validation": "Please review the highlighted information and try again.",
+    "signIn": "Unable to sign in. Check your email and password.",
+    "account": "Unable to complete your account request. Please try again.",
+    "verification": "Unable to verify your phone. Request a new code and try again."
   },
   "switcher": {
-    "label": "Language",
+    "label": "Choose language",
     "switchPrompt": "Select your language",
-    "current": "Current"
+    "current": "Current",
+    "title": "Choose your language",
+    "subtitle": "Select your preferred language for career counselling, assessments, and guidance.",
+    "selected": "Selected",
+    "badge": "10 Indian languages",
+    "step": "Step 1: Language Selection",
+    "changeAnytime": "You can change your language anytime from the menu."
   },
   "careerCard": {
     "badge": "Career card",
@@ -302,5 +314,2178 @@
     "draftNoticeAdmin": "This entry is marked as draft until every figure and institute is verified.",
     "backToDashboard": "Back to dashboard",
     "exploreAllCareers": "Explore all careers"
+  },
+  "rapidFire": {
+    "title": "Welcome to Rapid Fire, {name}!",
+    "intro": "Before the detailed questionnaire, explore how you naturally think, make decisions, weigh options, and respond to unexpected situations."
+  },
+  "verification": {
+    "title": "Verify your phone",
+    "description": "Your email is verified. Confirm your mobile number to finish setting up your account.",
+    "sendCode": "Send or resend SMS code",
+    "sendingCode": "Sending code...",
+    "codeLabel": "SMS verification code",
+    "verifyButton": "Verify and finish registration",
+    "verifying": "Verifying...",
+    "restartPrompt": "Need to start over?",
+    "returnRegistration": "Return to registration"
+  },
+  "adaptiveAssessment": {
+    "eyebrow": "Person B - Adaptive Assessment",
+    "title": "A Few More Questions",
+    "completedCount": "{count} completed",
+    "completed": "Adaptive questions completed!",
+    "saved": "Your responses have been saved to your student profile.",
+    "question": "QUESTION {number}",
+    "instruction": "Choose the answer that best describes your approach. There are no right or wrong answers."
+  },
+  "parentLink": {
+    "title": "Link Child Account",
+    "privacyHeading": "Student Ownership & Privacy First",
+    "hasAccount": "My child has an account",
+    "noAccount": "Doesn't have an account yet",
+    "emailLabel": "Child's Registered PathFinders Email",
+    "inviteButton": "Generate 7-Day Student Invite Link",
+    "resend": "Resend Notification",
+    "denied": "Request Not Approved"
+  },
+  "academicBackground": {
+    "badge": "Student Academic Background",
+    "welcome": "Welcome, {name}! Map your academic coordinates.",
+    "description": "PathFinders uses your education level, year or class, and favorite subjects to recommend career routes that fit you.",
+    "educationPrompt": "1. Where are you currently studying?",
+    "personalPrompt": "2. Personal Details & Institution",
+    "age": "Age",
+    "submit": "Complete Academic Profile & Start Rapid Fire",
+    "loading": "Loading Academic Profile..."
+  },
+  "careerCatalog": {
+    "tech-startup-founder-ceo": {
+      "verified": {
+        "title": "Tech Startup Founder & CEO",
+        "traitName": "The Leader",
+        "pathway": "Class 10+2 (Any stream, PCM/Commerce preferred) → B.Tech / B.Des / BBA / BA → Early incubator/accelerator or venture launch (Optional: MBA/MS after 2–3 yrs).",
+        "fees": "Govt Tech/Management Colleges: ₹2.5L – ₹8L total; Premier Private: ₹12L – ₹24L total; Incubator grants: Equity-based (₹15L – ₹1.5 Cr funding).",
+        "incomeRange": "Early stage: ₹0 – ₹12L LPA (survival stipend); Post-Seed / Series A: ₹24L – ₹60L+ LPA plus founder equity value.",
+        "growthPath": "Solo/Co-Founder → Early MVP Lead → Scaling CEO (10-50 team) → Enterprise Board Director / Angel Investor.",
+        "whyItFits": "Matches students who enjoy taking charge, rallying teams around a shared vision, and taking calculated risks."
+      },
+      "card": {
+        "title": "Tech Startup Founder & CEO",
+        "category": "The Leader Track",
+        "tagline": "Matches students who enjoy taking charge, rallying teams around a shared vision, and taking calculated risks.",
+        "summary": "Tech Startup Founder & CEO is an impactful career pathway. Matches students who enjoy taking charge, rallying teams around a shared vision, and taking calculated risks.",
+        "glanceStats": {
+          "entrySalary": "Early stage: ₹0 – ₹12L LPA (survival stipend)",
+          "entrySalaryNote": "(indicative entry-level)",
+          "degreeLength": "3–4 years",
+          "studyRoute": "Class 12 / Degree",
+          "demand": "High Growth"
+        },
+        "traits": {
+          "0": "Matches students who enjoy taking charge, rallying teams around a shared vision, and taking calculated risks.",
+          "1": "Passionate about continuous learning and analytical thinking",
+          "2": "Effective communication and structured project execution",
+          "3": "Comfortable with modern tools and industry workflows"
+        },
+        "pathwayRoutes": {
+          "0": {
+            "name": "Route 1: Standard Verified Indian Academic Track",
+            "steps": {
+              "0": {
+                "title": "Stage 01",
+                "detail": "Class 10+2 (Any stream, PCM/Commerce preferred)"
+              },
+              "1": {
+                "title": "Stage 02",
+                "detail": "B.Tech / B.Des / BBA / BA"
+              },
+              "2": {
+                "title": "Stage 03",
+                "detail": "Early incubator/accelerator or venture launch (Optional: MBA/MS after 2–3 yrs)."
+              }
+            }
+          }
+        },
+        "fees": {
+          "summary": "Govt Tech/Management Colleges: ₹2.5L – ₹8L total; Premier Private: ₹12L – ₹24L total; Incubator grants: Equity-based (₹15L – ₹1.5 Cr funding)."
+        },
+        "entranceExams": {
+          "0": {
+            "frequency": "Annual / National"
+          },
+          "1": {
+            "frequency": "Annual / National"
+          },
+          "2": {
+            "frequency": "Annual / National"
+          }
+        },
+        "growthPath": {
+          "0": "Solo/Co-Founder",
+          "1": "Early MVP Lead",
+          "2": "Scaling CEO (10-50 team)",
+          "3": "Enterprise Board Director / Angel Investor."
+        },
+        "riasecTraits": {
+          "0": "The Leader"
+        }
+      },
+      "student": {
+        "title": "Tech Startup Founder & CEO",
+        "desc": "Launch transformative tech ventures, rally teams, and scale global products.",
+        "outlook": "High Impact",
+        "skills": {
+          "0": "Vision",
+          "1": "Leadership",
+          "2": "Product Growth"
+        }
+      },
+      "switcher": {
+        "keySkills": {
+          "0": "Instructional Design (ADDIE)",
+          "1": "Curriculum Architecture",
+          "2": "LMS Platforms",
+          "3": "Corporate Upskilling",
+          "4": "Miro"
+        }
+      }
+    },
+    "product-expedition-lead": {
+      "verified": {
+        "title": "Product Expedition Lead (Product Manager)",
+        "traitName": "The Leader",
+        "pathway": "Class 10+2 (Science or Commerce with Math) → B.Tech / B.Sc / BBA → 2 years in tech/analyst role → Associate Product Manager (APM) track → Product Lead.",
+        "fees": "Govt Colleges: ₹2L – ₹6L total; Top Private Tech/B-Schools: ₹10L – ₹25L total.",
+        "incomeRange": "Starting APM: ₹12L – ₹22L LPA; Mid-level PM (4–7 yrs): ₹28L – ₹50L LPA; Director of Product: ₹65L – ₹1.2 Cr LPA.",
+        "growthPath": "Associate PM → Product Manager → Senior PM → Principal PM → VP / Chief Product Officer (CPO).",
+        "whyItFits": "Fits students who love solving user pain-points, leading cross-functional teams without direct authority, and setting strategy."
+      },
+      "card": {
+        "title": "Product Expedition Lead (Product Manager)",
+        "category": "The Leader Track",
+        "tagline": "Fits students who love solving user pain-points, leading cross-functional teams without direct authority, and setting strategy.",
+        "summary": "Product Expedition Lead (Product Manager) is an impactful career pathway. Fits students who love solving user pain-points, leading cross-functional teams without direct authority, and setting strategy.",
+        "glanceStats": {
+          "entrySalary": "Starting APM: ₹12L – ₹22L LPA",
+          "entrySalaryNote": "(indicative entry-level)",
+          "degreeLength": "3–4 years",
+          "studyRoute": "Class 12 / Degree",
+          "demand": "High Growth"
+        },
+        "traits": {
+          "0": "Fits students who love solving user pain-points, leading cross-functional teams without direct authority, and setting strategy.",
+          "1": "Passionate about continuous learning and analytical thinking",
+          "2": "Effective communication and structured project execution",
+          "3": "Comfortable with modern tools and industry workflows"
+        },
+        "pathwayRoutes": {
+          "0": {
+            "name": "Route 1: Standard Verified Indian Academic Track",
+            "steps": {
+              "0": {
+                "title": "Stage 01",
+                "detail": "Class 10+2 (Science or Commerce with Math)"
+              },
+              "1": {
+                "title": "Stage 02",
+                "detail": "B.Tech / B.Sc / BBA"
+              },
+              "2": {
+                "title": "Stage 03",
+                "detail": "2 years in tech/analyst role"
+              },
+              "3": {
+                "title": "Stage 04",
+                "detail": "Associate Product Manager (APM) track"
+              },
+              "4": {
+                "title": "Stage 05",
+                "detail": "Product Lead."
+              }
+            }
+          }
+        },
+        "fees": {
+          "summary": "Govt Colleges: ₹2L – ₹6L total; Top Private Tech/B-Schools: ₹10L – ₹25L total."
+        },
+        "entranceExams": {
+          "0": {
+            "frequency": "Annual / National"
+          },
+          "1": {
+            "frequency": "Annual / National"
+          },
+          "2": {
+            "frequency": "Annual / National"
+          }
+        },
+        "growthPath": {
+          "0": "Associate PM",
+          "1": "Product Manager",
+          "2": "Senior PM",
+          "3": "Principal PM",
+          "4": "VP / Chief Product Officer (CPO)."
+        },
+        "riasecTraits": {
+          "0": "The Leader"
+        }
+      },
+      "student": {
+        "title": "Product Expedition Lead",
+        "desc": "Steer product roadmaps, lead cross-functional engineers, and conquer market launches.",
+        "outlook": "Top Tier",
+        "skills": {
+          "0": "Strategy",
+          "1": "Public Speaking",
+          "2": "Execution"
+        }
+      },
+      "switcher": {
+        "keySkills": {
+          "0": "Instructional Design (ADDIE)",
+          "1": "Curriculum Architecture",
+          "2": "LMS Platforms",
+          "3": "Corporate Upskilling",
+          "4": "Miro"
+        }
+      }
+    },
+    "automobile-engineer": {
+      "verified": {
+        "title": "Automobile Engineer",
+        "traitName": "The Builder",
+        "pathway": "Class 12 with PCM → B.E./B.Tech in Automobile or Mechanical Engineering (4 yrs) → Optional M.Tech in vehicle design, EV systems or testing.",
+        "fees": "Varies a lot, and government institutes cost far less than private ones.",
+        "incomeRange": "Starting CTC: ₹3L – ₹6L LPA (indicative); scales with experience and EV specialisation.",
+        "growthPath": "Graduate trainee → Design or project engineer → Senior engineer → Engineering manager.",
+        "whyItFits": "Design, test and improve the cars, bikes and trucks we travel in, from the engine and electronics to the safety systems."
+      },
+      "card": {
+        "title": "Automobile Engineer",
+        "category": "Engineering and Technology",
+        "tagline": "design, test and improve the cars, bikes and trucks we travel in, from the engine and electronics to the safety systems.",
+        "summary": "Automobile engineers design, test and improve the cars, bikes and trucks we travel in, from the engine and electronics to the safety systems. They combine mechanical engineering, electronics, aerodynamics and digital software to pioneer next-generation mobility.",
+        "glanceStats": {
+          "entrySalary": "₹3–6 LPA",
+          "entrySalaryNote": "(indicative)",
+          "degreeLength": "4 years",
+          "studyRoute": "Class 12 or Diploma",
+          "demand": "Growing (electric vehicles)"
+        },
+        "traits": {
+          "0": "likes taking things apart to see how they work",
+          "1": "enjoys maths and physics and using them to solve problems",
+          "2": "stays patient while testing, failing and testing again",
+          "3": "likes both sketching ideas and working with hands"
+        },
+        "pathwayRoutes": {
+          "0": {
+            "name": "Route 1: After Class 12 (Standard Degree Track)",
+            "steps": {
+              "0": {
+                "title": "Class 12 with PCM",
+                "detail": "Class 12 with Physics, Chemistry and Maths as core subjects."
+              },
+              "1": {
+                "title": "B.E. or B.Tech (4 years)",
+                "detail": "B.E. or B.Tech in Automobile or Mechanical Engineering (4 years)."
+              },
+              "2": {
+                "title": "Optional M.Tech",
+                "detail": "Optional M.Tech in vehicle design, EV systems or testing."
+              }
+            }
+          },
+          "1": {
+            "name": "Route 2: After Class 10 (Polytechnic Diploma Route)",
+            "steps": {
+              "0": {
+                "title": "Class 10 Board",
+                "detail": "Secondary school certificate with mathematics and science."
+              },
+              "1": {
+                "title": "3-year Polytechnic Diploma",
+                "detail": "A 3-year Diploma in Automobile Engineering at a polytechnic institute."
+              },
+              "2": {
+                "title": "Lateral Entry B.Tech",
+                "detail": "Lateral entry into the second year of a 4-year B.Tech programme."
+              }
+            }
+          }
+        },
+        "entranceExams": {
+          "0": "JEE Main",
+          "1": "State CETs",
+          "2": "VITEEE",
+          "3": "SRMJEEE",
+          "4": "Polytechnic entrance exams"
+        },
+        "feeNote": "Varies a lot, and government institutes cost far less than private ones.",
+        "payNote": "Starts at roughly ₹3–6 LPA and rises with experience, specialisation and employer.",
+        "scholarships": {
+          "0": {
+            "desc": "Scholarship assistance for girls in technical degree and diploma courses.",
+            "link": "https://www.aicte-india.org/schemes/students-development-schemes/pragati"
+          },
+          "1": {
+            "desc": "Financial support for students with disabilities pursuing technical courses.",
+            "link": "https://www.aicte-india.org/schemes/students-development-schemes/saksham"
+          },
+          "2": {
+            "desc": "Merit-cum-means scholarship portal administered by the Ministry of Education.",
+            "link": "https://scholarships.gov.in/"
+          },
+          "3": {
+            "desc": "Undergraduate scholarship schemes for eligible engineering and technical streams.",
+            "link": "https://iocl.com"
+          },
+          "4": {
+            "desc": "Government single-window platform for transparent student education loan applications.",
+            "link": "https://www.vidyalakshmi.co.in"
+          }
+        },
+        "workplaces": {
+          "0": "Vehicle makers and component suppliers",
+          "1": "R&D, design and testing centres",
+          "2": "Electric vehicle and motorsport companies",
+          "3": "Fleet, service and transport organisations"
+        },
+        "workEnvironment": "A mix of office, workshop and test-track days, with occasional extended hours near deadlines and shift work in plants.",
+        "accessibilityNote": "Opportunities exist for people with disabilities.",
+        "growthChain": {
+          "0": "Graduate trainee",
+          "1": "Design or project engineer",
+          "2": "Senior engineer",
+          "3": "Engineering manager"
+        },
+        "specialisations": {
+          "0": "Electric vehicles",
+          "1": "Vehicle testing",
+          "2": "Safety systems",
+          "3": "Motorsport"
+        },
+        "pros": {
+          "0": "Work on products people use every day",
+          "1": "Growing demand as vehicles go electric",
+          "2": "A mix of design, hands-on and testing work"
+        },
+        "challenges": {
+          "0": "Deadlines and test cycles can run long",
+          "1": "Technology changes fast, so you keep learning",
+          "2": "Plant roles may involve shifts"
+        },
+        "riasecTraits": {
+          "0": "Realistic",
+          "1": "Investigative"
+        }
+      },
+      "student": {
+        "title": "Automobile Engineer",
+        "desc": "Design, test and improve the cars, bikes and trucks we travel in, from the engine and electronics to the safety systems.",
+        "outlook": "High Demand",
+        "skills": {
+          "0": "Vehicle Dynamics",
+          "1": "EV Systems",
+          "2": "CAD Design"
+        }
+      },
+      "switcher": {
+        "keySkills": {
+          "0": "Instructional Design (ADDIE)",
+          "1": "Curriculum Architecture",
+          "2": "LMS Platforms",
+          "3": "Corporate Upskilling",
+          "4": "Miro"
+        }
+      }
+    },
+    "robotics-hardware-engineer": {
+      "verified": {
+        "title": "Robotics & Hardware Engineer",
+        "traitName": "The Builder",
+        "pathway": "Class 10+2 with PCM → B.Tech in Mechatronics, Electrical, Mechanical, or Robotics Engineering → M.Tech or Robotics Lab Fellowship.",
+        "fees": "Govt Institutes (IITs/NITs): ₹1.8L – ₹2.5L/year; Premier Private (BITS, Manipal): ₹3.5L – ₹5.5L/year.",
+        "incomeRange": "Starting CTC: ₹7.5L – ₹15L LPA; Mid-level (4–7 yrs): ₹18L – ₹32L LPA; Principal Robotics Architect: ₹40L – ₹65L LPA.",
+        "growthPath": "Junior Embedded Engineer → Robotics Systems Specialist → Lead Hardware Architect → VP of Engineering.",
+        "whyItFits": "Designed for learners who love taking apart physical things, building circuits, and controlling mechanical motion."
+      },
+      "card": {
+        "title": "Robotics & Hardware Engineer",
+        "category": "The Builder Track",
+        "tagline": "Designed for learners who love taking apart physical things, building circuits, and controlling mechanical motion.",
+        "summary": "Robotics & Hardware Engineer is an impactful career pathway. Designed for learners who love taking apart physical things, building circuits, and controlling mechanical motion.",
+        "glanceStats": {
+          "entrySalary": "₹7.5L – ₹15L LPA",
+          "entrySalaryNote": "(indicative entry-level)",
+          "degreeLength": "3–4 years",
+          "studyRoute": "Class 12 / Degree",
+          "demand": "High Growth"
+        },
+        "traits": {
+          "0": "Designed for learners who love taking apart physical things, building circuits, and controlling mechanical motion.",
+          "1": "Passionate about continuous learning and analytical thinking",
+          "2": "Effective communication and structured project execution",
+          "3": "Comfortable with modern tools and industry workflows"
+        },
+        "pathwayRoutes": {
+          "0": {
+            "name": "Route 1: Standard Verified Indian Academic Track",
+            "steps": {
+              "0": {
+                "title": "Stage 01",
+                "detail": "Class 10+2 with PCM"
+              },
+              "1": {
+                "title": "Stage 02",
+                "detail": "B.Tech in Mechatronics, Electrical, Mechanical, or Robotics Engineering"
+              },
+              "2": {
+                "title": "Stage 03",
+                "detail": "M.Tech or Robotics Lab Fellowship."
+              }
+            }
+          }
+        },
+        "fees": {
+          "summary": "Govt Institutes (IITs/NITs): ₹1.8L – ₹2.5L/year; Premier Private (BITS, Manipal): ₹3.5L – ₹5.5L/year."
+        },
+        "entranceExams": {
+          "0": {
+            "frequency": "Annual / National"
+          },
+          "1": {
+            "frequency": "Annual / National"
+          },
+          "2": {
+            "frequency": "Annual / National"
+          },
+          "3": {
+            "frequency": "Annual / National"
+          },
+          "4": {
+            "frequency": "Annual / National"
+          }
+        },
+        "growthPath": {
+          "0": "Junior Embedded Engineer",
+          "1": "Robotics Systems Specialist",
+          "2": "Lead Hardware Architect",
+          "3": "VP of Engineering."
+        },
+        "riasecTraits": {
+          "0": "The Builder"
+        }
+      },
+      "switcher": {
+        "keySkills": {
+          "0": "Instructional Design (ADDIE)",
+          "1": "Curriculum Architecture",
+          "2": "LMS Platforms",
+          "3": "Corporate Upskilling",
+          "4": "Miro"
+        }
+      }
+    },
+    "aerospace-space-hardware-engineer": {
+      "verified": {
+        "title": "Aerospace & Space Hardware Engineer",
+        "traitName": "The Builder",
+        "pathway": "Class 10+2 with PCM → B.Tech in Aerospace / Avionics / Mechanical Engineering → ISRO ICRB or Private Space Tech (Skyroot, Agnikul) internship.",
+        "fees": "IIST (Subsidised by Govt with ISRO absorption): ~₹50,000/year; IITs: ₹2L/year; Private Universities: ₹3.5L – ₹4.5L/year.",
+        "incomeRange": "ISRO Scientist/Engineer-SC: ₹75,000/month basic + DA/HRA (~₹11L – ₹13L LPA CTC); Private Space-tech: ₹8L – ₹18L LPA starting.",
+        "growthPath": "Scientist SC / Junior Propulsion Engineer → Scientist SD → Mission Lead / Flight Hardware Director.",
+        "whyItFits": "Appeals to students excited by real-world physical craftsmanship applied to rockets, propulsion, and avionics."
+      },
+      "card": {
+        "title": "Aerospace & Space Hardware Engineer",
+        "category": "The Builder Track",
+        "tagline": "Appeals to students excited by real-world physical craftsmanship applied to rockets, propulsion, and avionics.",
+        "summary": "Aerospace & Space Hardware Engineer is an impactful career pathway. Appeals to students excited by real-world physical craftsmanship applied to rockets, propulsion, and avionics.",
+        "glanceStats": {
+          "entrySalary": "ISRO Scientist/Engineer-SC: ₹75,000/month basic + DA/HRA (~₹11L – ₹13L LPA CTC)",
+          "entrySalaryNote": "(indicative entry-level)",
+          "degreeLength": "3–4 years",
+          "studyRoute": "Class 12 / Degree",
+          "demand": "High Growth"
+        },
+        "traits": {
+          "0": "Appeals to students excited by real-world physical craftsmanship applied to rockets, propulsion, and avionics.",
+          "1": "Passionate about continuous learning and analytical thinking",
+          "2": "Effective communication and structured project execution",
+          "3": "Comfortable with modern tools and industry workflows"
+        },
+        "pathwayRoutes": {
+          "0": {
+            "name": "Route 1: Standard Verified Indian Academic Track",
+            "steps": {
+              "0": {
+                "title": "Stage 01",
+                "detail": "Class 10+2 with PCM"
+              },
+              "1": {
+                "title": "Stage 02",
+                "detail": "B.Tech in Aerospace / Avionics / Mechanical Engineering"
+              },
+              "2": {
+                "title": "Stage 03",
+                "detail": "ISRO ICRB or Private Space Tech (Skyroot, Agnikul) internship."
+              }
+            }
+          }
+        },
+        "fees": {
+          "summary": "IIST (Subsidised by Govt with ISRO absorption): ~₹50,000/year; IITs: ₹2L/year; Private Universities: ₹3.5L – ₹4.5L/year."
+        },
+        "entranceExams": {
+          "0": {
+            "frequency": "Annual / National"
+          },
+          "1": {
+            "frequency": "Annual / National"
+          },
+          "2": {
+            "frequency": "Annual / National"
+          }
+        },
+        "growthPath": {
+          "0": "Scientist SC / Junior Propulsion Engineer",
+          "1": "Scientist SD",
+          "2": "Mission Lead / Flight Hardware Director."
+        },
+        "riasecTraits": {
+          "0": "The Builder"
+        }
+      },
+      "student": {
+        "title": "Aerospace & Space Hardware Engineer",
+        "desc": "Assemble satellite payloads, spacecraft propulsion, and space hardware.",
+        "outlook": "Exponential",
+        "skills": {
+          "0": "Space Systems",
+          "1": "Avionics",
+          "2": "Materials"
+        }
+      },
+      "switcher": {
+        "keySkills": {
+          "0": "Instructional Design (ADDIE)",
+          "1": "Curriculum Architecture",
+          "2": "LMS Platforms",
+          "3": "Corporate Upskilling",
+          "4": "Miro"
+        }
+      }
+    },
+    "ai-neural-research-scientist": {
+      "verified": {
+        "title": "AI & Neural Research Scientist",
+        "traitName": "The Investigator",
+        "pathway": "Class 10+2 with PCM → B.Tech / B.S. in Computer Science or Math & Computing → Research Fellowship / M.S. → Ph.D. in AI / Machine Learning.",
+        "fees": "IITs/IISc (B.Tech/M.Tech): ₹2L/year; Ph.D. positions: Fully funded with monthly stipend (₹37,000 – ₹54,000/month).",
+        "incomeRange": "Starting Research Engineer: ₹18L – ₹35L LPA; Post-Doc / Senior AI Scientist: ₹45L – ₹95L LPA; Principal Research Director: ₹1.2 Cr+ LPA.",
+        "growthPath": "Research Associate → Applied AI Scientist → Staff Research Scientist → Head of AI Research / Chief Scientist.",
+        "whyItFits": "Created for students fascinated by the deep math of neural architectures, transformers, and theoretical machine learning."
+      },
+      "card": {
+        "title": "AI & Neural Research Scientist",
+        "category": "The Investigator Track",
+        "tagline": "Created for students fascinated by the deep math of neural architectures, transformers, and theoretical machine learning.",
+        "summary": "AI & Neural Research Scientist is an impactful career pathway. Created for students fascinated by the deep math of neural architectures, transformers, and theoretical machine learning.",
+        "glanceStats": {
+          "entrySalary": "Starting Research Engineer: ₹18L – ₹35L LPA",
+          "entrySalaryNote": "(indicative entry-level)",
+          "degreeLength": "3–4 years",
+          "studyRoute": "Class 12 / Degree",
+          "demand": "High Growth"
+        },
+        "traits": {
+          "0": "Created for students fascinated by the deep math of neural architectures, transformers, and theoretical machine learning.",
+          "1": "Passionate about continuous learning and analytical thinking",
+          "2": "Effective communication and structured project execution",
+          "3": "Comfortable with modern tools and industry workflows"
+        },
+        "pathwayRoutes": {
+          "0": {
+            "name": "Route 1: Standard Verified Indian Academic Track",
+            "steps": {
+              "0": {
+                "title": "Stage 01",
+                "detail": "Class 10+2 with PCM"
+              },
+              "1": {
+                "title": "Stage 02",
+                "detail": "B.Tech / B.S. in Computer Science or Math & Computing"
+              },
+              "2": {
+                "title": "Stage 03",
+                "detail": "Research Fellowship / M.S."
+              },
+              "3": {
+                "title": "Stage 04",
+                "detail": "Ph.D. in AI / Machine Learning."
+              }
+            }
+          }
+        },
+        "fees": {
+          "summary": "IITs/IISc (B.Tech/M.Tech): ₹2L/year; Ph.D. positions: Fully funded with monthly stipend (₹37,000 – ₹54,000/month)."
+        },
+        "entranceExams": {
+          "0": {
+            "frequency": "Annual / National"
+          },
+          "1": {
+            "frequency": "Annual / National"
+          },
+          "2": {
+            "frequency": "Annual / National"
+          }
+        },
+        "growthPath": {
+          "0": "Research Associate",
+          "1": "Applied AI Scientist",
+          "2": "Staff Research Scientist",
+          "3": "Head of AI Research / Chief Scientist."
+        },
+        "riasecTraits": {
+          "0": "The Investigator"
+        }
+      },
+      "student": {
+        "title": "AI & Neural Research Scientist",
+        "desc": "Pioneer next-generation artificial general intelligence algorithms.",
+        "outlook": "Booming",
+        "skills": {
+          "0": "Deep Learning",
+          "1": "Neural Networks",
+          "2": "Algorithmic Research"
+        }
+      },
+      "switcher": {
+        "keySkills": {
+          "0": "Instructional Design (ADDIE)",
+          "1": "Curriculum Architecture",
+          "2": "LMS Platforms",
+          "3": "Corporate Upskilling",
+          "4": "Miro"
+        }
+      }
+    },
+    "astrophysicist-space-scientist": {
+      "verified": {
+        "title": "Astrophysicist & Space Scientist",
+        "traitName": "The Investigator",
+        "pathway": "Class 10+2 with PCM → B.Sc (Hons) Physics / B.S. in Physics or Astronomy (IISc/IISER) → M.Sc Physics → Ph.D. in Astrophysics.",
+        "fees": "Govt Research Institutes (IISERs/NISER): Highly subsidised (~₹30,000/semester) + INSPIRE fellowship of ₹5,000/month for eligible ranks.",
+        "incomeRange": "Ph.D. Scholar: ₹37,000 – ₹42,000/month stipend; Scientist-C / Assistant Professor: ₹10L – ₹14L LPA CTC; Senior Professor / Lab Director: ₹22L – ₹32L LPA.",
+        "growthPath": "Junior Research Fellow (JRF) → Senior Post-Doctoral Fellow → Assistant Astronomer / Scientist-C → Mission Principal Investigator.",
+        "whyItFits": "Perfect for students who ask profound questions about black holes, cosmic origins, and the physical universe."
+      },
+      "card": {
+        "title": "Astrophysicist & Space Scientist",
+        "category": "The Investigator Track",
+        "tagline": "Perfect for students who ask profound questions about black holes, cosmic origins, and the physical universe.",
+        "summary": "Astrophysicist & Space Scientist is an impactful career pathway. Perfect for students who ask profound questions about black holes, cosmic origins, and the physical universe.",
+        "glanceStats": {
+          "entrySalary": "Ph.D. Scholar: ₹37,000 – ₹42,000/month stipend",
+          "entrySalaryNote": "(indicative entry-level)",
+          "degreeLength": "3–4 years",
+          "studyRoute": "Class 12 / Degree",
+          "demand": "High Growth"
+        },
+        "traits": {
+          "0": "Perfect for students who ask profound questions about black holes, cosmic origins, and the physical universe.",
+          "1": "Passionate about continuous learning and analytical thinking",
+          "2": "Effective communication and structured project execution",
+          "3": "Comfortable with modern tools and industry workflows"
+        },
+        "pathwayRoutes": {
+          "0": {
+            "name": "Route 1: Standard Verified Indian Academic Track",
+            "steps": {
+              "0": {
+                "title": "Stage 01",
+                "detail": "Class 10+2 with PCM"
+              },
+              "1": {
+                "title": "Stage 02",
+                "detail": "B.Sc (Hons) Physics / B.S. in Physics or Astronomy (IISc/IISER)"
+              },
+              "2": {
+                "title": "Stage 03",
+                "detail": "M.Sc Physics"
+              },
+              "3": {
+                "title": "Stage 04",
+                "detail": "Ph.D. in Astrophysics."
+              }
+            }
+          }
+        },
+        "fees": {
+          "summary": "Govt Research Institutes (IISERs/NISER): Highly subsidised (~₹30,000/semester) + INSPIRE fellowship of ₹5,000/month for eligible ranks."
+        },
+        "entranceExams": {
+          "0": {
+            "frequency": "Annual / National"
+          },
+          "1": {
+            "frequency": "Annual / National"
+          },
+          "2": {
+            "frequency": "Annual / National"
+          },
+          "3": {
+            "frequency": "Annual / National"
+          }
+        },
+        "growthPath": {
+          "0": "Junior Research Fellow (JRF)",
+          "1": "Senior Post-Doctoral Fellow",
+          "2": "Assistant Astronomer / Scientist-C",
+          "3": "Mission Principal Investigator."
+        },
+        "riasecTraits": {
+          "0": "The Investigator"
+        }
+      },
+      "student": {
+        "title": "Astrophysicist & Space Scientist",
+        "desc": "Study deep space telescope data, stellar evolution, and cosmic mechanics.",
+        "outlook": "Visionary",
+        "skills": {
+          "0": "Cosmology",
+          "1": "Orbital Mechanics",
+          "2": "Astrophysics"
+        }
+      },
+      "switcher": {
+        "keySkills": {
+          "0": "Instructional Design (ADDIE)",
+          "1": "Curriculum Architecture",
+          "2": "LMS Platforms",
+          "3": "Corporate Upskilling",
+          "4": "Miro"
+        }
+      }
+    },
+    "ui-ux-interactive-architect": {
+      "verified": {
+        "title": "UI/UX & Interactive Architect",
+        "traitName": "The Creator",
+        "pathway": "Class 10+2 (Any stream: Humanities, Commerce, Science) → B.Des in Interaction / Digital Design → Studio portfolio & UX internships.",
+        "fees": "IITs (B.Des): ₹2L – ₹2.5L/year; NID: ₹3.5L/year; Private Design Schools: ₹4L – ₹6.5L/year.",
+        "incomeRange": "Starting UX Designer: ₹7L – ₹14L LPA; Senior Product Designer (4–7 yrs): ₹20L – ₹38L LPA; Head of Design / VP Design: ₹50L – ₹90L LPA.",
+        "growthPath": "Associate Designer → Product Designer → Lead Interaction Architect → VP / Head of Experience Design.",
+        "whyItFits": "Tailored for visual thinkers who blend empathy, human emotion, typography, and functional digital aesthetics."
+      },
+      "card": {
+        "title": "UI/UX & Interactive Architect",
+        "category": "The Creator Track",
+        "tagline": "Tailored for visual thinkers who blend empathy, human emotion, typography, and functional digital aesthetics.",
+        "summary": "UI/UX & Interactive Architect is an impactful career pathway. Tailored for visual thinkers who blend empathy, human emotion, typography, and functional digital aesthetics.",
+        "glanceStats": {
+          "entrySalary": "Starting UX Designer: ₹7L – ₹14L LPA",
+          "entrySalaryNote": "(indicative entry-level)",
+          "degreeLength": "3–4 years",
+          "studyRoute": "Class 12 / Degree",
+          "demand": "High Growth"
+        },
+        "traits": {
+          "0": "Tailored for visual thinkers who blend empathy, human emotion, typography, and functional digital aesthetics.",
+          "1": "Passionate about continuous learning and analytical thinking",
+          "2": "Effective communication and structured project execution",
+          "3": "Comfortable with modern tools and industry workflows"
+        },
+        "pathwayRoutes": {
+          "0": {
+            "name": "Route 1: Standard Verified Indian Academic Track",
+            "steps": {
+              "0": {
+                "title": "Stage 01",
+                "detail": "Class 10+2 (Any stream: Humanities, Commerce, Science)"
+              },
+              "1": {
+                "title": "Stage 02",
+                "detail": "B.Des in Interaction / Digital Design"
+              },
+              "2": {
+                "title": "Stage 03",
+                "detail": "Studio portfolio & UX internships."
+              }
+            }
+          }
+        },
+        "fees": {
+          "summary": "IITs (B.Des): ₹2L – ₹2.5L/year; NID: ₹3.5L/year; Private Design Schools: ₹4L – ₹6.5L/year."
+        },
+        "entranceExams": {
+          "0": {
+            "frequency": "Annual / National"
+          },
+          "1": {
+            "frequency": "Annual / National"
+          },
+          "2": {
+            "frequency": "Annual / National"
+          }
+        },
+        "growthPath": {
+          "0": "Associate Designer",
+          "1": "Product Designer",
+          "2": "Lead Interaction Architect",
+          "3": "VP / Head of Experience Design."
+        },
+        "riasecTraits": {
+          "0": "The Creator"
+        }
+      },
+      "student": {
+        "title": "UI/UX & Interactive Architect",
+        "desc": "Design magical digital software interfaces and intuitive user experiences.",
+        "outlook": "Booming",
+        "skills": {
+          "0": "Visual Aesthetics",
+          "1": "User Journeys",
+          "2": "Wireframing"
+        }
+      },
+      "switcher": {
+        "keySkills": {
+          "0": "Instructional Design (ADDIE)",
+          "1": "Curriculum Architecture",
+          "2": "LMS Platforms",
+          "3": "Corporate Upskilling",
+          "4": "Miro"
+        }
+      }
+    },
+    "game-world-narrative-designer": {
+      "verified": {
+        "title": "Game World & Narrative Designer",
+        "traitName": "The Creator",
+        "pathway": "Class 10+2 (Any stream) → B.Des / B.Sc in Game Design or Computer Animation → Unity/Unreal Engine project portfolio → Game Studio Track.",
+        "fees": "Premier Animation & Game Academies: ₹2.5L – ₹5L/year; International Studio Colleges: ₹6L – ₹10L/year.",
+        "incomeRange": "Junior Level Designer: ₹5L – ₹10L LPA; Senior Narrative Architect: ₹16L – ₹30L LPA; Game Director / Creative Lead: ₹45L – ₹80L LPA.",
+        "growthPath": "Junior World Builder → Game Systems Designer → Lead Narrative Designer → Creative Game Director.",
+        "whyItFits": "Flourishes with students who love interactive storytelling, cinematic world-building, and immersive gaming experiences."
+      },
+      "card": {
+        "title": "Game World & Narrative Designer",
+        "category": "The Creator Track",
+        "tagline": "Flourishes with students who love interactive storytelling, cinematic world-building, and immersive gaming experiences.",
+        "summary": "Game World & Narrative Designer is an impactful career pathway. Flourishes with students who love interactive storytelling, cinematic world-building, and immersive gaming experiences.",
+        "glanceStats": {
+          "entrySalary": "Junior Level Designer: ₹5L – ₹10L LPA",
+          "entrySalaryNote": "(indicative entry-level)",
+          "degreeLength": "3–4 years",
+          "studyRoute": "Class 12 / Degree",
+          "demand": "High Growth"
+        },
+        "traits": {
+          "0": "Flourishes with students who love interactive storytelling, cinematic world-building, and immersive gaming experiences.",
+          "1": "Passionate about continuous learning and analytical thinking",
+          "2": "Effective communication and structured project execution",
+          "3": "Comfortable with modern tools and industry workflows"
+        },
+        "pathwayRoutes": {
+          "0": {
+            "name": "Route 1: Standard Verified Indian Academic Track",
+            "steps": {
+              "0": {
+                "title": "Stage 01",
+                "detail": "Class 10+2 (Any stream)"
+              },
+              "1": {
+                "title": "Stage 02",
+                "detail": "B.Des / B.Sc in Game Design or Computer Animation"
+              },
+              "2": {
+                "title": "Stage 03",
+                "detail": "Unity/Unreal Engine project portfolio"
+              },
+              "3": {
+                "title": "Stage 04",
+                "detail": "Game Studio Track."
+              }
+            }
+          }
+        },
+        "fees": {
+          "summary": "Premier Animation & Game Academies: ₹2.5L – ₹5L/year; International Studio Colleges: ₹6L – ₹10L/year."
+        },
+        "entranceExams": {
+          "0": {
+            "frequency": "Annual / National"
+          },
+          "1": {
+            "frequency": "Annual / National"
+          },
+          "2": {
+            "frequency": "Annual / National"
+          }
+        },
+        "growthPath": {
+          "0": "Junior World Builder",
+          "1": "Game Systems Designer",
+          "2": "Lead Narrative Designer",
+          "3": "Creative Game Director."
+        },
+        "riasecTraits": {
+          "0": "The Creator"
+        }
+      },
+      "student": {
+        "title": "Game World & Narrative Designer",
+        "desc": "Build immersive 3D virtual worlds and write compelling gaming narratives.",
+        "outlook": "High Growth",
+        "skills": {
+          "0": "3D Modeling",
+          "1": "Storytelling",
+          "2": "Level Design"
+        }
+      },
+      "switcher": {
+        "keySkills": {
+          "0": "Instructional Design (ADDIE)",
+          "1": "Curriculum Architecture",
+          "2": "LMS Platforms",
+          "3": "Corporate Upskilling",
+          "4": "Miro"
+        }
+      }
+    },
+    "edutech-learning-mentor": {
+      "verified": {
+        "title": "EduTech & Learning Experience Mentor",
+        "traitName": "The Helper",
+        "pathway": "Class 10+2 (Any stream) → B.A. / B.Sc in Education, Psychology, or Cognitive Science → M.Ed / M.Sc in Educational Technology.",
+        "fees": "Govt Universities (TISS, Central Unis): ₹40,000 – ₹1.2L total; Private Tech/Ed Colleges: ₹3L – ₹6L total.",
+        "incomeRange": "Starting Learning Mentor: ₹5L – ₹9L LPA; Senior Pedagogical Designer: ₹12L – ₹22L LPA; Head of Learning Design: ₹30L – ₹48L LPA.",
+        "growthPath": "Instructional Designer → Learning Architect → Curriculum Director → Chief Learning Officer (CLO).",
+        "whyItFits": "Rewards students with high empathy who find profound joy in helping others learn, grow, and overcome obstacles."
+      },
+      "card": {
+        "title": "EduTech & Learning Experience Mentor",
+        "category": "The Helper Track",
+        "tagline": "Rewards students with high empathy who find profound joy in helping others learn, grow, and overcome obstacles.",
+        "summary": "EduTech & Learning Experience Mentor is an impactful career pathway. Rewards students with high empathy who find profound joy in helping others learn, grow, and overcome obstacles.",
+        "glanceStats": {
+          "entrySalary": "Starting Learning Mentor: ₹5L – ₹9L LPA",
+          "entrySalaryNote": "(indicative entry-level)",
+          "degreeLength": "3–4 years",
+          "studyRoute": "Class 12 / Degree",
+          "demand": "High Growth"
+        },
+        "traits": {
+          "0": "Rewards students with high empathy who find profound joy in helping others learn, grow, and overcome obstacles.",
+          "1": "Passionate about continuous learning and analytical thinking",
+          "2": "Effective communication and structured project execution",
+          "3": "Comfortable with modern tools and industry workflows"
+        },
+        "pathwayRoutes": {
+          "0": {
+            "name": "Route 1: Standard Verified Indian Academic Track",
+            "steps": {
+              "0": {
+                "title": "Stage 01",
+                "detail": "Class 10+2 (Any stream)"
+              },
+              "1": {
+                "title": "Stage 02",
+                "detail": "B.A. / B.Sc in Education, Psychology, or Cognitive Science"
+              },
+              "2": {
+                "title": "Stage 03",
+                "detail": "M.Ed / M.Sc in Educational Technology."
+              }
+            }
+          }
+        },
+        "fees": {
+          "summary": "Govt Universities (TISS, Central Unis): ₹40,000 – ₹1.2L total; Private Tech/Ed Colleges: ₹3L – ₹6L total."
+        },
+        "entranceExams": {
+          "0": {
+            "frequency": "Annual / National"
+          },
+          "1": {
+            "frequency": "Annual / National"
+          }
+        },
+        "growthPath": {
+          "0": "Instructional Designer",
+          "1": "Learning Architect",
+          "2": "Curriculum Director",
+          "3": "Chief Learning Officer (CLO)."
+        },
+        "riasecTraits": {
+          "0": "The Helper"
+        }
+      },
+      "student": {
+        "title": "EduTech & Learning Experience Mentor",
+        "desc": "Guide students and learners using adaptive, engaging digital learning systems.",
+        "outlook": "Essential",
+        "skills": {
+          "0": "Empathy",
+          "1": "Pedagogy",
+          "2": "Community Building"
+        }
+      },
+      "switcher": {
+        "keySkills": {
+          "0": "Instructional Design (ADDIE)",
+          "1": "Curriculum Architecture",
+          "2": "LMS Platforms",
+          "3": "Corporate Upskilling",
+          "4": "Miro"
+        }
+      }
+    },
+    "community-health-innovator": {
+      "verified": {
+        "title": "Community Health & Wellness Innovator",
+        "traitName": "The Helper",
+        "pathway": "Class 10+2 (Biology/Science preferred) → B.Sc Nursing / BDS / B.Pharma / B.Sc Life Sciences → Master of Public Health (MPH) or Health Administration.",
+        "fees": "Govt Institutes (AIIMS/TISS/JIPMER): ₹15,000 – ₹1L total; Private Health Academies: ₹4L – ₹9L total.",
+        "incomeRange": "Starting Health Program Officer: ₹5.5L – ₹10L LPA; Senior Public Health Epidemiologist: ₹14L – ₹26L LPA; Director of Global Health: ₹35L – ₹60L LPA.",
+        "growthPath": "Field Health Officer → Program Specialist → Health Policy Director → Regional Country Director.",
+        "whyItFits": "Appeals to students who want to build a compassionate society, advance preventative health, and protect vulnerable communities."
+      },
+      "card": {
+        "title": "Community Health & Wellness Innovator",
+        "category": "The Helper Track",
+        "tagline": "Appeals to students who want to build a compassionate society, advance preventative health, and protect vulnerable communities.",
+        "summary": "Community Health & Wellness Innovator is an impactful career pathway. Appeals to students who want to build a compassionate society, advance preventative health, and protect vulnerable communities.",
+        "glanceStats": {
+          "entrySalary": "Starting Health Program Officer: ₹5.5L – ₹10L LPA",
+          "entrySalaryNote": "(indicative entry-level)",
+          "degreeLength": "3–4 years",
+          "studyRoute": "Class 12 / Degree",
+          "demand": "High Growth"
+        },
+        "traits": {
+          "0": "Appeals to students who want to build a compassionate society, advance preventative health, and protect vulnerable communities.",
+          "1": "Passionate about continuous learning and analytical thinking",
+          "2": "Effective communication and structured project execution",
+          "3": "Comfortable with modern tools and industry workflows"
+        },
+        "pathwayRoutes": {
+          "0": {
+            "name": "Route 1: Standard Verified Indian Academic Track",
+            "steps": {
+              "0": {
+                "title": "Stage 01",
+                "detail": "Class 10+2 (Biology/Science preferred)"
+              },
+              "1": {
+                "title": "Stage 02",
+                "detail": "B.Sc Nursing / BDS / B.Pharma / B.Sc Life Sciences"
+              },
+              "2": {
+                "title": "Stage 03",
+                "detail": "Master of Public Health (MPH) or Health Administration."
+              }
+            }
+          }
+        },
+        "fees": {
+          "summary": "Govt Institutes (AIIMS/TISS/JIPMER): ₹15,000 – ₹1L total; Private Health Academies: ₹4L – ₹9L total."
+        },
+        "entranceExams": {
+          "0": {
+            "frequency": "Annual / National"
+          },
+          "1": {
+            "frequency": "Annual / National"
+          },
+          "2": {
+            "frequency": "Annual / National"
+          }
+        },
+        "growthPath": {
+          "0": "Field Health Officer",
+          "1": "Program Specialist",
+          "2": "Health Policy Director",
+          "3": "Regional Country Director."
+        },
+        "riasecTraits": {
+          "0": "The Helper"
+        }
+      },
+      "student": {
+        "title": "Community Health & Wellness Innovator",
+        "desc": "Organize community wellness initiatives and accessible health platforms.",
+        "outlook": "High Need",
+        "skills": {
+          "0": "Social Impact",
+          "1": "Counseling",
+          "2": "Outreach"
+        }
+      },
+      "switcher": {
+        "keySkills": {
+          "0": "Instructional Design (ADDIE)",
+          "1": "Curriculum Architecture",
+          "2": "LMS Platforms",
+          "3": "Corporate Upskilling",
+          "4": "Miro"
+        }
+      }
+    },
+    "data-logistics-operations-officer": {
+      "verified": {
+        "title": "Data Logistics & Operations Officer",
+        "traitName": "The Organizer",
+        "pathway": "Class 10+2 with Math/Commerce/Science → B.Sc Statistics / B.Tech / BCA / B.Com (Analytics) → Database Certifications (SQL, Cloud Pipelines) → Operations Lead.",
+        "fees": "Govt Central Universities: ₹20,000 – ₹80,000 total; Tech Institutions: ₹3L – ₹8L total.",
+        "incomeRange": "Starting Data Analyst: ₹6.5L – ₹12L LPA; Senior Data Logistics Lead (4–7 yrs): ₹16L – ₹28L LPA; Chief Data Officer: ₹45L – ₹80L LPA.",
+        "growthPath": "Database Analyst → Data Operations Engineer → Head of Enterprise Data Architecture → Chief Data Officer.",
+        "whyItFits": "Thrives on organizing structured systems, designing clean database schemas, and eliminating operational errors."
+      },
+      "card": {
+        "title": "Data Logistics & Operations Officer",
+        "category": "The Organizer Track",
+        "tagline": "Thrives on organizing structured systems, designing clean database schemas, and eliminating operational errors.",
+        "summary": "Data Logistics & Operations Officer is an impactful career pathway. Thrives on organizing structured systems, designing clean database schemas, and eliminating operational errors.",
+        "glanceStats": {
+          "entrySalary": "Starting Data Analyst: ₹6.5L – ₹12L LPA",
+          "entrySalaryNote": "(indicative entry-level)",
+          "degreeLength": "3–4 years",
+          "studyRoute": "Class 12 / Degree",
+          "demand": "High Growth"
+        },
+        "traits": {
+          "0": "Thrives on organizing structured systems, designing clean database schemas, and eliminating operational errors.",
+          "1": "Passionate about continuous learning and analytical thinking",
+          "2": "Effective communication and structured project execution",
+          "3": "Comfortable with modern tools and industry workflows"
+        },
+        "pathwayRoutes": {
+          "0": {
+            "name": "Route 1: Standard Verified Indian Academic Track",
+            "steps": {
+              "0": {
+                "title": "Stage 01",
+                "detail": "Class 10+2 with Math/Commerce/Science"
+              },
+              "1": {
+                "title": "Stage 02",
+                "detail": "B.Sc Statistics / B.Tech / BCA / B.Com (Analytics)"
+              },
+              "2": {
+                "title": "Stage 03",
+                "detail": "Database Certifications (SQL, Cloud Pipelines)"
+              },
+              "3": {
+                "title": "Stage 04",
+                "detail": "Operations Lead."
+              }
+            }
+          }
+        },
+        "fees": {
+          "summary": "Govt Central Universities: ₹20,000 – ₹80,000 total; Tech Institutions: ₹3L – ₹8L total."
+        },
+        "entranceExams": {
+          "0": {
+            "frequency": "Annual / National"
+          },
+          "1": {
+            "frequency": "Annual / National"
+          },
+          "2": {
+            "frequency": "Annual / National"
+          }
+        },
+        "growthPath": {
+          "0": "Database Analyst",
+          "1": "Data Operations Engineer",
+          "2": "Head of Enterprise Data Architecture",
+          "3": "Chief Data Officer."
+        },
+        "riasecTraits": {
+          "0": "The Organizer"
+        }
+      },
+      "student": {
+        "title": "Data Logistics & Operations Officer",
+        "desc": "Organize enterprise databases, optimize pipelines, and eliminate operational drag.",
+        "outlook": "Stable",
+        "skills": {
+          "0": "Database Mgmt",
+          "1": "Workflow Optimization",
+          "2": "Precision"
+        }
+      },
+      "switcher": {
+        "keySkills": {
+          "0": "Instructional Design (ADDIE)",
+          "1": "Curriculum Architecture",
+          "2": "LMS Platforms",
+          "3": "Corporate Upskilling",
+          "4": "Miro"
+        }
+      }
+    },
+    "financial-tech-quant-analyst": {
+      "verified": {
+        "title": "Financial Tech & Quant Analyst",
+        "traitName": "The Organizer",
+        "pathway": "Class 10+2 with Math → B.Tech / B.Sc Statistics or Math / B.Com (Hons) → M.S. Quantitative Finance / Financial Engineering or CFA Certification.",
+        "fees": "Govt Institutes (IITs/DU): ₹50,000 – ₹3L total; Top B-Schools: ₹18L – ₹28L total.",
+        "incomeRange": "Starting Quantitative Analyst: ₹12L – ₹25L LPA; Senior Quant Strategist (4–7 yrs): ₹35L – ₹70L LPA; Quant Portfolio Lead: ₹1 Cr+ LPA.",
+        "growthPath": "Quant Researcher → Algorithmic Trading Strategist → Portfolio Risk Director → Partner / Fund Manager.",
+        "whyItFits": "Suits students who find beauty in structured financial rules, numerical accuracy, risk calculations, and mathematical models."
+      },
+      "card": {
+        "title": "Financial Tech & Quant Analyst",
+        "category": "The Organizer Track",
+        "tagline": "Suits students who find beauty in structured financial rules, numerical accuracy, risk calculations, and mathematical models.",
+        "summary": "Financial Tech & Quant Analyst is an impactful career pathway. Suits students who find beauty in structured financial rules, numerical accuracy, risk calculations, and mathematical models.",
+        "glanceStats": {
+          "entrySalary": "Starting Quantitative Analyst: ₹12L – ₹25L LPA",
+          "entrySalaryNote": "(indicative entry-level)",
+          "degreeLength": "3–4 years",
+          "studyRoute": "Class 12 / Degree",
+          "demand": "High Growth"
+        },
+        "traits": {
+          "0": "Suits students who find beauty in structured financial rules, numerical accuracy, risk calculations, and mathematical models.",
+          "1": "Passionate about continuous learning and analytical thinking",
+          "2": "Effective communication and structured project execution",
+          "3": "Comfortable with modern tools and industry workflows"
+        },
+        "pathwayRoutes": {
+          "0": {
+            "name": "Route 1: Standard Verified Indian Academic Track",
+            "steps": {
+              "0": {
+                "title": "Stage 01",
+                "detail": "Class 10+2 with Math"
+              },
+              "1": {
+                "title": "Stage 02",
+                "detail": "B.Tech / B.Sc Statistics or Math / B.Com (Hons)"
+              },
+              "2": {
+                "title": "Stage 03",
+                "detail": "M.S. Quantitative Finance / Financial Engineering or CFA Certification."
+              }
+            }
+          }
+        },
+        "fees": {
+          "summary": "Govt Institutes (IITs/DU): ₹50,000 – ₹3L total; Top B-Schools: ₹18L – ₹28L total."
+        },
+        "entranceExams": {
+          "0": {
+            "frequency": "Annual / National"
+          },
+          "1": {
+            "frequency": "Annual / National"
+          },
+          "2": {
+            "frequency": "Annual / National"
+          },
+          "3": {
+            "frequency": "Annual / National"
+          }
+        },
+        "growthPath": {
+          "0": "Quant Researcher",
+          "1": "Algorithmic Trading Strategist",
+          "2": "Portfolio Risk Director",
+          "3": "Partner / Fund Manager."
+        },
+        "riasecTraits": {
+          "0": "The Organizer"
+        }
+      },
+      "student": {
+        "title": "Financial Tech & Quant Analyst",
+        "desc": "Analyze markets, build automated financial models, and optimize capital efficiency.",
+        "outlook": "Growing",
+        "skills": {
+          "0": "Budgeting",
+          "1": "Risk Analysis",
+          "2": "Analytics"
+        }
+      },
+      "switcher": {
+        "keySkills": {
+          "0": "Instructional Design (ADDIE)",
+          "1": "Curriculum Architecture",
+          "2": "LMS Platforms",
+          "3": "Corporate Upskilling",
+          "4": "Miro"
+        }
+      }
+    },
+    "data-bi-analyst": {
+      "verified": {
+        "title": "Data & Business Intelligence Analyst",
+        "traitName": "Career Switcher",
+        "pathway": "Background in any field that uses reports or numbers → Upskill in Excel, SQL, Power BI or Tableau, and data storytelling → Build 3 portfolio dashboards using real or public data → Move into an analyst role.",
+        "fees": "Certification & Course Fees: ₹10,000 – ₹25,000 total.",
+        "incomeRange": "Starting Analyst: ₹6L – ₹12L LPA; Senior Analyst: ₹14L – ₹22L LPA; Analytics Manager / Head: ₹28L – ₹45L LPA.",
+        "growthPath": "Data Analyst → Senior Analyst → Analytics Manager → Head of Analytics.",
+        "whyItFits": "Suits operations, sales, finance, marketing, teaching, admin or any role that already works with reports.",
+        "suits": "Operations, sales, finance, marketing, teaching, admin or any role that already works with reports."
+      },
+      "card": {
+        "title": "Data & Business Intelligence Analyst",
+        "category": "Career Switcher Track",
+        "tagline": "Suits operations, sales, finance, marketing, teaching, admin or any role that already works with reports.",
+        "summary": "Data & Business Intelligence Analyst is an impactful career pathway. Suits operations, sales, finance, marketing, teaching, admin or any role that already works with reports.",
+        "glanceStats": {
+          "entrySalary": "Starting Analyst: ₹6L – ₹12L LPA",
+          "entrySalaryNote": "(indicative entry-level)",
+          "degreeLength": "3–4 years",
+          "studyRoute": "Class 12 / Degree",
+          "demand": "High Growth"
+        },
+        "traits": {
+          "0": "Suits operations, sales, finance, marketing, teaching, admin or any role that already works with reports.",
+          "1": "Passionate about continuous learning and analytical thinking",
+          "2": "Effective communication and structured project execution",
+          "3": "Comfortable with modern tools and industry workflows"
+        },
+        "pathwayRoutes": {
+          "0": {
+            "name": "Route 1: Standard Verified Indian Academic Track",
+            "steps": {
+              "0": {
+                "title": "Stage 01",
+                "detail": "Background in any field that uses reports or numbers"
+              },
+              "1": {
+                "title": "Stage 02",
+                "detail": "Upskill in Excel, SQL, Power BI or Tableau, and data storytelling"
+              },
+              "2": {
+                "title": "Stage 03",
+                "detail": "Build 3 portfolio dashboards using real or public data"
+              },
+              "3": {
+                "title": "Stage 04",
+                "detail": "Move into an analyst role."
+              }
+            }
+          }
+        },
+        "fees": {
+          "summary": "Certification & Course Fees: ₹10,000 – ₹25,000 total."
+        },
+        "entranceExams": {
+          "0": {
+            "frequency": "Annual / National"
+          },
+          "1": {
+            "frequency": "Annual / National"
+          }
+        },
+        "growthPath": {
+          "0": "Data Analyst",
+          "1": "Senior Analyst",
+          "2": "Analytics Manager",
+          "3": "Head of Analytics."
+        },
+        "riasecTraits": {
+          "0": "Career Switcher"
+        }
+      },
+      "switcher": {
+        "keySkills": {
+          "0": "SQL Queries",
+          "1": "Power BI / Tableau",
+          "2": "Data Modeling",
+          "3": "Excel",
+          "4": "Pandas"
+        }
+      }
+    },
+    "business-analyst": {
+      "verified": {
+        "title": "Business Analyst",
+        "traitName": "Career Switcher",
+        "pathway": "Background in operations, support, QA or finance → Upskill in requirement gathering, process mapping, basic SQL, Agile and Scrum → Document one real business problem as a case study → Move into a Business Analyst role.",
+        "fees": "IIBA Exam & Training: ₹15,000 – ₹35,000 total.",
+        "incomeRange": "Starting BA: ₹7L – ₹13L LPA; Senior BA: ₹15L – ₹24L LPA; Product Owner / Head of BA: ₹30L – ₹50L LPA.",
+        "growthPath": "Business Analyst → Senior Business Analyst → Product Owner or Product Manager → Head of Product or Business Analysis.",
+        "whyItFits": "Suits operations, QA, customer support, finance, IT support.",
+        "suits": "Operations, QA, customer support, finance, IT support."
+      },
+      "card": {
+        "title": "Business Analyst",
+        "category": "Career Switcher Track",
+        "tagline": "Suits operations, QA, customer support, finance, IT support.",
+        "summary": "Business Analyst is an impactful career pathway. Suits operations, QA, customer support, finance, IT support.",
+        "glanceStats": {
+          "entrySalary": "Starting BA: ₹7L – ₹13L LPA",
+          "entrySalaryNote": "(indicative entry-level)",
+          "degreeLength": "3–4 years",
+          "studyRoute": "Class 12 / Degree",
+          "demand": "High Growth"
+        },
+        "traits": {
+          "0": "Suits operations, QA, customer support, finance, IT support.",
+          "1": "Passionate about continuous learning and analytical thinking",
+          "2": "Effective communication and structured project execution",
+          "3": "Comfortable with modern tools and industry workflows"
+        },
+        "pathwayRoutes": {
+          "0": {
+            "name": "Route 1: Standard Verified Indian Academic Track",
+            "steps": {
+              "0": {
+                "title": "Stage 01",
+                "detail": "Background in operations, support, QA or finance"
+              },
+              "1": {
+                "title": "Stage 02",
+                "detail": "Upskill in requirement gathering, process mapping, basic SQL, Agile and Scrum"
+              },
+              "2": {
+                "title": "Stage 03",
+                "detail": "Document one real business problem as a case study"
+              },
+              "3": {
+                "title": "Stage 04",
+                "detail": "Move into a Business Analyst role."
+              }
+            }
+          }
+        },
+        "fees": {
+          "summary": "IIBA Exam & Training: ₹15,000 – ₹35,000 total."
+        },
+        "entranceExams": {
+          "0": {
+            "frequency": "Annual / National"
+          },
+          "1": {
+            "frequency": "Annual / National"
+          }
+        },
+        "growthPath": {
+          "0": "Business Analyst",
+          "1": "Senior Business Analyst",
+          "2": "Product Owner or Product Manager",
+          "3": "Head of Product or Business Analysis."
+        },
+        "riasecTraits": {
+          "0": "Career Switcher"
+        }
+      },
+      "switcher": {
+        "keySkills": {
+          "0": "Requirements Gathering",
+          "1": "Process Mapping (BPMN)",
+          "2": "SQL",
+          "3": "User Stories",
+          "4": "KPI Dashboards"
+        }
+      }
+    },
+    "ux-product-designer": {
+      "verified": {
+        "title": "UX / Product Designer",
+        "traitName": "Career Switcher",
+        "pathway": "Background in design, content, marketing or front-end work → Upskill in user research, wireframing, Figma and usability testing → Build 2 to 3 case studies showing your process → Move into a UX role.",
+        "fees": "Portfolio Courses & Tools: ₹12,000 – ₹30,000 total.",
+        "incomeRange": "Starting UX Designer: ₹6.5L – ₹12L LPA; Senior UX Designer: ₹16L – ₹28L LPA; Head of Design: ₹35L – ₹65L LPA.",
+        "growthPath": "UX Designer → Senior UX Designer → Lead or Principal Designer → Head of Design.",
+        "whyItFits": "Suits graphic design, teaching, marketing, front-end development, content.",
+        "suits": "Graphic design, teaching, marketing, front-end development, content."
+      },
+      "card": {
+        "title": "UX / Product Designer",
+        "category": "Career Switcher Track",
+        "tagline": "Suits graphic design, teaching, marketing, front-end development, content.",
+        "summary": "UX / Product Designer is an impactful career pathway. Suits graphic design, teaching, marketing, front-end development, content.",
+        "glanceStats": {
+          "entrySalary": "Starting UX Designer: ₹6.5L – ₹12L LPA",
+          "entrySalaryNote": "(indicative entry-level)",
+          "degreeLength": "3–4 years",
+          "studyRoute": "Class 12 / Degree",
+          "demand": "High Growth"
+        },
+        "traits": {
+          "0": "Suits graphic design, teaching, marketing, front-end development, content.",
+          "1": "Passionate about continuous learning and analytical thinking",
+          "2": "Effective communication and structured project execution",
+          "3": "Comfortable with modern tools and industry workflows"
+        },
+        "pathwayRoutes": {
+          "0": {
+            "name": "Route 1: Standard Verified Indian Academic Track",
+            "steps": {
+              "0": {
+                "title": "Stage 01",
+                "detail": "Background in design, content, marketing or front-end work"
+              },
+              "1": {
+                "title": "Stage 02",
+                "detail": "Upskill in user research, wireframing, Figma and usability testing"
+              },
+              "2": {
+                "title": "Stage 03",
+                "detail": "Build 2 to 3 case studies showing your process"
+              },
+              "3": {
+                "title": "Stage 04",
+                "detail": "Move into a UX role."
+              }
+            }
+          }
+        },
+        "fees": {
+          "summary": "Portfolio Courses & Tools: ₹12,000 – ₹30,000 total."
+        },
+        "entranceExams": {
+          "0": {
+            "frequency": "Annual / National"
+          }
+        },
+        "growthPath": {
+          "0": "UX Designer",
+          "1": "Senior UX Designer",
+          "2": "Lead or Principal Designer",
+          "3": "Head of Design."
+        },
+        "riasecTraits": {
+          "0": "Career Switcher"
+        }
+      },
+      "switcher": {
+        "keySkills": {
+          "0": "Figma",
+          "1": "Wireframing",
+          "2": "User Research",
+          "3": "Design Systems",
+          "4": "Usability Testing"
+        }
+      }
+    },
+    "digital-marketing-growth-analyst": {
+      "verified": {
+        "title": "Digital Marketing & Growth Analyst",
+        "traitName": "Career Switcher",
+        "pathway": "Background in sales, content or offline marketing → Upskill in SEO, paid ads, analytics (GA4), email and marketing automation → Run one live campaign (your own or a small business) and report results → Move into a digital marketing role.",
+        "fees": "Certifications are free; Ad campaign practice budget: ₹5,000 – ₹15,000.",
+        "incomeRange": "Marketing Executive: ₹5L – ₹9L LPA; Growth/Performance Marketer: ₹12L – ₹22L LPA; Head of Marketing: ₹25L – ₹50L LPA.",
+        "growthPath": "Marketing Executive → Growth or Performance Marketer → Marketing Manager → Head of Marketing.",
+        "whyItFits": "Suits sales, media, content, traditional marketing, event management.",
+        "suits": "Sales, media, content, traditional marketing, event management."
+      },
+      "card": {
+        "title": "Digital Marketing & Growth Analyst",
+        "category": "Career Switcher Track",
+        "tagline": "Suits sales, media, content, traditional marketing, event management.",
+        "summary": "Digital Marketing & Growth Analyst is an impactful career pathway. Suits sales, media, content, traditional marketing, event management.",
+        "glanceStats": {
+          "entrySalary": "Marketing Executive: ₹5L – ₹9L LPA",
+          "entrySalaryNote": "(indicative entry-level)",
+          "degreeLength": "3–4 years",
+          "studyRoute": "Class 12 / Degree",
+          "demand": "High Growth"
+        },
+        "traits": {
+          "0": "Suits sales, media, content, traditional marketing, event management.",
+          "1": "Passionate about continuous learning and analytical thinking",
+          "2": "Effective communication and structured project execution",
+          "3": "Comfortable with modern tools and industry workflows"
+        },
+        "pathwayRoutes": {
+          "0": {
+            "name": "Route 1: Standard Verified Indian Academic Track",
+            "steps": {
+              "0": {
+                "title": "Stage 01",
+                "detail": "Background in sales, content or offline marketing"
+              },
+              "1": {
+                "title": "Stage 02",
+                "detail": "Upskill in SEO, paid ads, analytics (GA4), email and marketing automation"
+              },
+              "2": {
+                "title": "Stage 03",
+                "detail": "Run one live campaign (your own or a small business) and report results"
+              },
+              "3": {
+                "title": "Stage 04",
+                "detail": "Move into a digital marketing role."
+              }
+            }
+          }
+        },
+        "fees": {
+          "summary": "Certifications are free; Ad campaign practice budget: ₹5,000 – ₹15,000."
+        },
+        "entranceExams": {
+          "0": {
+            "frequency": "Annual / National"
+          },
+          "1": {
+            "frequency": "Annual / National"
+          },
+          "2": {
+            "frequency": "Annual / National"
+          }
+        },
+        "growthPath": {
+          "0": "Marketing Executive",
+          "1": "Growth or Performance Marketer",
+          "2": "Marketing Manager",
+          "3": "Head of Marketing."
+        },
+        "riasecTraits": {
+          "0": "Career Switcher"
+        }
+      },
+      "switcher": {
+        "keySkills": {
+          "0": "Performance Marketing",
+          "1": "Google Analytics 4",
+          "2": "SQL Funnels",
+          "3": "A/B Testing",
+          "4": "SEO Strategy"
+        }
+      }
+    },
+    "project-program-manager": {
+      "verified": {
+        "title": "Project / Program Manager",
+        "traitName": "Career Switcher",
+        "pathway": "Background in a role that coordinates people, deadlines or budgets → Upskill in planning, risk, budgeting, stakeholder communication and tools such as Jira or MS Project → Document one project you led → Move into a project coordinator or manager role.",
+        "fees": "PMI Membership & Exam: ₹25,000 – ₹45,000 total.",
+        "incomeRange": "Project Coordinator: ₹7L – ₹12L LPA; Project Manager: ₹14L – ₹25L LPA; Head of PMO / Director: ₹30L – ₹60L LPA.",
+        "growthPath": "Project Coordinator → Project Manager → Program Manager → Head of PMO or Director.",
+        "whyItFits": "Suits engineering, construction, operations, teaching, defence, event management.",
+        "suits": "Engineering, construction, operations, teaching, defence, event management."
+      },
+      "card": {
+        "title": "Project / Program Manager",
+        "category": "Career Switcher Track",
+        "tagline": "Suits engineering, construction, operations, teaching, defence, event management.",
+        "summary": "Project / Program Manager is an impactful career pathway. Suits engineering, construction, operations, teaching, defence, event management.",
+        "glanceStats": {
+          "entrySalary": "Project Coordinator: ₹7L – ₹12L LPA",
+          "entrySalaryNote": "(indicative entry-level)",
+          "degreeLength": "3–4 years",
+          "studyRoute": "Class 12 / Degree",
+          "demand": "High Growth"
+        },
+        "traits": {
+          "0": "Suits engineering, construction, operations, teaching, defence, event management.",
+          "1": "Passionate about continuous learning and analytical thinking",
+          "2": "Effective communication and structured project execution",
+          "3": "Comfortable with modern tools and industry workflows"
+        },
+        "pathwayRoutes": {
+          "0": {
+            "name": "Route 1: Standard Verified Indian Academic Track",
+            "steps": {
+              "0": {
+                "title": "Stage 01",
+                "detail": "Background in a role that coordinates people, deadlines or budgets"
+              },
+              "1": {
+                "title": "Stage 02",
+                "detail": "Upskill in planning, risk, budgeting, stakeholder communication and tools such as Jira or MS Project"
+              },
+              "2": {
+                "title": "Stage 03",
+                "detail": "Document one project you led"
+              },
+              "3": {
+                "title": "Stage 04",
+                "detail": "Move into a project coordinator or manager role."
+              }
+            }
+          }
+        },
+        "fees": {
+          "summary": "PMI Membership & Exam: ₹25,000 – ₹45,000 total."
+        },
+        "entranceExams": {
+          "0": {
+            "frequency": "Annual / National"
+          },
+          "1": {
+            "frequency": "Annual / National"
+          },
+          "2": {
+            "frequency": "Annual / National"
+          }
+        },
+        "growthPath": {
+          "0": "Project Coordinator",
+          "1": "Project Manager",
+          "2": "Program Manager",
+          "3": "Head of PMO or Director."
+        },
+        "riasecTraits": {
+          "0": "Career Switcher"
+        }
+      },
+      "switcher": {
+        "keySkills": {
+          "0": "Agile & Scrum",
+          "1": "Jira Software",
+          "2": "Risk Mitigation",
+          "3": "Stakeholder Comms",
+          "4": "PMP Standards"
+        }
+      }
+    },
+    "ld-instructional-designer": {
+      "verified": {
+        "title": "Learning & Development / Instructional Designer",
+        "traitName": "Career Switcher",
+        "pathway": "Background in teaching, training or HR → Upskill in learning design (ADDIE), e-learning tools such as Articulate, assessment design and learning analytics → Build a short e-learning course as a portfolio piece → Move into corporate L&D or EdTech.",
+        "fees": "Courseware & Authoring Tools: ₹15,000 – ₹40,000 total.",
+        "incomeRange": "Instructional Designer: ₹6L – ₹11L LPA; Senior L&D Specialist: ₹12L – ₹20L LPA; Head of Learning: ₹25L – ₹45L LPA.",
+        "growthPath": "Instructional Designer → Senior L&D Specialist → L&D Manager → Head of Learning.",
+        "whyItFits": "Suits teachers, trainers, HR, subject experts.",
+        "suits": "Teachers, trainers, HR, subject experts."
+      },
+      "card": {
+        "title": "Learning & Development / Instructional Designer",
+        "category": "Career Switcher Track",
+        "tagline": "Suits teachers, trainers, HR, subject experts.",
+        "summary": "Learning & Development / Instructional Designer is an impactful career pathway. Suits teachers, trainers, HR, subject experts.",
+        "glanceStats": {
+          "entrySalary": "Instructional Designer: ₹6L – ₹11L LPA",
+          "entrySalaryNote": "(indicative entry-level)",
+          "degreeLength": "3–4 years",
+          "studyRoute": "Class 12 / Degree",
+          "demand": "High Growth"
+        },
+        "traits": {
+          "0": "Suits teachers, trainers, HR, subject experts.",
+          "1": "Passionate about continuous learning and analytical thinking",
+          "2": "Effective communication and structured project execution",
+          "3": "Comfortable with modern tools and industry workflows"
+        },
+        "pathwayRoutes": {
+          "0": {
+            "name": "Route 1: Standard Verified Indian Academic Track",
+            "steps": {
+              "0": {
+                "title": "Stage 01",
+                "detail": "Background in teaching, training or HR"
+              },
+              "1": {
+                "title": "Stage 02",
+                "detail": "Upskill in learning design (ADDIE), e-learning tools such as Articulate, assessment design and learning analytics"
+              },
+              "2": {
+                "title": "Stage 03",
+                "detail": "Build a short e-learning course as a portfolio piece"
+              },
+              "3": {
+                "title": "Stage 04",
+                "detail": "Move into corporate L&D or EdTech."
+              }
+            }
+          }
+        },
+        "fees": {
+          "summary": "Courseware & Authoring Tools: ₹15,000 – ₹40,000 total."
+        },
+        "entranceExams": {
+          "0": {
+            "frequency": "Annual / National"
+          },
+          "1": {
+            "frequency": "Annual / National"
+          }
+        },
+        "growthPath": {
+          "0": "Instructional Designer",
+          "1": "Senior L&D Specialist",
+          "2": "L&D Manager",
+          "3": "Head of Learning."
+        },
+        "riasecTraits": {
+          "0": "Career Switcher"
+        }
+      },
+      "switcher": {
+        "keySkills": {
+          "0": "Instructional Design (ADDIE)",
+          "1": "Curriculum Architecture",
+          "2": "LMS Platforms",
+          "3": "Corporate Upskilling",
+          "4": "Miro"
+        }
+      }
+    },
+    "financial-analyst-fpa-risk": {
+      "verified": {
+        "title": "Financial Analyst (FP&A and Risk)",
+        "traitName": "Career Switcher",
+        "pathway": "Background in accounting, banking or audit → Upskill in financial modelling, budgeting and forecasting, Power BI and basic Python → Build a model for a real or public company → Move into FP&A or risk analysis.",
+        "fees": "Certification & Modeling Courses: ₹30,000 – ₹80,000 total.",
+        "incomeRange": "Financial Analyst: ₹8L – ₹15L LPA; Senior Analyst / FP&A Manager: ₹18L – ₹30L LPA; Finance Controller / CFO Track: ₹40L – ₹80L+ LPA.",
+        "growthPath": "Financial Analyst → Senior Analyst or FP&A Manager → Finance Controller or Head of FP&A → CFO track.",
+        "whyItFits": "Suits accountants, CAs, bankers, auditors, credit analysts.",
+        "suits": "Accountants, CAs, bankers, auditors, credit analysts."
+      },
+      "card": {
+        "title": "Financial Analyst (FP&A and Risk)",
+        "category": "Career Switcher Track",
+        "tagline": "Suits accountants, CAs, bankers, auditors, credit analysts.",
+        "summary": "Financial Analyst (FP&A and Risk) is an impactful career pathway. Suits accountants, CAs, bankers, auditors, credit analysts.",
+        "glanceStats": {
+          "entrySalary": "Financial Analyst: ₹8L – ₹15L LPA",
+          "entrySalaryNote": "(indicative entry-level)",
+          "degreeLength": "3–4 years",
+          "studyRoute": "Class 12 / Degree",
+          "demand": "High Growth"
+        },
+        "traits": {
+          "0": "Suits accountants, CAs, bankers, auditors, credit analysts.",
+          "1": "Passionate about continuous learning and analytical thinking",
+          "2": "Effective communication and structured project execution",
+          "3": "Comfortable with modern tools and industry workflows"
+        },
+        "pathwayRoutes": {
+          "0": {
+            "name": "Route 1: Standard Verified Indian Academic Track",
+            "steps": {
+              "0": {
+                "title": "Stage 01",
+                "detail": "Background in accounting, banking or audit"
+              },
+              "1": {
+                "title": "Stage 02",
+                "detail": "Upskill in financial modelling, budgeting and forecasting, Power BI and basic Python"
+              },
+              "2": {
+                "title": "Stage 03",
+                "detail": "Build a model for a real or public company"
+              },
+              "3": {
+                "title": "Stage 04",
+                "detail": "Move into FP&A or risk analysis."
+              }
+            }
+          }
+        },
+        "fees": {
+          "summary": "Certification & Modeling Courses: ₹30,000 – ₹80,000 total."
+        },
+        "entranceExams": {
+          "0": {
+            "frequency": "Annual / National"
+          },
+          "1": {
+            "frequency": "Annual / National"
+          },
+          "2": {
+            "frequency": "Annual / National"
+          }
+        },
+        "growthPath": {
+          "0": "Financial Analyst",
+          "1": "Senior Analyst or FP&A Manager",
+          "2": "Finance Controller or Head of FP&A",
+          "3": "CFO track."
+        },
+        "riasecTraits": {
+          "0": "Career Switcher"
+        }
+      },
+      "switcher": {
+        "keySkills": {
+          "0": "Financial Modeling",
+          "1": "DCF Valuation",
+          "2": "Variance Analysis",
+          "3": "Advanced Excel",
+          "4": "Risk Profiling"
+        }
+      }
+    },
+    "ai-application-developer": {
+      "verified": {
+        "title": "AI Application Developer",
+        "traitName": "Career Switcher",
+        "pathway": "Background in web or backend development → Upskill in Python, LLM APIs, vector databases, RAG and FastAPI → Build 2 working apps, for example a document question-and-answer tool → Move into an AI developer role.",
+        "fees": "Cloud Labs & Specialized Training: ₹15,000 – ₹45,000 total.",
+        "incomeRange": "Starting AI Developer: ₹12L – ₹24L LPA; Senior/Lead AI Engineer: ₹28L – ₹55L LPA; AI Architect: ₹60L – ₹1 Cr+ LPA.",
+        "growthPath": "Software Developer → AI Application Developer → Senior or Lead AI Engineer → AI Architect.",
+        "whyItFits": "Suits web, backend or software developers only.",
+        "suits": "Web, backend or software developers only."
+      },
+      "card": {
+        "title": "AI Application Developer",
+        "category": "Career Switcher Track",
+        "tagline": "Suits web, backend or software developers only.",
+        "summary": "AI Application Developer is an impactful career pathway. Suits web, backend or software developers only.",
+        "glanceStats": {
+          "entrySalary": "Starting AI Developer: ₹12L – ₹24L LPA",
+          "entrySalaryNote": "(indicative entry-level)",
+          "degreeLength": "3–4 years",
+          "studyRoute": "Class 12 / Degree",
+          "demand": "High Growth"
+        },
+        "traits": {
+          "0": "Suits web, backend or software developers only.",
+          "1": "Passionate about continuous learning and analytical thinking",
+          "2": "Effective communication and structured project execution",
+          "3": "Comfortable with modern tools and industry workflows"
+        },
+        "pathwayRoutes": {
+          "0": {
+            "name": "Route 1: Standard Verified Indian Academic Track",
+            "steps": {
+              "0": {
+                "title": "Stage 01",
+                "detail": "Background in web or backend development"
+              },
+              "1": {
+                "title": "Stage 02",
+                "detail": "Upskill in Python, LLM APIs, vector databases, RAG and FastAPI"
+              },
+              "2": {
+                "title": "Stage 03",
+                "detail": "Build 2 working apps, for example a document question-and-answer tool"
+              },
+              "3": {
+                "title": "Stage 04",
+                "detail": "Move into an AI developer role."
+              }
+            }
+          }
+        },
+        "fees": {
+          "summary": "Cloud Labs & Specialized Training: ₹15,000 – ₹45,000 total."
+        },
+        "entranceExams": {
+          "0": {
+            "frequency": "Annual / National"
+          },
+          "1": {
+            "frequency": "Annual / National"
+          },
+          "2": {
+            "frequency": "Annual / National"
+          }
+        },
+        "growthPath": {
+          "0": "Software Developer",
+          "1": "AI Application Developer",
+          "2": "Senior or Lead AI Engineer",
+          "3": "AI Architect."
+        },
+        "riasecTraits": {
+          "0": "Career Switcher"
+        }
+      },
+      "switcher": {
+        "keySkills": {
+          "0": "Python",
+          "1": "FastAPI",
+          "2": "Vector Databases",
+          "3": "LangChain",
+          "4": "Docker"
+        }
+      }
+    },
+    "robotics-and-hardware-engineer": {
+      "card": {
+        "title": "Robotics & Hardware Engineer",
+        "category": "Engineering and Technology",
+        "tagline": "design, construct and deploy autonomous robots, intelligent sensor systems, and smart embedded hardware.",
+        "summary": "Robotics and hardware engineers integrate mechanical kinematics, embedded microcontrollers, sensor arrays, and control algorithms to architect autonomous machines that interact with physical reality.",
+        "glanceStats": {
+          "entrySalary": "₹4–8 LPA",
+          "entrySalaryNote": "(indicative)",
+          "degreeLength": "4 years",
+          "studyRoute": "Class 12 (PCM)",
+          "demand": "High Demand (automation)"
+        },
+        "traits": {
+          "0": "enjoys programming microcontrollers and electronic circuit breadboards",
+          "1": "curious about physical mechanics, gear trains, and motor dynamics",
+          "2": "stays patient while testing, debugging circuits, and soldering",
+          "3": "likes building tangible devices that move, measure and react"
+        },
+        "pathwayRoutes": {
+          "0": {
+            "name": "Route 1: Undergraduate Degree Track",
+            "steps": {
+              "0": {
+                "title": "Class 12 with PCM",
+                "detail": "Complete 10+2 with Physics, Chemistry, and Mathematics."
+              },
+              "1": {
+                "title": "B.Tech in Mechatronics, Robotics or ECE (4 years)",
+                "detail": "Four-year degree covering control theory, kinematics, ROS, and embedded C."
+              },
+              "2": {
+                "title": "Hands-on Hardware Capstone",
+                "detail": "Build functional robotic arm or autonomous mobile robot prototypes."
+              }
+            }
+          }
+        },
+        "entranceExams": {
+          "0": "JEE Main",
+          "1": "JEE Advanced",
+          "2": "BITSAT",
+          "3": "State CETs"
+        },
+        "feeNote": "Premier government institutes offer lower subsidized tuition; private colleges have higher fabrication lab fees.",
+        "payNote": "Starts around ₹4–8 LPA and scales significantly for embedded robotics firmware and computer vision specialists.",
+        "scholarships": {
+          "0": {
+            "desc": "Financial support for women enrolled in AICTE-approved engineering institutions.",
+            "link": "https://www.aicte-india.org"
+          },
+          "1": {
+            "desc": "Merit-cum-means scholarship for technical university scholars.",
+            "link": "https://scholarships.gov.in"
+          },
+          "2": {
+            "desc": "Official government education loan gateway with leading Indian banks.",
+            "link": "https://www.vidyalakshmi.co.in"
+          }
+        },
+        "workplaces": {
+          "0": "Industrial automation and robotics factories",
+          "1": "Drone, defense, and autonomous vehicle innovators",
+          "2": "Warehouse logistics and consumer hardware companies"
+        },
+        "workEnvironment": "Hardware prototyping bays, clean robotics laboratories, testing environments, and electronic workbenches.",
+        "accessibilityNote": "Adaptive assistive engineering tools facilitate careers for specially-abled engineers.",
+        "growthChain": {
+          "0": "Graduate hardware engineer",
+          "1": "Robotics systems engineer",
+          "2": "Lead mechatronics architect",
+          "3": "Director of robotics engineering"
+        },
+        "specialisations": {
+          "0": "Autonomous navigation (ROS/SLAM)",
+          "1": "Embedded firmware & RTOS",
+          "2": "Robotic manipulation & kinematics",
+          "3": "Sensor fusion & LiDAR"
+        },
+        "pros": {
+          "0": "Directly create tangible physical machines that transform industries",
+          "1": "Rapidly booming global market in drones, logistics, and medical robotics",
+          "2": "Stimulating cross-disciplinary union of coding, electronics, and physics"
+        },
+        "challenges": {
+          "0": "Hardware iteration and component lead times take longer than pure software",
+          "1": "Requires constant patience when troubleshooting electronic bugs and signal noise",
+          "2": "Prototyping equipment can be capital intensive"
+        },
+        "riasecTraits": {
+          "0": "Realistic",
+          "1": "Investigative"
+        }
+      }
+    },
+    "aerospace-and-space-hardware-engineer": {
+      "card": {
+        "title": "Aerospace & Space Hardware Engineer",
+        "category": "Engineering and Technology",
+        "tagline": "design, model and assemble satellite payloads, spacecraft propulsion systems, and atmospheric avionics.",
+        "summary": "Aerospace engineers pioneer spacecraft architectures, propulsion mechanisms, satellite communication arrays, and thermal shielding required to survive the extremes of atmospheric flight and deep space vacuum.",
+        "glanceStats": {
+          "entrySalary": "₹5–9 LPA",
+          "entrySalaryNote": "(indicative)",
+          "degreeLength": "4 years",
+          "studyRoute": "Class 12 (PCM)",
+          "demand": "Exponential (NewSpace & ISRO)"
+        },
+        "traits": {
+          "0": "fascinated by rocketry, orbital mechanics, and space exploration",
+          "1": "rigorous attention to zero-defect engineering and safety margins",
+          "2": "enjoys thermodynamics, aerodynamics, and structural physics",
+          "3": "loves complex simulations and CAD structural modelling"
+        },
+        "pathwayRoutes": {
+          "0": {
+            "name": "Route 1: Aerospace Engineering Degree Track",
+            "steps": {
+              "0": {
+                "title": "Class 12 with PCM",
+                "detail": "Complete 10+2 with high scores in Physics and Mathematics."
+              },
+              "1": {
+                "title": "B.Tech in Aerospace or Avionics (4 years)",
+                "detail": "Four-year program focusing on propulsion, orbital mechanics, avionics, and aerodynamics."
+              },
+              "2": {
+                "title": "Research Project / ISRO or Private Space Internship",
+                "detail": "Work on cubesat payloads or launch vehicle subsystem testing."
+              }
+            }
+          }
+        },
+        "entranceExams": {
+          "0": "JEE Advanced (for IIST / IITs)",
+          "1": "JEE Main",
+          "2": "IIST Admission Test"
+        },
+        "feeNote": "IIST offers sponsored tuition with service bonds; IITs offer standard central government subsidies.",
+        "payNote": "Starts at ₹5–9 LPA with premium scales in private spacetech startups and defense research organizations.",
+        "scholarships": {
+          "0": {
+            "desc": "Full fee assistance for eligible students maintaining prescribed CGPA thresholds.",
+            "link": "https://www.iist.ac.in"
+          },
+          "1": {
+            "desc": "Central sector schemes for higher technical and research education.",
+            "link": "https://scholarships.gov.in"
+          },
+          "2": {
+            "desc": "Government educational loan assistance with leading banking institutions.",
+            "link": "https://www.vidyalakshmi.co.in"
+          }
+        },
+        "workplaces": {
+          "0": "National space agencies and defense research organizations",
+          "1": "Private satellite and launch vehicle manufacturers",
+          "2": "Avionics, navigation, and telecommunications contractors"
+        },
+        "workEnvironment": "Clean rooms, vibration test chambers, wind tunnels, and computational simulation offices.",
+        "accessibilityNote": "Computational aerodynamics and mission planning roles are fully accessible.",
+        "growthChain": {
+          "0": "Graduate propulsion or avionics trainee",
+          "1": "Spacecraft systems engineer",
+          "2": "Subsystem lead / Mission payload engineer",
+          "3": "Chief spacecraft architect / Program director"
+        },
+        "specialisations": {
+          "0": "Launch vehicle propulsion",
+          "1": "Satellite avionics & telemetry",
+          "2": "Orbital trajectory optimization",
+          "3": "Thermal protection & space structures"
+        },
+        "pros": {
+          "0": "Work on projects that reach outer space and redefine humanity's horizons",
+          "1": "Flourishing private spacetech ecosystem in India (Skyroot, Agnikul, Pixxel)",
+          "2": "Highest standards of intellectual and engineering rigor"
+        },
+        "challenges": {
+          "0": "Zero room for error—hardware cannot be serviced once launched into orbit",
+          "1": "Long development cycles with multi-stage certification processes",
+          "2": "Highly competitive entry into top research institutions"
+        },
+        "riasecTraits": {
+          "0": "Realistic",
+          "1": "Investigative"
+        }
+      }
+    }
   }
 }

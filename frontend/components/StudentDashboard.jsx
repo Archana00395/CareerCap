@@ -52,6 +52,7 @@ import ConfettiSparkles from '@/components/ConfettiSparkles';
 import ResultsChatbot from '@/components/ResultsChatbot';
 import LanguageSwitcher from '@/components/LanguageSwitcher';
 import { useLanguage } from '@/lib/i18n/LanguageContext';
+import { careerTranslation } from '@/lib/i18n/careerCatalog';
 import { LANGUAGES } from '@/lib/i18n/languages';
 
 // RIASEC Holland Code Types Definition
@@ -196,7 +197,7 @@ const CAREER_DATABASE = {
 };
 
 export default function StudentDashboardComponent() {
-  const { language, setLanguage, t } = useLanguage();
+  const { language, setLanguage, t, hasTranslation } = useLanguage();
   const [mounted, setMounted] = useState(false);
 
   useEffect(() => {
@@ -813,7 +814,7 @@ export default function StudentDashboardComponent() {
         <div className="flex flex-col items-center gap-3">
           <div className="h-9 w-9 rounded-full border-2 border-[#D4A034] border-t-transparent animate-spin" />
           <span className="font-mono text-xs text-[#D4A034] tracking-wider uppercase font-semibold">
-            Loading Student Dashboard...
+            {t('common.loading', {}, 'Loading...')}
           </span>
         </div>
       </div>
@@ -910,7 +911,7 @@ export default function StudentDashboardComponent() {
               </span>
               <div>
                 <span className="font-serif font-bold text-base text-white group-hover:text-[#D4A034] transition-colors tracking-wide">PathFinders</span>
-                <span className="block text-[0.58rem] font-mono text-slate-400 uppercase tracking-widest">STUDENT DASHBOARD</span>
+                <span className="block text-[0.58rem] font-mono text-slate-400 uppercase tracking-widest">{t('studentDashboard.title', {}, 'Student Expedition Dashboard')}</span>
               </div>
             </Link>
 
@@ -941,8 +942,8 @@ export default function StudentDashboardComponent() {
                 <LayoutDashboard className="h-4 w-4" />
               </div>
               <div className="flex-1 min-w-0">
-                <span className="font-bold text-sm block text-white">Dashboard</span>
-                <span className="text-[0.65rem] text-slate-400 font-mono block">Overview &amp; Stats</span>
+                <span className="font-bold text-sm block text-white">{t('studentDashboard.overviewTab', {}, 'Overview & Stats')}</span>
+                <span className="text-[0.65rem] text-slate-400 font-mono block">{t('studentDashboard.overviewTab', {}, 'Overview & Stats')}</span>
               </div>
             </button>
 
@@ -1324,7 +1325,7 @@ export default function StudentDashboardComponent() {
                   >
                     <div className="flex items-center gap-2.5">
                       <span className="text-base">⚙️</span>
-                      <span>Settings</span>
+                      <span>{t('studentDashboard.settingsTab', {}, 'Preferences')}</span>
                     </div>
                     <span className="text-[0.65rem] font-mono bg-[#D4A034]/20 border border-[#D4A034]/40 text-[#D4A034] px-1.5 py-0.5 rounded font-bold">
                       New
@@ -1852,7 +1853,7 @@ export default function StudentDashboardComponent() {
                 <div className="grid grid-cols-1 md:grid-cols-3 gap-6">
                   {recommendedCareers.map((career) => (
                     <div
-                      key={career.title}
+                      key={career.id}
                       className={`border rounded-3xl p-6 shadow-md flex flex-col justify-between transition-all hover:scale-[1.01] hover:shadow-xl ${
                         isDark ? 'bg-[#101B2E] border-slate-700/80 text-white hover:border-[#D4A034]' : 'bg-white border-[#E6DCC8] text-[#1C2536] hover:border-[#B8860B]'
                       }`}
@@ -1866,17 +1867,22 @@ export default function StudentDashboardComponent() {
                               ★ {career.match || 96}% Match
                             </span>
                             <span className="block text-[0.68rem] font-mono text-emerald-400 mt-1">
-                              ● {career.outlook || 'High Demand'}
+                              ● {careerTranslation(t, career.slug, 'student', 'outlook', career.outlook || 'High Demand', language, hasTranslation)}
                             </span>
                           </div>
                         </div>
 
                         <h4 className={`font-serif text-lg font-bold mb-2 ${isDark ? 'text-white' : 'text-[#1C2536]'}`}>
-                          {career.title}
+                          {careerTranslation(t, career.slug, 'student', 'title', career.title, language, hasTranslation)}
                         </h4>
+                        {language !== 'en' && !hasTranslation(`careerCatalog.${career.slug}.student.title`) && (
+                          <span className="inline-flex mb-2 px-2 py-0.5 rounded-full text-[0.62rem] font-mono bg-amber-500/10 border border-amber-500/30 text-amber-300">
+                            {t('common.availableEnglishOnly', {}, 'Available in English only')}
+                          </span>
+                        )}
 
                         <p className={`text-xs mb-4 leading-relaxed ${isDark ? 'text-slate-300' : 'text-stone-600'}`}>
-                          {career.desc}
+                          {careerTranslation(t, career.slug, 'student', 'desc', career.desc, language, hasTranslation)}
                         </p>
 
                         {/* Required Skills */}
@@ -1885,14 +1891,14 @@ export default function StudentDashboardComponent() {
                             Core Required Skills:
                           </span>
                           <div className="flex flex-wrap gap-1.5">
-                            {career.skills?.map((sk) => (
+                            {career.skills?.map((sk, index) => (
                               <span
                                 key={sk}
                                 className={`text-[0.7rem] font-mono px-2 py-0.5 rounded-md border ${
                                   isDark ? 'bg-slate-900 border-slate-700 text-slate-300' : 'bg-stone-100 border-stone-200 text-stone-700'
                                 }`}
                               >
-                                {sk}
+                                {careerTranslation(t, career.slug, 'student', `skills.${index}`, sk, language, hasTranslation)}
                               </span>
                             ))}
                           </div>
@@ -1915,7 +1921,7 @@ export default function StudentDashboardComponent() {
                             type="button"
                             onClick={() => {
                               setSelectedCareer(career);
-                              showToast(`🚀 Selected ${career.title}! Opening Roadmap...`);
+                              showToast(`🚀 Selected ${careerTranslation(t, career.slug, 'student', 'title', career.title, language, hasTranslation)}! Opening Roadmap...`);
                               setActiveNav('roadmap');
                             }}
                             className={`py-2 px-3 rounded-xl font-semibold text-xs border transition-all flex items-center justify-center gap-1 cursor-pointer ${
@@ -2104,6 +2110,7 @@ export default function StudentDashboardComponent() {
                     workingStyle: sliderAnswers,
                     topCareers: recommendedCareers.slice(0, 3).map((c) => ({
                       title: c.title,
+                      slug: c.slug,
                       match: c.match || 96,
                       outlook: c.outlook || 'High Demand',
                       desc: c.desc || '',
@@ -2816,7 +2823,7 @@ export default function StudentDashboardComponent() {
             ) : (
               <div className="grid grid-cols-1 md:grid-cols-3 gap-6">
                 {recommendedCareers.map((career) => (
-                  <div key={career.title} className={`border rounded-3xl p-6 shadow-sm flex flex-col justify-between transition-colors ${
+                  <div key={career.id} className={`border rounded-3xl p-6 shadow-sm flex flex-col justify-between transition-colors ${
                     isDark ? 'bg-[#101B2E] border-slate-700/80 text-white hover:border-[#D4A034]' : 'bg-white border-[#E6DCC8] text-[#1C2536] hover:border-[#B8860B]'
                   }`}>
                     <div>
@@ -2827,12 +2834,12 @@ export default function StudentDashboardComponent() {
                             ★ {career.match || 96}% Match
                           </span>
                           <span className="block text-[0.68rem] font-mono text-emerald-400 mt-1">
-                            ● {career.outlook || 'High Demand'}
+                            ● {careerTranslation(t, career.slug, 'student', 'outlook', career.outlook || 'High Demand', language, hasTranslation)}
                           </span>
                         </div>
                       </div>
-                      <h3 className={`font-serif text-lg font-bold mb-2 ${isDark ? 'text-white' : 'text-[#1C2536]'}`}>{career.title}</h3>
-                      <p className={`text-xs mb-3 leading-relaxed ${isDark ? 'text-slate-300' : 'text-stone-600'}`}>{career.desc}</p>
+                      <h3 className={`font-serif text-lg font-bold mb-2 ${isDark ? 'text-white' : 'text-[#1C2536]'}`}>{careerTranslation(t, career.slug, 'student', 'title', career.title, language, hasTranslation)}</h3>
+                      <p className={`text-xs mb-3 leading-relaxed ${isDark ? 'text-slate-300' : 'text-stone-600'}`}>{careerTranslation(t, career.slug, 'student', 'desc', career.desc, language, hasTranslation)}</p>
 
                       {career.matchReason && (
                         <p className="text-[0.68rem] font-mono text-emerald-400 mb-3 bg-emerald-500/10 border border-emerald-500/20 px-2.5 py-1 rounded-md">
@@ -2845,14 +2852,14 @@ export default function StudentDashboardComponent() {
                           Core Required Skills:
                         </span>
                         <div className="flex flex-wrap gap-1.5">
-                          {career.skills?.map((sk) => (
+                          {career.skills?.map((sk, index) => (
                             <span
                               key={sk}
                               className={`text-[0.7rem] font-mono px-2 py-0.5 rounded-md border ${
                                 isDark ? 'bg-slate-900 border-slate-700 text-slate-300' : 'bg-stone-100 border-stone-200 text-stone-700'
                               }`}
                             >
-                              {sk}
+                              {careerTranslation(t, career.slug, 'student', `skills.${index}`, sk, language, hasTranslation)}
                             </span>
                           ))}
                         </div>
@@ -2873,7 +2880,7 @@ export default function StudentDashboardComponent() {
                         type="button"
                         onClick={() => {
                           setSelectedCareer(career);
-                          showToast(`🚀 Selected ${career.title}! Roadmap unlocked.`);
+                          showToast(`🚀 Selected ${careerTranslation(t, career.slug, 'student', 'title', career.title, language, hasTranslation)}! Roadmap unlocked.`);
                           setActiveNav('roadmap');
                         }}
                         className={`w-full sm:w-auto py-2.5 px-3.5 rounded-full font-semibold text-xs border transition-all flex items-center justify-center gap-1 cursor-pointer ${
@@ -3110,7 +3117,7 @@ export default function StudentDashboardComponent() {
                     </span>
                     <div>
                       <h3 className="font-serif font-bold text-lg text-white leading-tight flex items-center gap-2">
-                        Settings &amp; Preferences
+                        {t('settings.title', {}, 'Account & Preferences')}
                         <span className="text-[0.65rem] font-mono bg-[#D4A034]/20 border border-[#D4A034]/40 text-[#D4A034] px-2 py-0.5 rounded-full uppercase">
                           {activeRoleSettings === 'student' ? 'Student' : activeRoleSettings === 'parent' ? 'Parent' : 'Switcher'} View
                         </span>

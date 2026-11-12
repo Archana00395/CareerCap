@@ -8,8 +8,12 @@ import { getSupabaseBrowserClient } from '@/lib/supabase/client';
 import { profileFromSupabaseUser } from '@/lib/supabase/profile';
 import { userProfileService } from '@/lib/userProfileService';
 import GrainOverlay from '@/components/GrainOverlay';
+import LanguageSwitcher from '@/components/LanguageSwitcher';
+import { useLanguage } from '@/lib/i18n/LanguageContext';
+import { localizeErrorMessage } from '@/lib/i18n/errorMessages';
 
 export default function VerifyPhonePage() {
+  const { t } = useLanguage();
   const router = useRouter();
   const [user, setUser] = useState(null);
   const [code, setCode] = useState('');
@@ -115,17 +119,18 @@ export default function VerifyPhonePage() {
       <div className="absolute inset-0 bg-ink-deep/75" />
       <GrainOverlay />
       <section className="relative z-10 w-full max-w-md rounded-3xl border border-parchment/15 bg-ink-deep/90 p-8 shadow-2xl">
+        <div className="mb-5 flex justify-end"><LanguageSwitcher compact /></div>
         <div className="mb-6 text-center">
           <div className="mx-auto mb-4 flex h-14 w-14 items-center justify-center rounded-full border border-brass/50 bg-brass/10 text-brass-bright">
             {loading ? <Compass className="h-7 w-7 animate-spin" /> : <Phone className="h-7 w-7" />}
           </div>
-          <h1 className="font-display text-2xl font-semibold">Verify your phone</h1>
+          <h1 className="font-display text-2xl font-semibold">{t('verification.title', {}, 'Verify your phone')}</h1>
           <p className="mt-2 text-sm text-fog/75">
-            Your email is verified. Confirm your mobile number to finish setting up your account.
+            {t('verification.description', {}, 'Your email is verified. Confirm your mobile number to finish setting up your account.')}
           </p>
         </div>
 
-        {error && <p role="alert" className="mb-4 rounded-xl border border-red-500/40 bg-red-500/10 p-3 text-sm text-red-200">{error}</p>}
+        {error && <p role="alert" className="mb-4 rounded-xl border border-red-500/40 bg-red-500/10 p-3 text-sm text-red-200">{localizeErrorMessage(error, t)}</p>}
         {notice && <p role="status" className="mb-4 rounded-xl border border-emerald-500/40 bg-emerald-500/10 p-3 text-sm text-emerald-200">{notice}</p>}
 
         {!loading && (
@@ -140,7 +145,7 @@ export default function VerifyPhonePage() {
               <Mail className="h-4 w-4" />
               {sending ? 'Sending code…' : 'Send or resend SMS code'}
             </button>
-            <label htmlFor="phone-otp" className="block text-xs font-mono uppercase tracking-wider text-fog/75">SMS verification code</label>
+            <label htmlFor="phone-otp" className="block text-xs font-mono uppercase tracking-wider text-fog/75">{t('verification.codeLabel', {}, 'SMS verification code')}</label>
             <input
               id="phone-otp"
               inputMode="numeric"
@@ -162,7 +167,7 @@ export default function VerifyPhonePage() {
         )}
 
         <p className="mt-6 text-center text-xs text-fog/60">
-          Need to start over? <Link href="/register" className="text-brass-bright hover:underline">Return to registration</Link>
+          {t('verification.restartPrompt', {}, 'Need to start over?')} <Link href="/register" className="text-brass-bright hover:underline">{t('verification.returnRegistration', {}, 'Return to registration')}</Link>
         </p>
       </section>
     </main>

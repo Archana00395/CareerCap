@@ -23,6 +23,7 @@ import GrainOverlay from '@/components/GrainOverlay';
 import LanguageSwitcher from '@/components/LanguageSwitcher';
 import { userProfileService } from '@/lib/userProfileService';
 import { useLanguage } from '@/lib/i18n/LanguageContext';
+import { localizeErrorMessage } from '@/lib/i18n/errorMessages';
 
 const EDUCATION_LEVELS = [
   { id: 'Class 8–10', label: 'Class 8–10', desc: 'High School (Foundational Phase)', icon: School },
@@ -435,13 +436,13 @@ function AcademicBackgroundContent() {
           <div className="text-center sm:text-left mb-8">
             <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-brass/15 border border-brass/30 text-brass-bright text-xs font-mono font-medium mb-3">
               <GraduationCap className="h-3.5 w-3.5" />
-              Student Academic Background
+              {t('academicBackground.badge', {}, 'Student Academic Background')}
             </div>
             <h1 className="font-display text-2xl sm:text-3xl font-semibold text-parchment mb-2">
-              Welcome, {displayName}! Map your academic coordinates.
+              {t('academicBackground.welcome', { name: displayName }, 'Welcome, {name}! Map your academic coordinates.')}
             </h1>
             <p className="text-sm text-fog/75 max-w-xl">
-              PathFinders weighs your education level, semester/class, and favorite subjects together so the career roadmaps recommended for you fit who you truly are.
+              {t('academicBackground.description', {}, 'PathFinders uses your education level, year or class, and favorite subjects to recommend career routes that fit you.')}
             </p>
           </div>
 
@@ -453,7 +454,7 @@ function AcademicBackgroundContent() {
               className="mb-6 p-4 rounded-xl border border-red-500/40 bg-red-500/10 text-red-300 text-xs font-mono flex items-start gap-2.5"
             >
               <AlertCircle className="h-4 w-4 text-red-400 shrink-0 mt-0.5" />
-              <span>{error}</span>
+              <span>{localizeErrorMessage(error, t)}</span>
             </motion.div>
           )}
 
@@ -461,7 +462,7 @@ function AcademicBackgroundContent() {
             {/* 1. Education Level (Includes Postgraduate) */}
             <div>
               <label className="block text-xs font-mono uppercase tracking-wider text-fog/80 mb-2.5 font-semibold">
-                1. Where are you currently studying? *
+                {t('academicBackground.educationPrompt', {}, '1. Where are you currently studying?')} *
               </label>
               <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-3">
                 {EDUCATION_LEVELS.map((lvl) => {
@@ -503,14 +504,14 @@ function AcademicBackgroundContent() {
             {/* 2. Personal Coordinates & Institution Details (With Age) */}
             <div className="space-y-4 pt-2">
               <label className="block text-xs font-mono uppercase tracking-wider text-fog/80 font-semibold">
-                2. Personal Coordinates &amp; Institution Details *
+                {t('academicBackground.personalPrompt', {}, '2. Personal Details & Institution')} *
               </label>
 
               <div className="grid grid-cols-1 sm:grid-cols-12 gap-4">
                 {/* Age Input */}
                 <div className="sm:col-span-3">
                   <label className="block text-xs text-fog/70 mb-1.5 font-medium">
-                    Age *
+                    {t('academicBackground.age', {}, 'Age')} *
                   </label>
                   <div className="relative">
                     <Calendar className="absolute left-3.5 top-1/2 -translate-y-1/2 h-4 w-4 text-fog/50" />
@@ -864,7 +865,7 @@ function AcademicBackgroundContent() {
                 disabled={isSubmitting || isTransitioning}
                 className="w-full sm:w-auto inline-flex items-center justify-center gap-2 rounded-full bg-gradient-to-r from-brass via-brass-bright to-brass px-8 py-3.5 text-sm font-semibold text-ink-deep shadow-[0_4px_20px_rgba(217,165,72,0.4)] hover:shadow-[0_6px_28px_rgba(217,165,72,0.6)] transition-all hover:scale-105 active:scale-95 cursor-pointer font-mono order-1 sm:order-2"
               >
-                <span>Complete Academic Profile &amp; Start Rapid Fire</span>
+                <span>{t('academicBackground.submit', {}, 'Complete Academic Profile & Start Rapid Fire')}</span>
                 <ArrowRight className="h-4 w-4" />
               </button>
             </div>
@@ -917,9 +918,14 @@ function AcademicBackgroundContent() {
   );
 }
 
+function AcademicBackgroundLoading() {
+  const { t } = useLanguage();
+  return <div className="p-8 text-center text-parchment font-mono">{t('academicBackground.loading', {}, 'Loading Academic Profile...')}</div>;
+}
+
 export default function AcademicBackgroundPage() {
   return (
-    <Suspense fallback={<div className="p-8 text-center text-parchment font-mono">Loading Academic Profile...</div>}>
+    <Suspense fallback={<AcademicBackgroundLoading />}>
       <AcademicBackgroundContent />
     </Suspense>
   );

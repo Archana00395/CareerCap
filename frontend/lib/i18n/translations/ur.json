@@ -24,7 +24,9 @@
     "returnHome": "ہوم پیج پر واپس جائیں",
     "availableEnglishOnly": "صرف انگریزی میں دستیاب ہے",
     "suggested": "تجویز کردہ",
-    "stepProgress": "مرحلہ {current} از {total}"
+    "stepProgress": "مرحلہ {current} از {total}",
+    "logout": "Log out",
+    "loggingOut": "Signing out?"
   },
   "navigation": {
     "brand": "PathFinders",
@@ -258,7 +260,11 @@
   "errors": {
     "generic": "کچھ غیر متوقع خرابی پیش آگئی۔ براہ کرم دوبارہ کوشش کریں۔",
     "network": "کنکشن منقطع ہو گیا۔ براہ کرم اپنا انٹرنیٹ چیک کریں۔",
-    "notFound": "آپ جو صفحہ تلاش کر رہے ہیں وہ موجود نہیں ہے۔"
+    "notFound": "آپ جو صفحہ تلاش کر رہے ہیں وہ موجود نہیں ہے۔",
+    "validation": "نمایاں کی گئی معلومات دیکھ کر دوبارہ کوشش کریں۔",
+    "signIn": "سائن اِن نہیں ہو سکا۔ اپنا ای میل اور پاس ورڈ دیکھیں۔",
+    "account": "اکاؤنٹ کی درخواست مکمل نہیں ہو سکی۔ دوبارہ کوشش کریں۔",
+    "verification": "فون کی تصدیق نہیں ہو سکی۔ نیا کوڈ منگوا کر دوبارہ کوشش کریں۔"
   },
   "switcher": {
     "title": "اپنی زبان منتخب کریں",
@@ -325,5 +331,49 @@
     "savedToList": "فہرست میں محفوظ کیا گیا",
     "roadmapUnlocked": "روڈ میپ ان لاک ہو گیا",
     "topInterestsMatch": "آپ کے بنیادی رجحانات: {traits} اس راستے سے مطابقت رکھتے ہیں"
+  },
+  "rapidFire": {
+    "title": "Welcome to Rapid Fire, {name}!",
+    "intro": "Before the detailed questionnaire, explore how you naturally think, make decisions, weigh options, and respond to unexpected situations."
+  },
+  "verification": {
+    "title": "Verify your phone",
+    "description": "Your email is verified. Confirm your mobile number to finish setting up your account.",
+    "sendCode": "Send or resend SMS code",
+    "sendingCode": "Sending code...",
+    "codeLabel": "SMS verification code",
+    "verifyButton": "Verify and finish registration",
+    "verifying": "Verifying...",
+    "restartPrompt": "Need to start over?",
+    "returnRegistration": "Return to registration"
+  },
+  "adaptiveAssessment": {
+    "eyebrow": "Person B - Adaptive Assessment",
+    "title": "A Few More Questions",
+    "completedCount": "{count} completed",
+    "completed": "Adaptive questions completed!",
+    "saved": "Your responses have been saved to your student profile.",
+    "question": "QUESTION {number}",
+    "instruction": "Choose the answer that best describes your approach. There are no right or wrong answers."
+  },
+  "parentLink": {
+    "title": "Link Child Account",
+    "privacyHeading": "Student Ownership & Privacy First",
+    "hasAccount": "My child has an account",
+    "noAccount": "Doesn't have an account yet",
+    "emailLabel": "Child's Registered PathFinders Email",
+    "inviteButton": "Generate 7-Day Student Invite Link",
+    "resend": "Resend Notification",
+    "denied": "Request Not Approved"
+  },
+  "academicBackground": {
+    "badge": "Student Academic Background",
+    "welcome": "Welcome, {name}! Map your academic coordinates.",
+    "description": "PathFinders uses your education level, year or class, and favorite subjects to recommend career routes that fit you.",
+    "educationPrompt": "1. Where are you currently studying?",
+    "personalPrompt": "2. Personal Details & Institution",
+    "age": "Age",
+    "submit": "Complete Academic Profile & Start Rapid Fire",
+    "loading": "Loading Academic Profile..."
   }
 }

@@ -54,6 +54,7 @@ import {
 import ConfettiSparkles from '@/components/ConfettiSparkles';
 import LanguageSwitcher from '@/components/LanguageSwitcher';
 import { useLanguage } from '@/lib/i18n/LanguageContext';
+import { careerTranslation } from '@/lib/i18n/careerCatalog';
 import { userProfileService } from '@/lib/userProfileService';
 import LogoutButton from '@/components/LogoutButton';
 import {
@@ -348,7 +349,7 @@ const UPSKILLING_COURSES = [
 ];
 
 export default function CareerSwitcherDashboard() {
-  const { t } = useLanguage();
+  const { language, t, hasTranslation } = useLanguage();
   const [mounted, setMounted] = useState(false);
 
   useEffect(() => {
@@ -650,7 +651,7 @@ export default function CareerSwitcherDashboard() {
         <div className="flex flex-col items-center gap-3">
           <div className="h-9 w-9 rounded-full border-2 border-[#D4A034] border-t-transparent animate-spin" />
           <span className="font-mono text-xs text-[#D4A034] tracking-wider uppercase font-semibold">
-            Loading Career Switcher Portal...
+            {t('common.loading', {}, 'Loading...')}
           </span>
         </div>
       </div>
@@ -772,7 +773,7 @@ export default function CareerSwitcherDashboard() {
                 <LayoutDashboard className="h-4 w-4" />
               </div>
               <div className="flex-1 min-w-0">
-                <span className="font-bold text-sm block text-white">Dashboard</span>
+                <span className="font-bold text-sm block text-white">{t('studentDashboard.overviewTab', {}, 'Overview & Stats')}</span>
                 <span className="text-[0.65rem] text-slate-400 font-mono block">Milestones &amp; Pivot Stats</span>
               </div>
             </button>
@@ -1275,12 +1276,12 @@ export default function CareerSwitcherDashboard() {
                       Critical Target Skills:
                     </span>
                     <div className="flex flex-wrap gap-2">
-                      {activeCareer.keySkills.map((skill) => (
+                      {activeCareer.keySkills.map((skill, index) => (
                         <span
                           key={skill}
                           className="px-2.5 py-1 rounded-lg text-xs font-mono font-medium bg-[#D4A034]/10 border border-[#D4A034]/30 text-[#D4A034]"
                         >
-                          {skill}
+                          {careerTranslation(t, activeCareer.slug, 'switcher', `keySkills.${index}`, skill, language, hasTranslation)}
                         </span>
                       ))}
                     </div>
@@ -1421,9 +1422,14 @@ export default function CareerSwitcherDashboard() {
                           {career.timeline}
                         </span>
                       </div>
-                      <h4 className="font-serif font-bold text-base line-clamp-1">{career.title}</h4>
+                      <h4 className="font-serif font-bold text-base line-clamp-1">{careerTranslation(t, career.slug, 'verified', 'title', career.title, language, hasTranslation)}</h4>
+                      {language !== 'en' && !hasTranslation(`careerCatalog.${career.slug}.verified.title`) && (
+                        <span className="inline-flex mt-1 px-2 py-0.5 rounded-full text-[0.6rem] font-mono bg-amber-500/10 border border-amber-500/30 text-amber-300">
+                          {t('common.availableEnglishOnly', {}, 'Available in English only')}
+                        </span>
+                      )}
                       <p className={`text-xs mt-1.5 line-clamp-2 ${isDark ? 'text-slate-300' : 'text-stone-600'}`}>
-                        {career.suits}
+                        {careerTranslation(t, career.slug, 'verified', 'whyItFits', career.suits, language, hasTranslation)}
                       </p>
                     </div>
 
@@ -1833,7 +1839,7 @@ export default function CareerSwitcherDashboard() {
                     AI-CURATED PIVOT MATCHES
                   </div>
                   <h2 className={`font-serif text-2xl sm:text-3xl font-bold ${isDark ? 'text-white' : 'text-[#1C2536]'}`}>
-                    Personalized Career Switch Options
+                    {t('portals.switchTitle', {}, 'Career switch')}
                   </h2>
                   <p className={`text-xs sm:text-sm max-w-2xl leading-relaxed ${isDark ? 'text-slate-300' : 'text-stone-600'}`}>
                     Synthesized from your 12 assessment answers, 10 Rapid Fire behavioral signals, and verified salary &amp; hiring benchmarks across India and global tech hubs.
@@ -1876,7 +1882,7 @@ export default function CareerSwitcherDashboard() {
                             MATCH #{index + 1} • {career.traitCode}
                           </span>
                           <h3 className={`font-serif text-xl sm:text-2xl font-bold mt-0.5 ${isDark ? 'text-white' : 'text-[#1C2536]'}`}>
-                            {career.title}
+                            {careerTranslation(t, career.slug, 'verified', 'title', career.title, language, hasTranslation)}
                           </h3>
                         </div>
                         <span className="px-3 py-1 rounded-full bg-[#D4A034]/15 border border-[#D4A034]/40 text-[#D4A034] font-mono font-bold text-xs shrink-0">
@@ -1886,7 +1892,7 @@ export default function CareerSwitcherDashboard() {
 
                       {/* Who it suits */}
                       <p className={`text-xs sm:text-sm leading-relaxed mb-4 ${isDark ? 'text-slate-300' : 'text-stone-600'}`}>
-                        {career.suits}
+                        {careerTranslation(t, career.slug, 'verified', 'whyItFits', career.suits, language, hasTranslation)}
                       </p>
 
                       {/* Metrics Pill Grid */}
@@ -1906,7 +1912,7 @@ export default function CareerSwitcherDashboard() {
                         isDark ? 'bg-slate-900/40 border-slate-800 text-slate-300' : 'bg-stone-50 border-stone-200 text-stone-700'
                       }`}>
                         <span className="text-[0.65rem] uppercase text-slate-400 block mb-0.5">Growth Ladder</span>
-                        <span className="font-semibold">{career.growth}</span>
+                        <span className="font-semibold">{careerTranslation(t, career.slug, 'verified', 'growthPath', career.growth, language, hasTranslation)}</span>
                       </div>
 
                       {/* Key Skills Tags */}
@@ -1915,12 +1921,12 @@ export default function CareerSwitcherDashboard() {
                           Core Competencies
                         </span>
                         <div className="flex flex-wrap gap-1.5">
-                          {career.keySkills.map((s) => (
+                          {career.keySkills.map((s, index) => (
                             <span
                               key={s}
                               className="px-2 py-0.5 rounded-md text-[0.7rem] font-mono bg-[#D4A034]/10 border border-[#D4A034]/25 text-[#D4A034]"
                             >
-                              {s}
+                              {careerTranslation(t, career.slug, 'switcher', `keySkills.${index}`, s, language, hasTranslation)}
                             </span>
                           ))}
                         </div>
@@ -1943,7 +1949,7 @@ export default function CareerSwitcherDashboard() {
                         onClick={() => {
                           setSelectedCareerSlug(career.slug);
                           setActiveNav('roadmap');
-                          showToast(`🚀 Selected ${career.title}! Customized Roadmap unlocked.`);
+                          showToast(`🚀 Selected ${careerTranslation(t, career.slug, 'verified', 'title', career.title, language, hasTranslation)}! Customized Roadmap unlocked.`);
                         }}
                         className={`py-2.5 px-4 rounded-xl border font-mono text-xs font-bold transition-all cursor-pointer flex items-center gap-1.5 ${
                           isSelected
@@ -2332,11 +2338,11 @@ export default function CareerSwitcherDashboard() {
                     </div>
 
                     <h3 className={`font-serif text-lg sm:text-xl font-bold ${isDark ? 'text-white' : 'text-[#1C2536]'}`}>
-                      {career.title}
+                      {careerTranslation(t, career.slug, 'verified', 'title', career.title, language, hasTranslation)}
                     </h3>
 
                     <p className={`text-xs mt-2 line-clamp-3 leading-relaxed ${isDark ? 'text-slate-300' : 'text-stone-600'}`}>
-                      {career.suits}
+                      {careerTranslation(t, career.slug, 'verified', 'whyItFits', career.suits, language, hasTranslation)}
                     </p>
 
                     <div className="space-y-1.5 mt-4">
@@ -2344,12 +2350,12 @@ export default function CareerSwitcherDashboard() {
                         Skills Required
                       </span>
                       <div className="flex flex-wrap gap-1.5">
-                        {career.keySkills.slice(0, 4).map((s) => (
+                        {career.keySkills.slice(0, 4).map((s, index) => (
                           <span
                             key={s}
                             className="px-2 py-0.5 rounded text-[0.68rem] font-mono bg-[#D4A034]/10 border border-[#D4A034]/30 text-[#D4A034]"
                           >
-                            {s}
+                            {careerTranslation(t, career.slug, 'switcher', `keySkills.${index}`, s, language, hasTranslation)}
                           </span>
                         ))}
                       </div>
@@ -2370,7 +2376,7 @@ export default function CareerSwitcherDashboard() {
                       onClick={() => {
                         setSelectedCareerSlug(career.slug);
                         setActiveNav('roadmap');
-                        showToast(`Selected ${career.title} as target roadmap!`);
+                        showToast(`Selected ${careerTranslation(t, career.slug, 'verified', 'title', career.title, language, hasTranslation)} as target roadmap!`);
                       }}
                       className="px-3 py-1.5 rounded-lg border border-slate-700 text-xs font-mono text-slate-300 hover:text-white hover:border-[#D4A034] cursor-pointer"
                     >

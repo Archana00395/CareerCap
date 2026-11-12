@@ -2,12 +2,14 @@
 'use client';
 
 import { useState } from 'react';
+import { useLanguage } from '@/lib/i18n/LanguageContext';
 export default function AdaptiveFollowupQuestionnaire({
   questions = [],
   initialAnswers = {},
   onSave,
   isDark = false,
 }) {
+  const { t } = useLanguage();
   const [answers, setAnswers] = useState(initialAnswers);
   const [currentId, setCurrentId] = useState(
     questions.find((q) => !initialAnswers[q.id])?.id || questions[0]?.id || null
@@ -63,14 +65,14 @@ const currentQuestion =
       <div className="flex items-center justify-between gap-3">
         <div>
           <p className="text-xs font-mono uppercase tracking-widest text-brass">
-            Person B · Adaptive Assessment
+            {t('adaptiveAssessment.eyebrow', {}, 'Person B - Adaptive Assessment')}
           </p>
           <h3 className="text-lg font-semibold mt-1">
-            A Few More Questions
+            {t('adaptiveAssessment.title', {}, 'A Few More Questions')}
           </h3>
         </div>
         <span className="text-xs font-mono opacity-70">
-          {completedCount}/{questions.length} completed
+          {t('adaptiveAssessment.completedCount', { count: `${completedCount}/${questions.length}` }, '{count} completed')}
         </span>
       </div>
 
@@ -86,16 +88,16 @@ const currentQuestion =
       {isComplete ? (
         <div className="rounded-xl p-4 bg-emerald-500/10 border border-emerald-500/30">
           <p className="font-semibold text-emerald-600">
-            ✓ Adaptive questions completed!
+            {t('adaptiveAssessment.completed', {}, 'Adaptive questions completed!')}
           </p>
           <p className="text-sm mt-1 opacity-80">
-            Your responses have been saved to your student profile.
+            {t('adaptiveAssessment.saved', {}, 'Your responses have been saved to your student profile.')}
           </p>
         </div>
       ) : currentQuestion ? (
         <div className="space-y-4">
           <p className="text-xs font-mono opacity-60">
-            QUESTION {completedCount + 1}
+            {t('adaptiveAssessment.question', { number: completedCount + 1 }, 'QUESTION {number}')}
           </p>
 
           <h4 className="text-base font-semibold leading-relaxed">
@@ -120,7 +122,7 @@ const currentQuestion =
           </div>
 
           <p className="text-xs opacity-60">
-            Choose the answer that best describes your approach. There are no right or wrong answers.
+            {t('adaptiveAssessment.instruction', {}, 'Choose the answer that best describes your approach. There are no right or wrong answers.')}
           </p>
         </div>
       ) : null}

@@ -36,6 +36,7 @@ import { userProfileService } from '@/lib/userProfileService';
 import { getRoleHome } from '@/lib/auth/navigation';
 import LanguageSwitcher from '@/components/LanguageSwitcher';
 import { useLanguage } from '@/lib/i18n/LanguageContext';
+import { localizeErrorMessage } from '@/lib/i18n/errorMessages';
 
 const ROLES = [
   { id: 'student', title: 'Student', desc: 'High school, college, or recent grad', icon: GraduationCap },
@@ -591,7 +592,7 @@ export default function RegisterDrawer() {
                       <span className="text-parchment font-semibold capitalize">{role}</span>
                     </div>
                   </div>
-                  {passError && <p role="alert" className="mb-4 text-sm text-red-300">{passError}</p>}
+                  {passError && <p role="alert" className="mb-4 text-sm text-red-300">{localizeErrorMessage(passError, t)}</p>}
                   {resendNotice && <p role="status" className="mb-4 text-sm text-emerald-300">{resendNotice}</p>}
                   <button
                     type="button"
@@ -618,7 +619,7 @@ export default function RegisterDrawer() {
                 <form onSubmit={handleNext} className="space-y-6">
                   {passError && (
                     <p role="alert" className="rounded-xl border border-red-500/40 bg-red-500/10 p-3 text-sm text-red-200">
-                      {passError}
+                      {localizeErrorMessage(passError, t)}
                     </p>
                   )}
                   {/* STEP 1 */}

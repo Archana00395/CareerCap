@@ -27,7 +27,9 @@
     "returnHome": "মূল পাতায় ফিরে যান",
     "availableEnglishOnly": "শুধুমাত্র ইংরেজিতে উপলব্ধ",
     "suggested": "সুপারিশকৃত",
-    "stepProgress": "ধাপ {current} / {total}"
+    "stepProgress": "ধাপ {current} / {total}",
+    "logout": "Log out",
+    "loggingOut": "Signing out?"
   },
   "navigation": {
     "brand": "PathFinders",
@@ -248,12 +250,22 @@
   "errors": {
     "generic": "একটি অপ্রত্যাশিত ত্রুটি ঘটেছে। অনুগ্রহ করে আবার চেষ্টা করুন।",
     "network": "সংযোগ বিচ্ছিন্ন হয়েছে। আপনার ইন্টারনেট সংযোগ পরীক্ষা করুন।",
-    "notFound": "আপনি যে পাতাটি খুঁজছেন তা পাওয়া যায়নি।"
+    "notFound": "আপনি যে পাতাটি খুঁজছেন তা পাওয়া যায়নি।",
+    "validation": "চিহ্নিত তথ্য যাচাই করে আবার চেষ্টা করুন।",
+    "signIn": "সাইন ইন করা যায়নি। ইমেল ও পাসওয়ার্ড যাচাই করুন।",
+    "account": "অ্যাকাউন্টের অনুরোধ সম্পন্ন করা যায়নি। আবার চেষ্টা করুন।",
+    "verification": "ফোন যাচাই করা যায়নি। নতুন কোড চেয়ে আবার চেষ্টা করুন।"
   },
   "switcher": {
     "label": "ভাষা",
     "switchPrompt": "আপনার ভাষা নির্বাচন করুন",
-    "current": "বর্তমান"
+    "current": "বর্তমান",
+    "title": "Choose your language",
+    "subtitle": "Select your preferred language for career counselling, assessments, and guidance.",
+    "selected": "Selected",
+    "badge": "10 Indian languages",
+    "step": "Step 1: Language Selection",
+    "changeAnytime": "You can change your language anytime from the menu."
   },
   "careerCard": {
     "badge": "ক্যারিয়ার কার্ড",
@@ -307,5 +319,49 @@
     "draftNoticeAdmin": "প্রতিটি তথ্য যাচাই না হওয়া পর্যন্ত এটি খসড়া রাখা হয়েছে।",
     "backToDashboard": "ড্যাশবোর্ডে ফিরুন",
     "exploreAllCareers": "সকল ক্যারিয়ার দেখুন"
+  },
+  "rapidFire": {
+    "title": "Welcome to Rapid Fire, {name}!",
+    "intro": "Before the detailed questionnaire, explore how you naturally think, make decisions, weigh options, and respond to unexpected situations."
+  },
+  "verification": {
+    "title": "Verify your phone",
+    "description": "Your email is verified. Confirm your mobile number to finish setting up your account.",
+    "sendCode": "Send or resend SMS code",
+    "sendingCode": "Sending code...",
+    "codeLabel": "SMS verification code",
+    "verifyButton": "Verify and finish registration",
+    "verifying": "Verifying...",
+    "restartPrompt": "Need to start over?",
+    "returnRegistration": "Return to registration"
+  },
+  "adaptiveAssessment": {
+    "eyebrow": "Person B - Adaptive Assessment",
+    "title": "A Few More Questions",
+    "completedCount": "{count} completed",
+    "completed": "Adaptive questions completed!",
+    "saved": "Your responses have been saved to your student profile.",
+    "question": "QUESTION {number}",
+    "instruction": "Choose the answer that best describes your approach. There are no right or wrong answers."
+  },
+  "parentLink": {
+    "title": "Link Child Account",
+    "privacyHeading": "Student Ownership & Privacy First",
+    "hasAccount": "My child has an account",
+    "noAccount": "Doesn't have an account yet",
+    "emailLabel": "Child's Registered PathFinders Email",
+    "inviteButton": "Generate 7-Day Student Invite Link",
+    "resend": "Resend Notification",
+    "denied": "Request Not Approved"
+  },
+  "academicBackground": {
+    "badge": "Student Academic Background",
+    "welcome": "Welcome, {name}! Map your academic coordinates.",
+    "description": "PathFinders uses your education level, year or class, and favorite subjects to recommend career routes that fit you.",
+    "educationPrompt": "1. Where are you currently studying?",
+    "personalPrompt": "2. Personal Details & Institution",
+    "age": "Age",
+    "submit": "Complete Academic Profile & Start Rapid Fire",
+    "loading": "Loading Academic Profile..."
   }
 }
