@@ -3,6 +3,7 @@ import { calculateAssessmentResults } from './careerAssessmentEngine';
 
 const STORAGE_KEY = 'pathfinders_user_profile_v3';
 const DEMO_PROFILE_KEY = 'pathfinders_local_demo_profile_v1';
+const SYNTHETIC_PROFILES_KEY = 'pathfinders_synthetic_profiles_v1';
 const DEMO_ROLE_COOKIE = 'pathfinders_demo_role';
 
 const DEFAULT_PROFILE = {
@@ -82,6 +83,63 @@ function ensureProfileHydrated(profile) {
     skillsList,
     assessmentResults
   };
+}
+
+function normalizeEmail(email) {
+  return typeof email === 'string' ? email.trim().toLowerCase() : '';
+}
+
+function readSyntheticProfiles() {
+  if (typeof window === 'undefined' || process.env.NODE_ENV === 'production') return [];
+  try {
+    const stored = JSON.parse(localStorage.getItem(SYNTHETIC_PROFILES_KEY) || '[]');
+    const profiles = Array.isArray(stored)
+      ? stored.filter((profile) => profile?.isSynthetic === true
+        && profile.authMode === 'demo'
+        && profile.id
+        && ['parent', 'student'].includes(profile.role)
+        && normalizeEmail(profile.email))
+      : [];
+    const byId = new Map(profiles.map((profile) => [profile.id, profile]));
+    const legacyKeys = [STORAGE_KEY, DEMO_PROFILE_KEY];
+    for (let index = 0; index < localStorage.length; index += 1) {
+      const key = localStorage.key(index);
+      if (key?.startsWith('pathfinders_user_profile_')) legacyKeys.push(key);
+    }
+    legacyKeys.forEach((key) => {
+      try {
+        const profile = JSON.parse(localStorage.getItem(key) || 'null');
+        if (profile?.isSynthetic === true && profile.authMode === 'demo' && profile.id
+          && ['parent', 'student'].includes(profile.role) && normalizeEmail(profile.email)) {
+          byId.set(profile.id, profile);
+        }
+      } catch {}
+    });
+    const migrated = [...byId.values()];
+    if (migrated.length !== profiles.length) {
+      localStorage.setItem(SYNTHETIC_PROFILES_KEY, JSON.stringify(migrated));
+    }
+    return migrated;
+  } catch (error) {
+    console.warn('Could not read synthetic demo profiles:', error);
+    try { localStorage.removeItem(SYNTHETIC_PROFILES_KEY); } catch {}
+    return [];
+  }
+}
+
+function storeSyntheticProfile(profile) {
+  if (typeof window === 'undefined' || process.env.NODE_ENV === 'production'
+    || profile?.isSynthetic !== true || profile.authMode !== 'demo'
+    || !['parent', 'student'].includes(profile.role) || !profile.id || !normalizeEmail(profile.email)) return;
+  try {
+    const profiles = readSyntheticProfiles();
+    const snapshot = ensureProfileHydrated(profile);
+    const next = profiles.filter((item) => item.id !== snapshot.id);
+    next.push(snapshot);
+    localStorage.setItem(SYNTHETIC_PROFILES_KEY, JSON.stringify(next));
+  } catch (error) {
+    console.warn('Could not save synthetic demo profile:', error);
+  }
 }
 
 export const userProfileService = {
@@ -196,12 +254,37 @@ export const userProfileService = {
     return null;
   },
 
+  getSyntheticStudentByEmail(email) {
+    if (process.env.NODE_ENV === 'production' || typeof window === 'undefined') return null;
+    const match = normalizeEmail(email);
+    if (!match) return null;
+    return readSyntheticProfiles().find((profile) => profile.role === 'student' && normalizeEmail(profile.email) === match) || null;
+  },
+
   startDemoSession(accountData = {}) {
     if (process.env.NODE_ENV === 'production' || typeof window === 'undefined') return null;
-    const profile = this.createNewUser({ ...accountData, authMode: 'demo', isSynthetic: true });
+    const email = normalizeEmail(accountData.email);
+    const role = ['parent', 'student'].includes(accountData.role) ? accountData.role : 'student';
+    const existing = email
+      ? readSyntheticProfiles().find((profile) => profile.role === role && normalizeEmail(profile.email) === email)
+      : null;
+    let profile;
+    if (existing) {
+      profile = ensureProfileHydrated(existing);
+      this.setActiveUserId(profile.id);
+      try {
+        localStorage.setItem(this.getUserStorageKey(profile.id), JSON.stringify(profile));
+        localStorage.setItem(STORAGE_KEY, JSON.stringify(profile));
+      } catch (error) {
+        console.warn('Could not restore synthetic demo profile:', error);
+      }
+    } else {
+      profile = this.createNewUser({ ...accountData, authMode: 'demo', isSynthetic: true });
+    }
     try {
       localStorage.setItem(DEMO_PROFILE_KEY, JSON.stringify(profile));
       document.cookie = `${DEMO_ROLE_COOKIE}=${profile.role}; Path=/; Max-Age=43200; SameSite=Lax`;
+      storeSyntheticProfile(profile);
     } catch (error) {
       console.warn('Failed to start local demo session:', error);
     }
@@ -247,6 +330,7 @@ export const userProfileService = {
         localStorage.setItem(STORAGE_KEY, JSON.stringify(hydrated));
         if (hydrated.authMode === 'demo') {
           localStorage.setItem(DEMO_PROFILE_KEY, JSON.stringify(hydrated));
+        storeSyntheticProfile(hydrated);
         }
         window.dispatchEvent(new CustomEvent('pathfinders_profile_updated', { detail: hydrated }));
         // Keep the local cache responsive while persisting signed-in profiles server-side.
@@ -329,6 +413,7 @@ export const userProfileService = {
         const userKey = this.getUserStorageKey(newId);
         localStorage.setItem(userKey, JSON.stringify(freshProfile));
         localStorage.setItem(STORAGE_KEY, JSON.stringify(freshProfile));
+        storeSyntheticProfile(freshProfile);
         window.dispatchEvent(new CustomEvent('pathfinders_profile_updated', { detail: freshProfile }));
       } catch (e) {}
     }
