@@ -1,4 +1,4 @@
-// PATHFINDERS Rapid Fire Question Bank
+// CAREERCAP Rapid Fire Question Bank
 // Contains 3 Education Tracks (10 focused scenarios each):
 // Track A: Classes 8–10
 // Track B: Classes 11–12

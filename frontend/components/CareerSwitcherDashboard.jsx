@@ -65,7 +65,7 @@ import {
 } from '@/lib/careerAssessmentEngine';
 import { VERIFIED_CAREER_DATABASE } from '@/lib/verifiedCareerDatabase';
 
-// 8 Verified Switcher Careers in PathFinders Database
+// 8 Verified Switcher Careers in CareerCap Database
 const SWITCHER_CAREER_SLUGS = [
   'data-bi-analyst',
   'business-analyst',
@@ -267,7 +267,7 @@ const UPSKILLING_COURSES = [
     id: 'sql-bi-mastery',
     title: 'Enterprise SQL, Data Modeling & Power BI Architecture',
     coversGap: 'SQL & Relational Databases',
-    provider: 'PathFinders Professional Data Lab',
+    provider: 'CareerCap Professional Data Lab',
     certName: 'Certified Enterprise BI & SQL Architect',
     duration: '6 Weeks • 6–8 hrs/week',
     level: 'Beginner to Advanced',
@@ -287,7 +287,7 @@ const UPSKILLING_COURSES = [
     id: 'ai-app-dev',
     title: 'Applied Generative AI & Full-Stack LLM Engineering',
     coversGap: 'AI / LLM Integration & Modern APIs',
-    provider: 'PathFinders Tech & DeepLearning.AI',
+    provider: 'CareerCap Tech & DeepLearning.AI',
     certName: 'Certified AI Application Developer',
     duration: '8 Weeks • 8–10 hrs/week',
     level: 'Intermediate',
@@ -308,8 +308,8 @@ const UPSKILLING_COURSES = [
     id: 'agile-pm-mastery',
     title: 'Agile Project & Program Delivery with Jira & Scrum',
     coversGap: 'Agile Execution & Stakeholder Leadership',
-    provider: 'PathFinders Leadership Institute',
-    certName: 'PathFinders Agile Delivery Professional (CAPM / PMI-PMP aligned)',
+    provider: 'CareerCap Leadership Institute',
+    certName: 'CareerCap Agile Delivery Professional (CAPM / PMI-PMP aligned)',
     duration: '5 Weeks • 5 hrs/week',
     level: 'All Experience Levels',
     desc: 'Translate business goals into sprint backlogs, manage risk registers, run sprint ceremonies, and align engineering leads with executive stakeholders.',
@@ -329,7 +329,7 @@ const UPSKILLING_COURSES = [
     id: 'ux-design-systems',
     title: 'UX / Product Design Systems & Human-Centered Research',
     coversGap: 'UX / Wireframing & Interaction Design',
-    provider: 'PathFinders Design Guild',
+    provider: 'CareerCap Design Guild',
     certName: 'Certified Digital Product Designer',
     duration: '7 Weeks • 7 hrs/week',
     level: 'Beginner to Intermediate',
@@ -384,14 +384,14 @@ export default function CareerSwitcherDashboard() {
   const [rapidFireAnswers, setRapidFireAnswers] = useState(() => {
     if (typeof window !== 'undefined') {
       try {
-        const saved = localStorage.getItem('pathfinders_switcher_rapid_fire');
+        const saved = localStorage.getItem('careercap_switcher_rapid_fire');
         if (saved) return JSON.parse(saved);
       } catch (e) {}
     }
     return {};
   });
   const [rapidFireCompleted, setRapidFireCompleted] = useState(() => {
-    return Boolean(profile?.rapidFireCompleted || (typeof window !== 'undefined' && localStorage.getItem('pathfinders_switcher_rapid_fire_done')));
+    return Boolean(profile?.rapidFireCompleted || (typeof window !== 'undefined' && localStorage.getItem('careercap_switcher_rapid_fire_done')));
   });
   const [rfSecondsLeft, setRfSecondsLeft] = useState(15);
   const [rfTimerActive, setRfTimerActive] = useState(false);
@@ -411,8 +411,8 @@ export default function CareerSwitcherDashboard() {
     const handleProfileUpdate = (e) => {
       if (e.detail) setProfile(e.detail);
     };
-    window.addEventListener('pathfinders_profile_updated', handleProfileUpdate);
-    return () => window.removeEventListener('pathfinders_profile_updated', handleProfileUpdate);
+    window.addEventListener('careercap_profile_updated', handleProfileUpdate);
+    return () => window.removeEventListener('careercap_profile_updated', handleProfileUpdate);
   }, []);
 
   // Rapid Fire countdown timer effect
@@ -566,7 +566,7 @@ export default function CareerSwitcherDashboard() {
 
     if (typeof window !== 'undefined') {
       try {
-        localStorage.setItem('pathfinders_switcher_rapid_fire', JSON.stringify(next));
+        localStorage.setItem('careercap_switcher_rapid_fire', JSON.stringify(next));
       } catch (e) {}
     }
 
@@ -577,7 +577,7 @@ export default function CareerSwitcherDashboard() {
       setRapidFireCompleted(true);
       if (typeof window !== 'undefined') {
         try {
-          localStorage.setItem('pathfinders_switcher_rapid_fire_done', 'true');
+          localStorage.setItem('careercap_switcher_rapid_fire_done', 'true');
         } catch (e) {}
       }
       userProfileService.saveRapidFireResult({
@@ -608,8 +608,8 @@ export default function CareerSwitcherDashboard() {
     setRfSecondsLeft(15);
     if (typeof window !== 'undefined') {
       try {
-        localStorage.removeItem('pathfinders_switcher_rapid_fire');
-        localStorage.removeItem('pathfinders_switcher_rapid_fire_done');
+        localStorage.removeItem('careercap_switcher_rapid_fire');
+        localStorage.removeItem('careercap_switcher_rapid_fire_done');
       } catch (e) {}
     }
     showToast('Rapid Fire reset. Ready to test again!');
@@ -692,7 +692,7 @@ export default function CareerSwitcherDashboard() {
           </button>
           <span className="font-serif font-bold text-white flex items-center gap-2 text-base">
             <span className="h-6 w-6 rounded-full bg-[#D4A034]/20 border border-[#D4A034] flex items-center justify-center text-xs text-[#D4A034]">🧭</span>
-            <span>PathFinders</span>
+            <span>CareerCap</span>
           </span>
         </div>
         <div className="flex items-center gap-2">
@@ -741,7 +741,7 @@ export default function CareerSwitcherDashboard() {
                 </svg>
               </span>
               <div>
-                <span className="font-serif font-bold text-base text-white group-hover:text-[#D4A034] transition-colors tracking-wide">PathFinders</span>
+                <span className="font-serif font-bold text-base text-white group-hover:text-[#D4A034] transition-colors tracking-wide">CareerCap</span>
                 <span className="block text-[0.58rem] font-mono text-[#D4A034] uppercase tracking-widest font-semibold">CAREER SWITCHER PORTAL</span>
               </div>
             </Link>
@@ -2213,7 +2213,7 @@ export default function CareerSwitcherDashboard() {
                   title: 'Targeted Outreach & Offer Negotiation',
                   weeks: targetTransitionMonths === 3 ? 'Weeks 12' : targetTransitionMonths === 6 ? 'Weeks 23–24' : 'Weeks 43–48',
                   desc: 'Direct outreach to hiring managers, referral networking, and structuring competitive compensation discussions.',
-                  tasks: ['Direct outreach to 25 engineering / product hiring managers weekly', 'Complete 5 full-loop technical interviews', 'Negotiate compensation benchmark using PathFinders salary data']
+                  tasks: ['Direct outreach to 25 engineering / product hiring managers weekly', 'Complete 5 full-loop technical interviews', 'Negotiate compensation benchmark using CareerCap salary data']
                 }
               ].map((p, idx) => (
                 <div

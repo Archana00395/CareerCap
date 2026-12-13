@@ -163,7 +163,7 @@ export default function ResultsChatbot({
   useEffect(() => {
     let isCancelled = false;
     // Check if private local session has history for this role/language
-    const sessionKey = `pathfinders_chat_${dominantCode}_${firstName}_${language}`;
+    const sessionKey = `careercap_chat_${dominantCode}_${firstName}_${language}`;
     let saved = null;
     try {
       const raw = sessionStorage.getItem(sessionKey);
@@ -256,7 +256,7 @@ export default function ResultsChatbot({
   const persistMessages = (updated) => {
     setMessages(updated);
     try {
-      const sessionKey = `pathfinders_chat_${dominantCode}_${firstName}_${language}`;
+      const sessionKey = `careercap_chat_${dominantCode}_${firstName}_${language}`;
       sessionStorage.setItem(sessionKey, JSON.stringify(updated));
     } catch (e) {
       // Ignore
@@ -286,7 +286,7 @@ export default function ResultsChatbot({
 
   // Clear / Delete chat history (Privacy requirement)
   const handleClearHistory = () => {
-    const sessionKey = `pathfinders_chat_${dominantCode}_${firstName}_${language}`;
+    const sessionKey = `careercap_chat_${dominantCode}_${firstName}_${language}`;
     try {
       sessionStorage.removeItem(sessionKey);
     } catch (e) {
@@ -476,7 +476,7 @@ export default function ResultsChatbot({
   // Summary Actions
   const handleSaveSummary = (summaryData) => {
     try {
-      const savedKey = `pathfinders_summary_${firstName}`;
+      const savedKey = `careercap_summary_${firstName}`;
       localStorage.setItem(savedKey, JSON.stringify({
         ...summaryData,
         savedAt: new Date().toISOString()
@@ -501,8 +501,8 @@ export default function ResultsChatbot({
         sharedAt: new Date().toISOString(),
         summary: summaryToShare
       };
-      localStorage.setItem(`pathfinders_counsellor_shared_summary_${firstName}`, JSON.stringify(sharePayload));
-      window.dispatchEvent(new CustomEvent('pathfinders_summary_shared', { detail: sharePayload }));
+      localStorage.setItem(`careercap_counsellor_shared_summary_${firstName}`, JSON.stringify(sharePayload));
+      window.dispatchEvent(new CustomEvent('careercap_summary_shared', { detail: sharePayload }));
       setSummaryConfirmModalOpen(false);
       setSummarySharedToast(true);
       setTimeout(() => setSummarySharedToast(false), 4000);
@@ -751,7 +751,7 @@ export default function ResultsChatbot({
             >
               <div className="flex items-center gap-2 font-bold text-sm text-[#D4A034]">
                 <ShieldCheck className="h-4 w-4" />
-                <span>PathFinders Student Privacy Architecture</span>
+                <span>CareerCap Student Privacy Architecture</span>
               </div>
               <ul className="space-y-1 list-disc list-inside text-[0.75rem]">
                 <li><strong>No Parent Surveillance:</strong> Parents cannot access this chat transcript. Only summaries you explicitly share are made available.</li>

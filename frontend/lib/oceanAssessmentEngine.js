@@ -1,6 +1,6 @@
 
 /**
- * Pathfinders - OCEAN Personality Assessment Engine
+ * CareerCap - OCEAN Personality Assessment Engine
  *
  * OCEAN / Big Five:
  * O - Openness

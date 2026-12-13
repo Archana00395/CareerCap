@@ -51,7 +51,7 @@ export default function Footer() {
                   <path d="M8 2 L9.6 7.6 L8 14 L6.4 7.6 Z" fill="#d9a548" />
                 </svg>
               </span>
-              {t('nav.brand', {}, 'PathFinders')}
+              {t('nav.brand', {}, 'CareerCap')}
             </div>
             <p className="max-w-[270px] text-[0.86rem] text-fog/55 mb-5">
               {t(
@@ -72,7 +72,7 @@ export default function Footer() {
           <FooterCol title={t('footer.colLegal', {}, 'Legal')} links={legalLinks} />
         </div>
         <div className="flex flex-wrap items-center justify-between gap-[10px] pt-[26px] text-[0.8rem] text-fog/50">
-          <span>{t('footer.copyright', {}, '© 2026 PathFinders. Where dreams meet direction.')}</span>
+          <span>{t('footer.copyright', {}, '© 2026 CareerCap. No Cap About Your Career.')}</span>
           <span>{t('footer.tagline', {}, 'Made for students and professionals everywhere.')}</span>
         </div>
       </div>

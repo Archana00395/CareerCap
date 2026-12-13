@@ -1,10 +1,10 @@
 // User Profile Service for storing and syncing user registration data across all portals
 import { calculateAssessmentResults } from './careerAssessmentEngine';
 
-const STORAGE_KEY = 'pathfinders_user_profile_v3';
-const DEMO_PROFILE_KEY = 'pathfinders_local_demo_profile_v1';
-const SYNTHETIC_PROFILES_KEY = 'pathfinders_synthetic_profiles_v1';
-const DEMO_ROLE_COOKIE = 'pathfinders_demo_role';
+const STORAGE_KEY = 'careercap_user_profile_v3';
+const DEMO_PROFILE_KEY = 'careercap_local_demo_profile_v1';
+const SYNTHETIC_PROFILES_KEY = 'careercap_synthetic_profiles_v1';
+const DEMO_ROLE_COOKIE = 'careercap_demo_role';
 
 const DEFAULT_PROFILE = {
   id: 'guest_user',
@@ -104,7 +104,7 @@ function readSyntheticProfiles() {
     const legacyKeys = [STORAGE_KEY, DEMO_PROFILE_KEY];
     for (let index = 0; index < localStorage.length; index += 1) {
       const key = localStorage.key(index);
-      if (key?.startsWith('pathfinders_user_profile_')) legacyKeys.push(key);
+      if (key?.startsWith('careercap_user_profile_')) legacyKeys.push(key);
     }
     legacyKeys.forEach((key) => {
       try {
@@ -145,7 +145,7 @@ function storeSyntheticProfile(profile) {
 export const userProfileService = {
   getActiveUserId() {
     if (typeof window === 'undefined') return 'default_guest';
-    let uid = localStorage.getItem('pathfinders_active_user_id');
+    let uid = localStorage.getItem('careercap_active_user_id');
     if (!uid) {
       try {
         const raw = localStorage.getItem(STORAGE_KEY);
@@ -156,27 +156,27 @@ export const userProfileService = {
         }
       } catch (e) {}
       if (!uid) uid = 'default_user';
-      localStorage.setItem('pathfinders_active_user_id', uid);
+      localStorage.setItem('careercap_active_user_id', uid);
     }
     return uid;
   },
 
   setActiveUserId(uid) {
     if (typeof window === 'undefined') return;
-    localStorage.setItem('pathfinders_active_user_id', uid);
+    localStorage.setItem('careercap_active_user_id', uid);
   },
 
   clearTransientState() {
     if (typeof window === 'undefined') return;
     try {
       [
-        'pathfinders_student_assessment',
-        'pathfinders_chatbot_completed',
-        'pathfinders_saved_careers',
-        'pathfinders_selected_roadmap_career',
-        'pathfinders_selected_roadmap_slug',
-        'pathfinders_rapid_fire_active_session_v1',
-        'pathfinders_rapid_fire_session_v1',
+        'careercap_student_assessment',
+        'careercap_chatbot_completed',
+        'careercap_saved_careers',
+        'careercap_selected_roadmap_career',
+        'careercap_selected_roadmap_slug',
+        'careercap_rapid_fire_active_session_v1',
+        'careercap_rapid_fire_session_v1',
       ].forEach((key) => localStorage.removeItem(key));
       sessionStorage.clear();
     } catch (e) {}
@@ -185,16 +185,16 @@ export const userProfileService = {
   clearAuthenticatedProfile() {
     if (typeof window === 'undefined') return;
     try {
-      const activeId = localStorage.getItem('pathfinders_active_user_id');
+      const activeId = localStorage.getItem('careercap_active_user_id');
       if (activeId && activeId !== 'default_user' && activeId !== 'default_guest') {
         localStorage.removeItem(this.getUserStorageKey(activeId));
       }
       localStorage.removeItem(STORAGE_KEY);
       localStorage.removeItem(DEMO_PROFILE_KEY);
       document.cookie = `${DEMO_ROLE_COOKIE}=; Path=/; Max-Age=0; SameSite=Lax`;
-      localStorage.setItem('pathfinders_active_user_id', 'default_user');
+      localStorage.setItem('careercap_active_user_id', 'default_user');
       this.clearTransientState();
-      window.dispatchEvent(new CustomEvent('pathfinders_profile_updated', {
+      window.dispatchEvent(new CustomEvent('careercap_profile_updated', {
         detail: ensureProfileHydrated({ ...DEFAULT_PROFILE, id: 'default_user' }),
       }));
     } catch (error) {
@@ -209,7 +209,7 @@ export const userProfileService = {
       this.setActiveUserId(hydrated.id);
       localStorage.setItem(this.getUserStorageKey(hydrated.id), JSON.stringify(hydrated));
       localStorage.setItem(STORAGE_KEY, JSON.stringify(hydrated));
-      window.dispatchEvent(new CustomEvent('pathfinders_profile_updated', { detail: hydrated }));
+      window.dispatchEvent(new CustomEvent('careercap_profile_updated', { detail: hydrated }));
     } catch (e) {
       console.warn('Failed to hydrate user profile:', e);
     }
@@ -217,7 +217,7 @@ export const userProfileService = {
 
   getUserStorageKey(uid = null) {
     const activeId = uid || this.getActiveUserId();
-    return `pathfinders_user_profile_${activeId}`;
+    return `careercap_user_profile_${activeId}`;
   },
 
   getProfile(targetUserId = null) {
@@ -332,7 +332,7 @@ export const userProfileService = {
           localStorage.setItem(DEMO_PROFILE_KEY, JSON.stringify(hydrated));
         storeSyntheticProfile(hydrated);
         }
-        window.dispatchEvent(new CustomEvent('pathfinders_profile_updated', { detail: hydrated }));
+        window.dispatchEvent(new CustomEvent('careercap_profile_updated', { detail: hydrated }));
         // Keep the local cache responsive while persisting signed-in profiles server-side.
         if (hydrated.id && hydrated.id !== 'guest_user' && hydrated.id !== 'default_guest' && hydrated.authMode !== 'demo') {
           fetch('/api/profile', {
@@ -356,16 +356,16 @@ export const userProfileService = {
     // Clear all prior shared assessment and chat sessions from storage
     if (typeof window !== 'undefined') {
       try {
-        localStorage.removeItem('pathfinders_student_assessment');
-        localStorage.removeItem('pathfinders_chatbot_completed');
-        localStorage.removeItem('pathfinders_saved_careers');
-        localStorage.removeItem('pathfinders_selected_roadmap_career');
-        localStorage.removeItem('pathfinders_selected_roadmap_slug');
-        localStorage.removeItem('pathfinders_rapid_fire_active_session_v1');
-        localStorage.removeItem('pathfinders_rapid_fire_session_v1');
-        localStorage.removeItem(`pathfinders_student_assessment_${newId}`);
-        localStorage.removeItem(`pathfinders_chatbot_completed_${newId}`);
-        localStorage.removeItem(`pathfinders_saved_careers_${newId}`);
+        localStorage.removeItem('careercap_student_assessment');
+        localStorage.removeItem('careercap_chatbot_completed');
+        localStorage.removeItem('careercap_saved_careers');
+        localStorage.removeItem('careercap_selected_roadmap_career');
+        localStorage.removeItem('careercap_selected_roadmap_slug');
+        localStorage.removeItem('careercap_rapid_fire_active_session_v1');
+        localStorage.removeItem('careercap_rapid_fire_session_v1');
+        localStorage.removeItem(`careercap_student_assessment_${newId}`);
+        localStorage.removeItem(`careercap_chatbot_completed_${newId}`);
+        localStorage.removeItem(`careercap_saved_careers_${newId}`);
         sessionStorage.clear();
       } catch (e) {}
     }
@@ -414,7 +414,7 @@ export const userProfileService = {
         localStorage.setItem(userKey, JSON.stringify(freshProfile));
         localStorage.setItem(STORAGE_KEY, JSON.stringify(freshProfile));
         storeSyntheticProfile(freshProfile);
-        window.dispatchEvent(new CustomEvent('pathfinders_profile_updated', { detail: freshProfile }));
+        window.dispatchEvent(new CustomEvent('careercap_profile_updated', { detail: freshProfile }));
       } catch (e) {}
     }
 
@@ -440,8 +440,8 @@ export const userProfileService = {
   };
     if (typeof window !== 'undefined') {
       try {
-        localStorage.removeItem('pathfinders_rapid_fire_active_session_v1');
-        sessionStorage.removeItem('pathfinders_rapid_fire_active_session_v1');
+        localStorage.removeItem('careercap_rapid_fire_active_session_v1');
+        sessionStorage.removeItem('careercap_rapid_fire_active_session_v1');
       } catch (e) {}
     }
     return this.saveProfile(updated);
@@ -458,7 +458,7 @@ export const userProfileService = {
   getLanguageForRole(role = 'student') {
     if (typeof window === 'undefined') return 'en';
     try {
-      const roleSpecificKey = `pathfinders_language_role_${role}`;
+      const roleSpecificKey = `careercap_language_role_${role}`;
       const saved = localStorage.getItem(roleSpecificKey);
       if (saved) return saved;
 
@@ -472,7 +472,7 @@ export const userProfileService = {
   setLanguageForRole(role = 'student', langCode = 'en') {
     if (typeof window === 'undefined') return;
     try {
-      const roleSpecificKey = `pathfinders_language_role_${role}`;
+      const roleSpecificKey = `careercap_language_role_${role}`;
       localStorage.setItem(roleSpecificKey, langCode);
       const current = this.getProfile();
       this.saveProfile({ ...current, preferredLanguage: langCode });

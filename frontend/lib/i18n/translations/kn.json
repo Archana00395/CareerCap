@@ -10,7 +10,7 @@
     "humanReviewRequired": []
   },
   "common": {
-    "appName": "PathFinders",
+    "appName": "CareerCap",
     "tagline": "ಕನಸುಗಳಿಗೆ ಸಿಗುವ ಸರಿಯಾದ ದಿಕ್ಕು",
     "back": "ಹಿಂದಕ್ಕೆ",
     "next": "ಮುಂದೆ",
@@ -29,7 +29,7 @@
     "loggingOut": "Signing out?"
   },
   "navigation": {
-    "brand": "PathFinders",
+    "brand": "CareerCap",
     "trail": "ಪಯಣದ ಹಾದಿ",
     "kit": "ಟೂಲ್‌ಕಿಟ್",
     "routes": "ಮಾರ್ಗಗಳು",
@@ -38,7 +38,7 @@
     "selectLanguage": "ಭಾಷೆ"
   },
   "nav": {
-    "brand": "PathFinders",
+    "brand": "CareerCap",
     "trail": "ಪಯಣದ ಹಾದಿ",
     "kit": "ಟೂಲ್‌ಕಿಟ್",
     "routes": "ಮಾರ್ಗಗಳು",
@@ -141,7 +141,7 @@
     "linkPrivacy": "ಗೌಪ್ಯತಾ ನೀತಿ",
     "linkTerms": "ನಿಯಮಗಳು ಮತ್ತು ಷರತ್ತುಗಳು",
     "description": "ಎಐ-ಆಧಾರಿತ ವೃತ್ತಿ ಮಾರ್ಗದರ್ಶನವು ನಿಮ್ಮ ನೈಜ ಗುರುತಿನಿಂದ ಆರಂಭವಾಗುತ್ತದೆ, ಇತರರ ನಿರೀಕ್ಷೆಗಳಿಂದಲ್ಲ.",
-    "copyright": "© 2026 PathFinders. All rights reserved.",
+    "copyright": "© 2026 CareerCap. All rights reserved.",
     "colProduct": "ಉತ್ಪನ್ನ",
     "colCompany": "ಸಂಸ್ಥೆ",
     "colLegal": "ಕಾನೂನು ಮಾಹಿತಿ",
@@ -361,7 +361,7 @@
     "privacyHeading": "Student Ownership & Privacy First",
     "hasAccount": "My child has an account",
     "noAccount": "Doesn't have an account yet",
-    "emailLabel": "Child's Registered PathFinders Email",
+    "emailLabel": "Child's Registered CareerCap Email",
     "inviteButton": "Generate 7-Day Student Invite Link",
     "resend": "Resend Notification",
     "denied": "Request Not Approved"
@@ -369,7 +369,7 @@
   "academicBackground": {
     "badge": "Student Academic Background",
     "welcome": "Welcome, {name}! Map your academic coordinates.",
-    "description": "PathFinders uses your education level, year or class, and favorite subjects to recommend career routes that fit you.",
+    "description": "CareerCap uses your education level, year or class, and favorite subjects to recommend career routes that fit you.",
     "educationPrompt": "1. Where are you currently studying?",
     "personalPrompt": "2. Personal Details & Institution",
     "age": "Age",

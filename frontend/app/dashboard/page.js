@@ -2,7 +2,7 @@ import StudentDashboardClientOnly from '@/components/StudentDashboardClientOnly'
 import GrainOverlay from '@/components/GrainOverlay';
 
 export const metadata = {
-  title: 'Student Dashboard — PathFinders',
+  title: 'Student Dashboard — CareerCap',
   robots: {
     index: false,
     follow: false,

@@ -33,7 +33,7 @@ import { getQuestionsForEducationLevel } from '@/lib/rapidFireQuestionBank';
 import { analyzeRapidFireSession } from '@/lib/rapidFireEngine';
 import { generateAdaptiveFollowupQuestions } from '@/lib/adaptiveFollowupEngine';
 
-const SESSION_STORAGE_KEY = 'pathfinders_rapid_fire_active_session_v1';
+const SESSION_STORAGE_KEY = 'careercap_rapid_fire_active_session_v1';
 
 function RapidFireAssessmentContent() {
   const { t } = useLanguage();
@@ -73,7 +73,7 @@ function RapidFireAssessmentContent() {
   const [theme, setTheme] = useState('light');
 
   useEffect(() => {
-    const savedTheme = localStorage.getItem('pathfinders_theme') || 'light';
+    const savedTheme = localStorage.getItem('careercap_theme') || 'light';
     setTheme(savedTheme);
   }, []);
 
@@ -81,7 +81,7 @@ function RapidFireAssessmentContent() {
     const target = newTheme || (theme === 'dark' ? 'light' : 'dark');
     setTheme(target);
     try {
-      localStorage.setItem('pathfinders_theme', target);
+      localStorage.setItem('careercap_theme', target);
     } catch (e) {}
   };
 
@@ -391,7 +391,7 @@ setProfile(userProfileService.getProfile());
               <path d="M8 2 L9.6 7.6 L8 14 L6.4 7.6 Z" fill="#d9a548" />
             </svg>
           </span>
-          <span className="tracking-tight">PathFinders</span>
+          <span className="tracking-tight">CareerCap</span>
         </Link>
 
         <div className="flex items-center gap-3">
@@ -1053,7 +1053,7 @@ setProfile(userProfileService.getProfile());
       <footer className={`relative z-10 text-center py-4 font-mono text-xs ${
         isDark ? 'text-slate-500' : 'text-[#8C827A]'
       }`}>
-        PathFinders Expedition • © 2026 • AI Career Guidance
+        CareerCap Expedition • © 2026 • AI Career Guidance
       </footer>
     </div>
   );

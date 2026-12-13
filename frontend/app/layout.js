@@ -1,38 +1,40 @@
 import './globals.css';
 import Providers from '@/components/Providers';
 
+const siteUrl = (process.env.NEXT_PUBLIC_SITE_URL || 'http://localhost:3000').replace(/\/$/, '');
+
 export const metadata = {
-  title: 'PathFinders — Where Dreams Meet Direction',
+  title: 'CareerCap — No Cap About Your Career',
   description:
     'AI-powered career counselling that reads your academics, interests, and personality, then walks the route with you — camp by camp, to the summit.',
   keywords: ['career guidance', 'AI counselling', 'student portals', 'career switch', 'education planning'],
-  authors: [{ name: 'PathFinders Team' }],
+  authors: [{ name: 'CareerCap Team' }],
   alternates: {
-    canonical: 'https://pathfinders.ai',
+    canonical: siteUrl,
     languages: {
-      'en': 'https://pathfinders.ai',
-      'hi': 'https://pathfinders.ai/?lang=hi',
-      'or': 'https://pathfinders.ai/?lang=or',
-      'bn': 'https://pathfinders.ai/?lang=bn',
-      'te': 'https://pathfinders.ai/?lang=te',
-      'mr': 'https://pathfinders.ai/?lang=mr',
-      'gu': 'https://pathfinders.ai/?lang=gu',
-      'ur': 'https://pathfinders.ai/?lang=ur',
-      'kn': 'https://pathfinders.ai/?lang=kn',
-      'ml': 'https://pathfinders.ai/?lang=ml',
+      'en': siteUrl,
+      'hi': `${siteUrl}/?lang=hi`,
+      'or': `${siteUrl}/?lang=or`,
+      'bn': `${siteUrl}/?lang=bn`,
+      'te': `${siteUrl}/?lang=te`,
+      'mr': `${siteUrl}/?lang=mr`,
+      'gu': `${siteUrl}/?lang=gu`,
+      'ur': `${siteUrl}/?lang=ur`,
+      'kn': `${siteUrl}/?lang=kn`,
+      'ml': `${siteUrl}/?lang=ml`,
     },
   },
   openGraph: {
-    title: 'PathFinders — Where Dreams Meet Direction | AI Career Counselling',
+    title: 'CareerCap — No Cap About Your Career | AI Career Counselling',
     description:
       'AI-powered career counselling that reads your academics, interests, and personality, then walks the route with you.',
     type: 'website',
     locale: 'en_IN',
-    siteName: 'PathFinders',
+    siteName: 'CareerCap',
   },
   twitter: {
     card: 'summary_large_image',
-    title: 'PathFinders — Where Dreams Meet Direction',
+    title: 'CareerCap — No Cap About Your Career',
     description:
       'AI-powered career counselling that reads your academics, interests, and personality, then walks the route with you.',
   },

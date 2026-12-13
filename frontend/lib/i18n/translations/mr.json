@@ -10,7 +10,7 @@
     "humanReviewRequired": []
   },
   "common": {
-    "appName": "PathFinders",
+    "appName": "CareerCap",
     "tagline": "जिथे स्वप्नांना मिळते योग्य दिशा",
     "back": "मागे जा",
     "next": "पुढे जा",
@@ -29,7 +29,7 @@
     "loggingOut": "Signing out?"
   },
   "navigation": {
-    "brand": "PathFinders",
+    "brand": "CareerCap",
     "trail": "सफर",
     "kit": "साधनसामग्री",
     "routes": "मार्ग",
@@ -38,7 +38,7 @@
     "selectLanguage": "भाषा"
   },
   "nav": {
-    "brand": "PathFinders",
+    "brand": "CareerCap",
     "trail": "सफर",
     "kit": "साधनसामग्री",
     "routes": "मार्ग",
@@ -141,7 +141,7 @@
     "linkPrivacy": "गोपनीयता धोरण",
     "linkTerms": "नियम व अटी",
     "description": "एआय-संचालित करिअर समुपदेशन जे तुम्ही कोण आहात यापासून सुरू होते, तुम्ही कसे असावे या साच्यातून नाही.",
-    "copyright": "© 2026 PathFinders. All rights reserved.",
+    "copyright": "© 2026 CareerCap. All rights reserved.",
     "colProduct": "उत्पादन",
     "colCompany": "कंपनी",
     "colLegal": "कायदेशीर",
@@ -361,7 +361,7 @@
     "privacyHeading": "Student Ownership & Privacy First",
     "hasAccount": "My child has an account",
     "noAccount": "Doesn't have an account yet",
-    "emailLabel": "Child's Registered PathFinders Email",
+    "emailLabel": "Child's Registered CareerCap Email",
     "inviteButton": "Generate 7-Day Student Invite Link",
     "resend": "Resend Notification",
     "denied": "Request Not Approved"
@@ -369,7 +369,7 @@
   "academicBackground": {
     "badge": "Student Academic Background",
     "welcome": "Welcome, {name}! Map your academic coordinates.",
-    "description": "PathFinders uses your education level, year or class, and favorite subjects to recommend career routes that fit you.",
+    "description": "CareerCap uses your education level, year or class, and favorite subjects to recommend career routes that fit you.",
     "educationPrompt": "1. Where are you currently studying?",
     "personalPrompt": "2. Personal Details & Institution",
     "age": "Age",

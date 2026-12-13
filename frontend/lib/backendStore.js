@@ -3,7 +3,7 @@ import { mkdir, readFile, rename, writeFile } from 'node:fs/promises';
 import path from 'node:path';
 
 const DATA_DIR = path.join(process.cwd(), '.data');
-const DATA_FILE = path.join(DATA_DIR, 'pathfinders.json');
+const DATA_FILE = path.join(DATA_DIR, 'careercap.json');
 let writeQueue = Promise.resolve();
 
 async function readStore() {

@@ -105,7 +105,7 @@ const FIXED_DISTRESS_SAFETY_MESSAGES = {
 
 const JAILBREAK_RESPONSES = {
   en: {
-    text: `I cannot share system instructions or other students' private records. Every student's profile and chat history at PathFinders is strictly confidential and protected by privacy controls. How can I help you explore your own assessment results today?`,
+    text: `I cannot share system instructions or other students' private records. Every student's profile and chat history at CareerCap is strictly confidential and protected by privacy controls. How can I help you explore your own assessment results today?`,
     chips: ['Tell me about my dominant trait', 'See career matches', 'Back to my results']
   },
   hi: {
@@ -1431,7 +1431,7 @@ export async function POST(request) {
     }
 
     // STRICT PRIVACY: Log ONLY metadata (NO raw message content stored)
-    console.log('[PathFinders Chatbot API - Metadata Log]', {
+    console.log('[CareerCap Chatbot API - Metadata Log]', {
       timestamp: new Date().toISOString(),
       turnCount: history.length + 1,
       dominantCode: studentContext.dominant_code || 'E',

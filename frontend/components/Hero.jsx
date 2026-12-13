@@ -44,7 +44,7 @@ export default function Hero() {
             {t(
               'hero.description',
               {},
-              'PathFinders reads your academics, interests, and personality, then talks it through with you — so the career path you choose is actually yours.'
+              'CareerCap reads your academics, interests, and personality, then talks it through with you — so the career path you choose is actually yours.'
             )}
           </p>
 

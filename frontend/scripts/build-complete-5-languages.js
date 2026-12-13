@@ -17,7 +17,7 @@ const TRANSLATIONS = {
       humanReviewRequired: []
     },
     common: {
-      appName: "PathFinders",
+      appName: "CareerCap",
       tagline: "à¤œà¤¿à¤¥à¥‡ à¤¸à¥à¤µà¤ªà¥à¤¨à¤¾à¤‚à¤¨à¤¾ à¤®à¤¿à¤³à¤¤à¥‡ à¤¯à¥‹à¤—à¥à¤¯ à¤¦à¤¿à¤¶à¤¾",
       back: "à¤®à¤¾à¤—à¥‡ à¤œà¤¾",
       next: "à¤ªà¥à¤¢à¥‡ à¤œà¤¾",
@@ -34,7 +34,7 @@ const TRANSLATIONS = {
       stepProgress: "à¤Ÿà¤ªà¥à¤ªà¤¾ {current} à¤ªà¥ˆà¤•à¥€ {total}"
     },
     navigation: {
-      brand: "PathFinders",
+      brand: "CareerCap",
       trail: "à¤¸à¤«à¤°",
       kit: "à¤¸à¤¾à¤§à¤¨à¤¸à¤¾à¤®à¤—à¥à¤°à¥€",
       routes: "à¤®à¤¾à¤°à¥à¤—",
@@ -43,7 +43,7 @@ const TRANSLATIONS = {
       selectLanguage: "à¤­à¤¾à¤·à¤¾"
     },
     nav: {
-      brand: "PathFinders",
+      brand: "CareerCap",
       trail: "à¤¸à¤«à¤°",
       kit: "à¤¸à¤¾à¤§à¤¨à¤¸à¤¾à¤®à¤—à¥à¤°à¥€",
       routes: "à¤®à¤¾à¤°à¥à¤—",
@@ -151,7 +151,7 @@ const TRANSLATIONS = {
       linkPrivacy: "à¤—à¥‹à¤ªà¤¨à¥€à¤¯à¤¤à¤¾ à¤§à¥‹à¤°à¤£",
       linkTerms: "à¤¨à¤¿à¤¯à¤® à¤µ à¤…à¤Ÿà¥€",
       description: "à¤à¤†à¤¯-à¤¸à¤‚à¤šà¤¾à¤²à¤¿à¤¤ à¤•à¤°à¤¿à¤…à¤° à¤¸à¤®à¥à¤ªà¤¦à¥‡à¤¶à¤¨ à¤œà¥‡ à¤¤à¥à¤®à¥à¤¹à¥€ à¤•à¥‹à¤£ à¤†à¤¹à¤¾à¤¤ à¤¯à¤¾à¤ªà¤¾à¤¸à¥‚à¤¨ à¤¸à¥à¤°à¥‚ à¤¹à¥‹à¤¤à¥‡, à¤¤à¥à¤®à¥à¤¹à¥€ à¤•à¤¸à¥‡ à¤…à¤¸à¤¾à¤µà¥‡ à¤¯à¤¾ à¤¸à¤¾à¤šà¥à¤¯à¤¾à¤¤à¥‚à¤¨ à¤¨à¤¾à¤¹à¥€.",
-      copyright: "Â© 2026 PathFinders. All rights reserved."
+      copyright: "Â© 2026 CareerCap. All rights reserved."
     },
     auth: {
       studentTab: "à¤µà¤¿à¤¦à¥à¤¯à¤¾à¤°à¥à¤¥à¥€",
@@ -341,7 +341,7 @@ const TRANSLATIONS = {
       humanReviewRequired: []
     },
     common: {
-      appName: "PathFinders",
+      appName: "CareerCap",
       tagline: "àªœà«àª¯àª¾àª‚ àª¸àªªàª¨àª¾àª“àª¨à«‡ àª®àª³à«‡ àª›à«‡ àª¸àª¾àªšà«€ àª¦àª¿àª¶àª¾",
       back: "àªªàª¾àª›àª¾ àªœàª¾àª“",
       next: "àª†àª—àª³ àªµàª§à«‹",
@@ -358,7 +358,7 @@ const TRANSLATIONS = {
       stepProgress: "àªªàª—àª²à«àª‚ {current} àª®àª¾àª‚àª¥à«€ {total}"
     },
     navigation: {
-      brand: "PathFinders",
+      brand: "CareerCap",
       trail: "àª¯àª¾àª¤à«àª°àª¾ àª®àª¾àª°à«àª—",
       kit: "àªŸà«‚àª²àª•àª¿àªŸ",
       routes: "àª®àª¾àª°à«àª—à«‹",
@@ -367,7 +367,7 @@ const TRANSLATIONS = {
       selectLanguage: "àª­àª¾àª·àª¾"
     },
     nav: {
-      brand: "PathFinders",
+      brand: "CareerCap",
       trail: "àª¯àª¾àª¤à«àª°àª¾ àª®àª¾àª°à«àª—",
       kit: "àªŸà«‚àª²àª•àª¿àªŸ",
       routes: "àª®àª¾àª°à«àª—à«‹",
@@ -467,7 +467,7 @@ const TRANSLATIONS = {
       linkPrivacy: "àª—à«‹àªªàª¨à«€àª¯àª¤àª¾ àª¨à«€àª¤àª¿",
       linkTerms: "àª¨àª¿àª¯àª®à«‹ àª…àª¨à«‡ àª¶àª°àª¤à«‹",
       description: "àªàª†àªˆ-àª¸àª‚àªšàª¾àª²àª¿àª¤ àª•àª¾àª°àª•àª¿àª°à«àª¦à«€ àª•àª¾àª‰àª¨à«àª¸à«‡àª²àª¿àª‚àª— àªœà«‡ àª¤àª®à«‡ àª•à«‹àª£ àª›à«‹ àª¤à«‡àª¨àª¾àª¥à«€ àª¶àª°à«‚ àª¥àª¾àª¯ àª›à«‡, àª¤àª®à«‡ àª•à«‡àªµàª¾ àª¹à«‹àªµàª¾ àªœà«‹àªˆàª àª¤à«‡àª¨àª¾ àª¬à«€àª¬àª¾àª¢àª¾àª³ àªµàª¿àªšàª¾àª°àª¥à«€ àª¨àª¹à«€àª‚.",
-      copyright: "Â© 2026 PathFinders. All rights reserved."
+      copyright: "Â© 2026 CareerCap. All rights reserved."
     },
     auth: {
       studentTab: "àªµàª¿àª¦à«àª¯àª¾àª°à«àª¥à«€",
@@ -643,7 +643,7 @@ const TRANSLATIONS = {
       humanReviewRequired: []
     },
     common: {
-      appName: "PathFinders",
+      appName: "CareerCap",
       tagline: "Ø¬ÛØ§Úº Ø®ÙˆØ§Ø¨ÙˆÚº Ú©Ùˆ Ù…Ù„ØªÛŒ ÛÛ’ ØµØ­ÛŒØ­ Ø³Ù…Øª",
       back: "Ù¾ÛŒÚ†Ú¾Û’ Ø¬Ø§Ø¦ÛŒÚº",
       next: "Ø¢Ú¯Û’ Ø¨Ú‘Ú¾ÛŒÚº",
@@ -660,7 +660,7 @@ const TRANSLATIONS = {
       stepProgress: "Ù…Ø±Ø­Ù„Û {current} Ø§Ø² {total}"
     },
     navigation: {
-      brand: "PathFinders",
+      brand: "CareerCap",
       trail: "Ø³ÙØ± Ú©Ø§ Ø±Ø§Ø³ØªÛ",
       kit: "Ù¹ÙˆÙ„ Ú©Ù¹",
       routes: "Ø±Ø§Ø³ØªÛ’",
@@ -669,7 +669,7 @@ const TRANSLATIONS = {
       selectLanguage: "Ø²Ø¨Ø§Ù†"
     },
     nav: {
-      brand: "PathFinders",
+      brand: "CareerCap",
       trail: "Ø³ÙØ± Ú©Ø§ Ø±Ø§Ø³ØªÛ",
       kit: "Ù¹ÙˆÙ„ Ú©Ù¹",
       routes: "Ø±Ø§Ø³ØªÛ’",
@@ -769,7 +769,7 @@ const TRANSLATIONS = {
       linkPrivacy: "Ø±Ø§Ø²Ø¯Ø§Ø±ÛŒ Ú©ÛŒ Ù¾Ø§Ù„ÛŒØ³ÛŒ",
       linkTerms: "Ø´Ø±Ø§Ø¦Ø· Ùˆ Ø¶ÙˆØ§Ø¨Ø·",
       description: "Ø§Û’ Ø¢Ø¦ÛŒ Ø³Û’ Ú†Ù„Ù†Û’ ÙˆØ§Ù„ÛŒ Ú©ÛŒØ±ÛŒØ¦Ø± Ø±ÛÙ†Ù…Ø§Ø¦ÛŒ Ø¬Ùˆ Ø¢Ù¾ Ú©ÛŒ Ø§ØµÙ„ Ø´Ø®ØµÛŒØª Ø³Û’ Ø´Ø±ÙˆØ¹ ÛÙˆØªÛŒ ÛÛ’ØŒ Ù†Û Ú©Û Ø§Ø³ Ø³Ø§Ù†Ú†Û’ Ø³Û’ Ú©Û Ø¢Ù¾ Ú©Ùˆ Ú©ÛŒØ³Ø§ ÛÙˆÙ†Ø§ Ú†Ø§ÛÛŒÛ’Û”",
-      copyright: "Â© 2026 PathFinders. All rights reserved."
+      copyright: "Â© 2026 CareerCap. All rights reserved."
     },
     auth: {
       studentTab: "Ø·Ø§Ù„Ø¨ Ø¹Ù„Ù…",
@@ -945,7 +945,7 @@ const TRANSLATIONS = {
       humanReviewRequired: []
     },
     common: {
-      appName: "PathFinders",
+      appName: "CareerCap",
       tagline: "à²•à²¨à²¸à³à²—à²³à²¿à²—à³† à²¸à²¿à²—à³à²µ à²¸à²°à²¿à²¯à²¾à²¦ à²¦à²¿à²•à³à²•à³",
       back: "à²¹à²¿à²‚à²¦à²•à³à²•à³†",
       next: "à²®à³à²‚à²¦à³†",
@@ -962,7 +962,7 @@ const TRANSLATIONS = {
       stepProgress: "à²¹à²‚à²¤ {current} à²°à²²à³à²²à²¿ {total}"
     },
     navigation: {
-      brand: "PathFinders",
+      brand: "CareerCap",
       trail: "à²ªà²¯à²£à²¦ à²¹à²¾à²¦à²¿",
       kit: "à²Ÿà³‚à²²à³â€Œà²•à²¿à²Ÿà³",
       routes: "à²®à²¾à²°à³à²—à²—à²³à³",
@@ -971,7 +971,7 @@ const TRANSLATIONS = {
       selectLanguage: "à²­à²¾à²·à³†"
     },
     nav: {
-      brand: "PathFinders",
+      brand: "CareerCap",
       trail: "à²ªà²¯à²£à²¦ à²¹à²¾à²¦à²¿",
       kit: "à²Ÿà³‚à²²à³â€Œà²•à²¿à²Ÿà³",
       routes: "à²®à²¾à²°à³à²—à²—à²³à³",
@@ -1071,7 +1071,7 @@ const TRANSLATIONS = {
       linkPrivacy: "à²—à³Œà²ªà³à²¯à²¤à²¾ à²¨à³€à²¤à²¿",
       linkTerms: "à²¨à²¿à²¯à²®à²—à²³à³ à²®à²¤à³à²¤à³ à²·à²°à²¤à³à²¤à³à²—à²³à³",
       description: "à²Žà²-à²†à²§à²¾à²°à²¿à²¤ à²µà³ƒà²¤à³à²¤à²¿ à²®à²¾à²°à³à²—à²¦à²°à³à²¶à²¨à²µà³ à²¨à²¿à²®à³à²® à²¨à³ˆà²œ à²—à³à²°à³à²¤à²¿à²¨à²¿à²‚à²¦ à²†à²°à²‚à²­à²µà²¾à²—à³à²¤à³à²¤à²¦à³†, à²‡à²¤à²°à²° à²¨à²¿à²°à³€à²•à³à²·à³†à²—à²³à²¿à²‚à²¦à²²à³à²².",
-      copyright: "Â© 2026 PathFinders. All rights reserved."
+      copyright: "Â© 2026 CareerCap. All rights reserved."
     },
     auth: {
       studentTab: "à²µà²¿à²¦à³à²¯à²¾à²°à³à²¥à²¿",
@@ -1247,7 +1247,7 @@ const TRANSLATIONS = {
       humanReviewRequired: []
     },
     common: {
-      appName: "PathFinders",
+      appName: "CareerCap",
       tagline: "à´¸àµà´µà´ªàµà´¨à´™àµà´™àµ¾à´•àµà´•àµ à´¶à´°à´¿à´¯à´¾à´¯ à´¦à´¿à´¶à´¾à´¬àµ‹à´§à´‚ à´¨àµ½à´•àµà´¨àµà´¨àµ",
       back: "à´ªà´¿à´¨àµà´¨àµ‹à´Ÿàµà´Ÿàµ",
       next: "à´®àµà´¨àµà´¨àµ‹à´Ÿàµà´Ÿàµ",
@@ -1264,7 +1264,7 @@ const TRANSLATIONS = {
       stepProgress: "à´˜à´Ÿàµà´Ÿà´‚ {current} / {total}"
     },
     navigation: {
-      brand: "PathFinders",
+      brand: "CareerCap",
       trail: "à´¯à´¾à´¤àµà´°à´¾à´ªà´¥à´‚",
       kit: "à´Ÿàµ‚àµ¾à´•à´¿à´±àµà´±àµ",
       routes: "à´ªà´¾à´¤à´•àµ¾",
@@ -1273,7 +1273,7 @@ const TRANSLATIONS = {
       selectLanguage: "à´­à´¾à´·"
     },
     nav: {
-      brand: "PathFinders",
+      brand: "CareerCap",
       trail: "à´¯à´¾à´¤àµà´°à´¾à´ªà´¥à´‚",
       kit: "à´Ÿàµ‚àµ¾à´•à´¿à´±àµà´±àµ",
       routes: "à´ªà´¾à´¤à´•àµ¾",
@@ -1373,7 +1373,7 @@ const TRANSLATIONS = {
       linkPrivacy: "à´¸àµà´µà´•à´¾à´°àµà´¯à´¤à´¾ à´¨à´¯à´‚",
       linkTerms: "à´¨à´¿à´¬à´¨àµà´§à´¨à´•à´³àµà´‚ à´µàµà´¯à´µà´¸àµà´¥à´•à´³àµà´‚",
       description: "à´¨à´¿à´™àµà´™àµ¾ à´†à´°à´¾à´£àµ†à´¨àµà´¨à´¤à´¿àµ½ à´¨à´¿à´¨àµà´¨àµ à´†à´°à´‚à´­à´¿à´•àµà´•àµà´¨àµà´¨ à´Žà´ à´•à´°à´¿à´¯àµ¼ à´•àµ—àµºà´¸à´¿à´²à´¿à´‚à´—àµ, à´…à´²àµà´²à´¾à´¤àµ† à´®à´±àµà´±àµà´³àµà´³à´µàµ¼ à´¨à´¿àµ¼à´¦àµà´¦àµ‡à´¶à´¿à´•àµà´•àµà´¨àµà´¨ à´’à´¨àµà´¨à´²àµà´².",
-      copyright: "Â© 2026 PathFinders. All rights reserved."
+      copyright: "Â© 2026 CareerCap. All rights reserved."
     },
     auth: {
       studentTab: "à´µà´¿à´¦àµà´¯à´¾àµ¼à´¤àµà´¥à´¿",

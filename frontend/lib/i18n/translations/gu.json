@@ -10,7 +10,7 @@
     "humanReviewRequired": []
   },
   "common": {
-    "appName": "PathFinders",
+    "appName": "CareerCap",
     "tagline": "જ્યાં સપનાઓને મળે છે સાચી દિશા",
     "back": "પાછા જાઓ",
     "next": "આગળ વધો",
@@ -29,7 +29,7 @@
     "loggingOut": "Signing out?"
   },
   "navigation": {
-    "brand": "PathFinders",
+    "brand": "CareerCap",
     "trail": "યાત્રા માર્ગ",
     "kit": "ટૂલકિટ",
     "routes": "માર્ગો",
@@ -38,7 +38,7 @@
     "selectLanguage": "ભાષા"
   },
   "nav": {
-    "brand": "PathFinders",
+    "brand": "CareerCap",
     "trail": "યાત્રા માર્ગ",
     "kit": "ટૂલકિટ",
     "routes": "માર્ગો",
@@ -141,7 +141,7 @@
     "linkPrivacy": "ગોપનીયતા નીતિ",
     "linkTerms": "નિયમો અને શરતો",
     "description": "એઆઈ-સંચાલિત કારકિર્દી કાઉન્સેલિંગ જે તમે કોણ છો તેનાથી શરૂ થાય છે, તમે કેવા હોવા જોઈએ તેના બીબાઢાળ વિચારથી નહીં.",
-    "copyright": "© 2026 PathFinders. All rights reserved.",
+    "copyright": "© 2026 CareerCap. All rights reserved.",
     "colProduct": "પ્રોડક્ટ",
     "colCompany": "કંપની",
     "colLegal": "કાનૂની",
@@ -361,7 +361,7 @@
     "privacyHeading": "Student Ownership & Privacy First",
     "hasAccount": "My child has an account",
     "noAccount": "Doesn't have an account yet",
-    "emailLabel": "Child's Registered PathFinders Email",
+    "emailLabel": "Child's Registered CareerCap Email",
     "inviteButton": "Generate 7-Day Student Invite Link",
     "resend": "Resend Notification",
     "denied": "Request Not Approved"
@@ -369,7 +369,7 @@
   "academicBackground": {
     "badge": "Student Academic Background",
     "welcome": "Welcome, {name}! Map your academic coordinates.",
-    "description": "PathFinders uses your education level, year or class, and favorite subjects to recommend career routes that fit you.",
+    "description": "CareerCap uses your education level, year or class, and favorite subjects to recommend career routes that fit you.",
     "educationPrompt": "1. Where are you currently studying?",
     "personalPrompt": "2. Personal Details & Institution",
     "age": "Age",

@@ -22,7 +22,7 @@ export async function middleware(request) {
   const pathname = request.nextUrl.pathname;
   const route = protectedRoutes.find(({ pattern }) => pattern.test(pathname));
   const isLoginPage = pathname === '/login';
-  const demoRole = request.cookies.get('pathfinders_demo_role')?.value;
+  const demoRole = request.cookies.get('careercap_demo_role')?.value;
   const isLocalDemo = process.env.NODE_ENV !== 'production'
     && ['student', 'parent', 'switch'].includes(demoRole);
 

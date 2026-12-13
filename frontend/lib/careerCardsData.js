@@ -1,7 +1,7 @@
 /**
  * Career Cards Data Catalog
  * 
- * Reusable, data-driven catalog for PathFinders Career Card pages (/careers/[slug]).
+ * Reusable, data-driven catalog for CareerCap Career Card pages (/careers/[slug]).
  * Every future career is added by inserting one entry into this catalog,
  * without writing any new page files.
  *

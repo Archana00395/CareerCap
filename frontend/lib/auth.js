@@ -3,7 +3,7 @@ import { promisify } from 'node:util';
 import { cookies } from 'next/headers';
 
 const scrypt = promisify(scryptCallback);
-export const SESSION_COOKIE = 'pathfinders_session';
+export const SESSION_COOKIE = 'careercap_session';
 const SESSION_TTL_SECONDS = 60 * 60 * 24 * 14;
 
 function sessionSecret() {

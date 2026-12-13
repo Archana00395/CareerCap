@@ -49,7 +49,7 @@ export function getStudentMatchForCareer(career) {
     }
 
     const userAssessmentKey =
-      `pathfinders_student_assessment_${uid}`;
+      `careercap_student_assessment_${uid}`;
 
     let studentAssessment = null;
 
@@ -70,7 +70,7 @@ export function getStudentMatchForCareer(career) {
     ) {
       try {
         const legacyRaw = localStorage.getItem(
-          'pathfinders_student_assessment'
+          'careercap_student_assessment'
         );
 
         if (legacyRaw) {

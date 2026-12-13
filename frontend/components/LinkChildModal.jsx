@@ -196,7 +196,7 @@ const handleGenerateInvite = async () => {
                 {t('parentLink.title', {}, 'Link Child Account')}
               </h2>
               <p className="text-xs text-fog/70 font-mono mt-0.5">
-                Connect your child&apos;s PathFinders profile with student consent
+                Connect your child&apos;s CareerCap profile with student consent
               </p>
             </div>
           </div>
@@ -293,7 +293,7 @@ const handleGenerateInvite = async () => {
                 <form onSubmit={handleSendEmailRequest} className="space-y-4">
                   <div>
                     <label className="block text-xs font-mono uppercase tracking-wider text-fog/80 mb-2">
-                      {t('parentLink.emailLabel', {}, "Child's Registered PathFinders Email")}
+                      {t('parentLink.emailLabel', {}, "Child's Registered CareerCap Email")}
                     </label>
                     <input
                       type="email"
@@ -307,7 +307,7 @@ const handleGenerateInvite = async () => {
 
                   {/* Always show uniform warm confirmation copy (no account enumeration leak) */}
                   <div className="p-3.5 rounded-xl border border-[#F3EAD3]/15 bg-[#141A26] text-xs text-fog/80 leading-relaxed font-mono">
-                    â„¹ï¸ If this email belongs to a PathFinders student, we&apos;ve sent them a request. Your child will choose whether to approve and what to share.
+                    â„¹ï¸ If this email belongs to a CareerCap student, we&apos;ve sent them a request. Your child will choose whether to approve and what to share.
                   </div>
 
                   <div className="flex justify-end gap-3 pt-2">
@@ -337,45 +337,6 @@ const handleGenerateInvite = async () => {
                     Demo requests can only target an existing synthetic student account. Ask the student to create a demo account first, then use the email they registered with.
                   </p>
 
-<<<<<<< HEAD
-=======
-                  {linkState.inviteUrl ? (
-                    <div className="space-y-3">
-                      <label className="block text-[0.7rem] font-mono uppercase tracking-wider text-fog/70">
-                        7-Day Student Invite URL
-                      </label>
-                      <div className="flex items-center gap-2 bg-[#141A26] border border-[#B8860B]/40 p-2.5 rounded-xl font-mono text-xs">
-                        <span className="flex-1 truncate text-[#F3EAD3] text-[0.75rem]">
-                          {linkState.inviteUrl}
-                        </span>
-                        <button
-                          type="button"
-                          onClick={handleCopyLink}
-                          className="px-3 py-1.5 rounded-lg bg-[#B8860B] text-[#18202F] hover:bg-[#D9A548] font-bold text-xs flex items-center gap-1.5 shrink-0 transition-all cursor-pointer"
-                        >
-                          {copied ? <Check className="h-3.5 w-3.5 text-[#18202F]" /> : <Copy className="h-3.5 w-3.5" />}
-                          <span>{copied ? 'Copied!' : 'Copy Link'}</span>
-                        </button>
-                      </div>
-
-                      <div className="text-[0.68rem] font-mono text-emerald-400 bg-emerald-500/10 border border-emerald-500/20 p-2 rounded-lg flex items-center gap-1.5">
-                        <Clock className="h-3.5 w-3.5 text-emerald-400" />
-                        <span>Valid for 7 days. Automatic connection created on signup.</span>
-                      </div>
-                    </div>
-                  ) : (
-                    <button
-                      type="button"
-                      onClick={handleGenerateInvite}
-                      disabled={isSubmitting}
-                      className="w-full py-3 rounded-xl bg-[#B8860B] text-[#18202F] hover:bg-[#D9A548] text-xs font-mono font-bold shadow-md cursor-pointer flex items-center justify-center gap-2"
-                    >
-                      <Sparkles className="h-4 w-4" />
-                      <span>{t('parentLink.inviteButton', {}, 'Generate 7-Day Student Invite Link')}</span>
-                    </button>
-                  )}
-
->>>>>>> 69b6f8a (Improve multilingual support across PATHFINDERS)
                   <div className="flex justify-end gap-3 pt-2">
                     <button
                       type="button"
@@ -407,7 +368,7 @@ const handleGenerateInvite = async () => {
                 </div>
 
                 <p className="text-xs text-amber-100/90 leading-relaxed font-body">
-                  We&apos;ve sent a link request to {linkState.childEmail ? <strong>{linkState.childEmail}</strong> : 'your child'}. Once your child logs into their PathFinders portal and approves the request, your portals will connect automatically.
+                  We&apos;ve sent a link request to {linkState.childEmail ? <strong>{linkState.childEmail}</strong> : 'your child'}. Once your child logs into their CareerCap portal and approves the request, your portals will connect automatically.
                 </p>
 
                 {linkState.inviteUrl && (

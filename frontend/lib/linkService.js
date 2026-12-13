@@ -1,6 +1,6 @@
 import { userProfileService } from '@/lib/userProfileService';
 
-const STORAGE_KEY = 'pathfinders_synthetic_link_requests_v1';
+const STORAGE_KEY = 'careercap_synthetic_link_requests_v1';
 const listeners = new Set();
 const EMPTY_CHILD_PROFILE = {
   id: '', firstName: '', lastName: '', fullName: '', grade: '', school: '', stream: '',
@@ -11,6 +11,7 @@ const INITIAL_STATE = {
   status: 'not_linked', parentName: '', childEmail: '', inviteCode: '', inviteUrl: '',
   inviteExpiresAt: null, sharingLevel: 'summary_only', requestTimestamp: null,
   lastActionMessage: '', childProfile: EMPTY_CHILD_PROFILE, requests: [], children: [],
+  lastResentAt: null, resendCount: 0,
   isSynthetic: false, connectionType: 'none',
 };
 
@@ -120,6 +121,8 @@ function currentState() {
     childEmail: focused.studentEmail,
     sharingLevel: focused.sharingLevel,
     requestTimestamp: focused.createdAt,
+    lastResentAt: focused.lastResentAt || null,
+    resendCount: focused.resendCount || 0,
     childProfile: { ...EMPTY_CHILD_PROFILE, ...student },
     requests: sorted,
     children,
@@ -134,7 +137,7 @@ function notify() {
   const state = currentState();
   listeners.forEach((listener) => listener(state));
   if (typeof window !== 'undefined') {
-    window.dispatchEvent(new CustomEvent('pathfinders_link_state_change', { detail: state }));
+    window.dispatchEvent(new CustomEvent('careercap_link_state_change', { detail: state }));
   }
 }
 
@@ -250,12 +253,50 @@ export const linkService = {
   async resendLinkRequest(requestId = null) {
     const actor = requireDemoRole('parent');
     const state = currentState();
-    const targetId = requestId || state.requests.find((item) => item.status === 'pending')?.id;
-    const request = state.requests.find((item) => item.id === targetId);
-    if (!request || request.parentId !== actor.id || request.status !== 'pending') {
-      throw new Error('There is no pending demo link request to resend.');
+
+    const targetId = requestId
+      || state.requests.find((item) => item.status === 'pending')?.id;
+
+    const requests = safeReadRequests();
+
+    const requestIndex = requests.findIndex(
+      (item) => item.id === targetId
+    );
+
+    if (requestIndex === -1) {
+      throw new Error('This demo link request does not exist.');
     }
-    return request;
+
+    const request = requests[requestIndex];
+
+    // Verify that the current parent owns this request
+    if (
+      request.parentId !== actor.id ||
+      request.parentEmail !== normalizedEmail(actor.email)
+    ) {
+      throw new Error('You cannot resend another parent\u2019s request.');
+    }
+
+    // Only pending requests can be resent
+    if (request.status !== 'pending') {
+      throw new Error('Only pending demo requests can be resent.');
+    }
+
+    const now = new Date().toISOString();
+
+    const updatedRequest = {
+      ...request,
+      resendCount: (request.resendCount || 0) + 1,
+      lastResentAt: now,
+      updatedAt: now,
+    };
+
+    requests[requestIndex] = updatedRequest;
+
+    // Save updated request and notify subscribers
+    writeRequests(requests);
+
+    return updatedRequest;
   },
   resetState() {
     const actor = activeDemoProfile();

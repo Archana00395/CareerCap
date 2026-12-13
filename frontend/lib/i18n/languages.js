@@ -1,5 +1,5 @@
 /**
- * Single Configuration List for Supported Languages in PathFinders
+ * Single Configuration List for Supported Languages in CareerCap
  *
  * To add a new language later:
  * 1. Add one entry here with:

@@ -1,5 +1,5 @@
 /**
- * PathFinders Translation Review & Draft Auditing Script
+ * CareerCap Translation Review & Draft Auditing Script
  *
  * Runs audit over all 5 translation files:
  * 1. Validates key parity against English (ensures no key is missing)
@@ -30,7 +30,7 @@ function flattenKeys(obj, prefix = '') {
 
 function runAudit() {
   console.log('='.repeat(72));
-  console.log(' PATHFINDERS MULTI-LANGUAGE TRANSLATION AUDIT REPORT');
+  console.log(' CAREERCAP MULTI-LANGUAGE TRANSLATION AUDIT REPORT');
   console.log('='.repeat(72));
 
   const enFile = JSON.parse(fs.readFileSync(path.join(TRANSLATIONS_DIR, 'en.json'), 'utf8'));

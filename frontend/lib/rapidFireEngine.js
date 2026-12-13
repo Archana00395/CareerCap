@@ -1,4 +1,4 @@
-// PATHFINDERS Rapid Fire Assessment Analysis Engine
+// CAREERCAP Rapid Fire Assessment Analysis Engine
 // Evaluates objective reasoning performance and self-reported behavioural tendencies
 // Generates structured signals to seed the Detailed Questionnaire.
 

@@ -392,7 +392,7 @@ function AcademicBackgroundContent() {
               <path d="M8 2 L9.6 7.6 L8 14 L6.4 7.6 Z" fill="#d9a548" />
             </svg>
           </span>
-          <span className="tracking-tight">{t('nav.brand', {}, 'PathFinders')}</span>
+          <span className="tracking-tight">{t('nav.brand', {}, 'CareerCap')}</span>
         </Link>
 
         <div className="flex items-center gap-3">
@@ -442,7 +442,7 @@ function AcademicBackgroundContent() {
               {t('academicBackground.welcome', { name: displayName }, 'Welcome, {name}! Map your academic coordinates.')}
             </h1>
             <p className="text-sm text-fog/75 max-w-xl">
-              {t('academicBackground.description', {}, 'PathFinders uses your education level, year or class, and favorite subjects to recommend career routes that fit you.')}
+              {t('academicBackground.description', {}, 'CareerCap uses your education level, year or class, and favorite subjects to recommend career routes that fit you.')}
             </p>
           </div>
 
@@ -912,7 +912,7 @@ function AcademicBackgroundContent() {
 
       {/* Footer */}
       <footer className="relative z-10 text-center py-4 font-mono text-xs text-fog/40">
-        PathFinders Expedition • © 2026 • AI Career Guidance
+        CareerCap Expedition • © 2026 • AI Career Guidance
       </footer>
     </div>
   );

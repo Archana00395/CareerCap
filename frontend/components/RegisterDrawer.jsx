@@ -442,7 +442,7 @@ export default function RegisterDrawer() {
                   <path d="M8 2 L9.6 7.6 L8 14 L6.4 7.6 Z" fill="#d9a548" />
                 </svg>
               </span>
-              <span>PathFinders</span>
+              <span>CareerCap</span>
             </button>
 
             <div className="flex items-center gap-3">
@@ -957,12 +957,12 @@ export default function RegisterDrawer() {
                         <h2 className="font-display text-xl font-semibold text-parchment">
                           STEP 2 — CHILD CONNECTION
                         </h2>
-                        <p className="text-xs text-fog/60">Connect your parent portal to your child&apos;s PathFinders account.</p>
+                        <p className="text-xs text-fog/60">Connect your parent portal to your child&apos;s CareerCap account.</p>
                       </div>
 
                       <div>
                         <label className="block text-xs font-mono uppercase tracking-wider text-fog/75 mb-2.5">
-                          Do you have a child/student using PathFinders? *
+                          Do you have a child/student using CareerCap? *
                         </label>
                         <div className="grid grid-cols-1 sm:grid-cols-2 gap-3">
                           <button
@@ -1088,7 +1088,7 @@ export default function RegisterDrawer() {
           </main>
 
           <footer className="relative z-10 text-center py-5 font-mono text-xs text-fog/40">
-            PathFinders Official Intake • © 2026
+            CareerCap Official Intake • © 2026
           </footer>
         </motion.div>
       )}

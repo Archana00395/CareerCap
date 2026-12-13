@@ -21,7 +21,7 @@ export default function Postcard() {
           )}&rdquo;
         </blockquote>
         <cite className="font-mono text-[0.75rem] not-italic text-trail">
-          {t('postcard.author', {}, '— A PathFinders student, three months before choosing her major')}
+          {t('postcard.author', {}, '— A CareerCap student, three months before choosing her major')}
         </cite>
       </div>
     </div>

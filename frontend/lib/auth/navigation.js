@@ -10,7 +10,7 @@ export function getRoleHome(profile) {
 export function getLoginDestination(profile, requestedPath) {
   if (typeof requestedPath === 'string') {
     try {
-      const target = new URL(requestedPath, 'https://pathfinders.invalid');
+      const target = new URL(requestedPath, 'https://careercap.invalid');
       const protectedPaths = [
         '/dashboard',
         '/student-dashboard',
@@ -22,7 +22,7 @@ export function getLoginDestination(profile, requestedPath) {
       const allowed = protectedPaths.some((path) => (
         target.pathname === path || target.pathname.startsWith(`${path}/`)
       ));
-      if (target.origin === 'https://pathfinders.invalid' && allowed) {
+      if (target.origin === 'https://careercap.invalid' && allowed) {
         const role = profile?.role;
         const targetIsStudent = ['/dashboard', '/student-dashboard', '/academic-background', '/rapid-fire']
           .some((path) => target.pathname === path || target.pathname.startsWith(`${path}/`));

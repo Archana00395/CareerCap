@@ -13,7 +13,7 @@
     ]
   },
   "common": {
-    "appName": "PathFinders",
+    "appName": "CareerCap",
     "tagline": "ଯେଉଁଠି ସ୍ୱପ୍ନ ପାଏ ସଠିକ୍ ଦିଗ୍‌ଦର୍ଶନ",
     "back": "ପଛକୁ ଫେରନ୍ତୁ",
     "next": "ଆଗକୁ ବଢ଼ନ୍ତୁ",
@@ -32,7 +32,7 @@
     "loggingOut": "Signing out?"
   },
   "navigation": {
-    "brand": "PathFinders",
+    "brand": "CareerCap",
     "trail": "ରାସ୍ତା",
     "kit": "ଉପକରଣ",
     "routes": "ମାର୍ଗ",
@@ -41,7 +41,7 @@
     "selectLanguage": "ଭାଷା"
   },
   "nav": {
-    "brand": "PathFinders",
+    "brand": "CareerCap",
     "trail": "ରାସ୍ତା",
     "kit": "ଉପକରଣ",
     "routes": "ମାର୍ଗ",
@@ -143,7 +143,7 @@
     "linkContact": "ଯୋଗାଯୋଗ",
     "linkPrivacy": "ଗୋପନୀୟତା ନୀତି",
     "linkTerms": "ନିୟମାବଳୀ",
-    "copyright": "© ୨୦୨୬ PathFinders. ଯେଉଁଠି ସ୍ୱପ୍ନ ପାଏ ସଠିକ୍ ଦିଗ୍‌ଦର୍ଶନ।",
+    "copyright": "? 2026 CareerCap. No Cap About Your Career.",
     "tagline": "ସମସ୍ତ ବିଦ୍ୟାର୍ଥୀ ଏବଂ ପେଶାଦାରମାନଙ୍କ ପାଇଁ ସମର୍ପିତ।",
     "languageLabel": "ଭାଷା ବାଛନ୍ତୁ"
   },
@@ -349,7 +349,7 @@
     "privacyHeading": "Student Ownership & Privacy First",
     "hasAccount": "My child has an account",
     "noAccount": "Doesn't have an account yet",
-    "emailLabel": "Child's Registered PathFinders Email",
+    "emailLabel": "Child's Registered CareerCap Email",
     "inviteButton": "Generate 7-Day Student Invite Link",
     "resend": "Resend Notification",
     "denied": "Request Not Approved"
@@ -357,7 +357,7 @@
   "academicBackground": {
     "badge": "Student Academic Background",
     "welcome": "Welcome, {name}! Map your academic coordinates.",
-    "description": "PathFinders uses your education level, year or class, and favorite subjects to recommend career routes that fit you.",
+    "description": "CareerCap uses your education level, year or class, and favorite subjects to recommend career routes that fit you.",
     "educationPrompt": "1. Where are you currently studying?",
     "personalPrompt": "2. Personal Details & Institution",
     "age": "Age",

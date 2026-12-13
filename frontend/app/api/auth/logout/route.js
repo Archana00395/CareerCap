@@ -9,7 +9,7 @@ export async function POST() {
     if (error) throw error;
 
     const response = NextResponse.json({ success: true });
-    response.cookies.set('pathfinders_session', '', clearSessionCookieOptions);
+    response.cookies.set('careercap_session', '', clearSessionCookieOptions);
     return response;
   } catch (error) {
     console.error('Logout failed:', error);

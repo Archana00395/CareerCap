@@ -7,7 +7,7 @@ import { userProfileService } from '@/lib/userProfileService';
 
 const LanguageContext = createContext(null);
 
-const STORAGE_KEY = 'pathfinders_preferred_language';
+const STORAGE_KEY = 'careercap_preferred_language';
 
 /**
  * Key mapping aliases to ensure grouped area keys and short keys resolve seamlessly

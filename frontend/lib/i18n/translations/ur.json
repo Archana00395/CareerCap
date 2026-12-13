@@ -10,7 +10,7 @@
     "humanReviewRequired": []
   },
   "common": {
-    "appName": "PathFinders",
+    "appName": "CareerCap",
     "tagline": "جہاں خوابوں کو ملتی ہے صحیح سمت",
     "back": "پیچھے جائیں",
     "next": "آگے بڑھیں",
@@ -29,7 +29,7 @@
     "loggingOut": "Signing out?"
   },
   "navigation": {
-    "brand": "PathFinders",
+    "brand": "CareerCap",
     "trail": "سفر کا راستہ",
     "kit": "ٹول کٹ",
     "routes": "راستے",
@@ -38,7 +38,7 @@
     "selectLanguage": "زبان"
   },
   "nav": {
-    "brand": "PathFinders",
+    "brand": "CareerCap",
     "trail": "سفر کا راستہ",
     "kit": "ٹول کٹ",
     "routes": "راستے",
@@ -141,7 +141,7 @@
     "linkPrivacy": "رازداری کی پالیسی",
     "linkTerms": "شرائط و ضوابط",
     "description": "اے آئی سے چلنے والی کیریئر رہنمائی جو آپ کی اصل شخصیت سے شروع ہوتی ہے، نہ کہ اس سانچے سے کہ آپ کو کیسا ہونا چاہیے۔",
-    "copyright": "© 2026 PathFinders. All rights reserved.",
+    "copyright": "© 2026 CareerCap. All rights reserved.",
     "colProduct": "پروڈکٹ",
     "colCompany": "کمپنی",
     "colLegal": "قانونی",
@@ -361,7 +361,7 @@
     "privacyHeading": "Student Ownership & Privacy First",
     "hasAccount": "My child has an account",
     "noAccount": "Doesn't have an account yet",
-    "emailLabel": "Child's Registered PathFinders Email",
+    "emailLabel": "Child's Registered CareerCap Email",
     "inviteButton": "Generate 7-Day Student Invite Link",
     "resend": "Resend Notification",
     "denied": "Request Not Approved"
@@ -369,7 +369,7 @@
   "academicBackground": {
     "badge": "Student Academic Background",
     "welcome": "Welcome, {name}! Map your academic coordinates.",
-    "description": "PathFinders uses your education level, year or class, and favorite subjects to recommend career routes that fit you.",
+    "description": "CareerCap uses your education level, year or class, and favorite subjects to recommend career routes that fit you.",
     "educationPrompt": "1. Where are you currently studying?",
     "personalPrompt": "2. Personal Details & Institution",
     "age": "Age",

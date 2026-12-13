@@ -1,4 +1,4 @@
-'use client';
+﻿'use client';
 
 import { useEffect, useState } from 'react';
 import { useRouter } from 'next/navigation';
@@ -74,7 +74,7 @@ export default function LoginPage() {
               <path d="M8 2 L9.6 7.6 L8 14 L6.4 7.6 Z" fill="#d9a548" />
             </svg>
           </span>
-          <span className="tracking-tight">{t('nav.brand', {}, 'PathFinders')}</span>
+          <span className="tracking-tight">{t('nav.brand', {}, 'CareerCap')}</span>
         </Link>
         <div className="flex items-center gap-3">
           <LanguageSwitcher compact={true} />
@@ -125,7 +125,7 @@ export default function LoginPage() {
                 </div>
 
                 <h2 className="font-display text-xl font-semibold text-parchment mb-2 flex items-center justify-center gap-1.5">
-                  <Sparkles className="h-4 w-4 text-brass-bright" /> Pathfinder
+                  <Sparkles className="h-4 w-4 text-brass-bright" /> CareerCap
                 </h2>
                 <p className="text-xs text-fog/75 mb-6 leading-relaxed">
                   Authentication verified. Redirecting you to your personal expedition dashboard...
@@ -154,7 +154,7 @@ export default function LoginPage() {
                       required
                       value={email}
                       onChange={(e) => setEmail(e.target.value)}
-                      placeholder="explorer@pathfinders.ai"
+                      placeholder="explorer@example.com"
                       className="w-full rounded-lg border border-parchment/20 bg-ink/60 pl-10 pr-4 py-3 text-sm text-parchment placeholder-fog/30 focus:border-brass focus:outline-none focus:ring-1 focus:ring-brass transition-all"
                     />
                   </div>
@@ -171,7 +171,7 @@ export default function LoginPage() {
                       required
                       value={password}
                       onChange={(e) => setPassword(e.target.value)}
-                      placeholder="••••••••••••"
+                      placeholder="â€¢â€¢â€¢â€¢â€¢â€¢â€¢â€¢â€¢â€¢â€¢â€¢"
                       className="w-full rounded-lg border border-parchment/20 bg-ink/60 pl-10 pr-10 py-3 text-sm text-parchment placeholder-fog/30 focus:border-brass focus:outline-none focus:ring-1 focus:ring-brass transition-all"
                     />
                     <button
@@ -242,7 +242,7 @@ export default function LoginPage() {
 
       {/* Footer link back to home */}
       <footer className="relative z-10 text-center py-6 font-mono text-xs text-fog/40">
-        PathFinders © 2026 • <Link href="/" className="hover:underline hover:text-parchment transition-colors cursor-pointer">Return to Home</Link>
+        CareerCap Â© 2026 â€¢ <Link href="/" className="hover:underline hover:text-parchment transition-colors cursor-pointer">Return to Home</Link>
       </footer>
     </div>
   );

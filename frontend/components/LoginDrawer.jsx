@@ -1,4 +1,4 @@
-
+﻿
 'use client';
 
 import { useState } from 'react';
@@ -92,7 +92,7 @@ export default function LoginDrawer() {
                   <path d="M8 2 L9.6 7.6 L8 14 L6.4 7.6 Z" fill="#d9a548" />
                 </svg>
               </span>
-              <span>{t('nav.brand', {}, 'PathFinders')}</span>
+              <span>{t('nav.brand', {}, 'CareerCap')}</span>
             </button>
 
             <div className="flex items-center gap-3">
@@ -140,7 +140,7 @@ export default function LoginDrawer() {
                     </div>
 
                     <h2 className="font-display text-xl font-semibold text-parchment mb-2 flex items-center justify-center gap-1.5">
-                      <Sparkles className="h-4 w-4 text-brass-bright" /> Pathfinder
+                      <Sparkles className="h-4 w-4 text-brass-bright" /> CareerCap
                     </h2>
                     <p className="text-xs text-fog/75 mb-6 leading-relaxed">
                       Sign-in successful. Redirecting you to your account.
@@ -173,7 +173,7 @@ export default function LoginDrawer() {
                           required
                           value={email}
                           onChange={(e) => setEmail(e.target.value)}
-                          placeholder="explorer@pathfinders.ai"
+                          placeholder="explorer@example.com"
                           className="w-full rounded-lg border border-parchment/20 bg-ink/60 pl-10 pr-4 py-3 text-sm text-parchment placeholder-fog/30 focus:border-brass focus:outline-none focus:ring-1 focus:ring-brass transition-all"
                         />
                       </div>
@@ -190,7 +190,7 @@ export default function LoginDrawer() {
                           required
                           value={password}
                           onChange={(e) => setPassword(e.target.value)}
-                          placeholder="••••••••••••"
+                          placeholder="â€¢â€¢â€¢â€¢â€¢â€¢â€¢â€¢â€¢â€¢â€¢â€¢"
                           className="w-full rounded-lg border border-parchment/20 bg-ink/60 pl-10 pr-10 py-3 text-sm text-parchment placeholder-fog/30 focus:border-brass focus:outline-none focus:ring-1 focus:ring-brass transition-all"
                         />
                         <button
@@ -256,7 +256,7 @@ export default function LoginDrawer() {
 
           {/* Footer */}
           <footer className="relative z-10 text-center py-5 font-mono text-xs text-fog/40">
-            PathFinders • © 2026
+            CareerCap â€¢ Â© 2026
           </footer>
         </motion.div>
       )}

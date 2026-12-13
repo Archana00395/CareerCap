@@ -218,7 +218,7 @@ function RegisterFormContent() {
               <path d="M8 2 L9.6 7.6 L8 14 L6.4 7.6 Z" fill="#d9a548" />
             </svg>
           </span>
-          <span>PathFinders</span>
+          <span>CareerCap</span>
         </Link>
         <div className="flex items-center gap-3">
           <span className="font-mono text-xs text-fog/60 uppercase tracking-widest hidden sm:inline">
@@ -695,7 +695,7 @@ function RegisterFormContent() {
 
       {/* Footer */}
       <footer className="relative z-10 text-center py-4 font-mono text-xs text-fog/40">
-        PathFinders Expedition • © 2026 • AI Career Guidance
+        CareerCap Expedition • © 2026 • AI Career Guidance
       </footer>
     </div>
   );

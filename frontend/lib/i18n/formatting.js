@@ -1,5 +1,5 @@
 /**
- * Locale-Aware Formatting Utilities for PathFinders
+ * Locale-Aware Formatting Utilities for CareerCap
  *
  * Rules:
  * 1. Numbers formatted using Intl.NumberFormat according to active language locale

@@ -147,8 +147,8 @@ export default function ParentDashboardPage() {
       if (updated) setUserProfile(updated);
     };
 
-    window.addEventListener('pathfinders_profile_updated', handleProfileUpdated);
-    return () => window.removeEventListener('pathfinders_profile_updated', handleProfileUpdated);
+    window.addEventListener('careercap_profile_updated', handleProfileUpdated);
+    return () => window.removeEventListener('careercap_profile_updated', handleProfileUpdated);
   }, []);
 
   const fullName = userProfile.fullName || 'Parent Guardian';
@@ -409,7 +409,7 @@ export default function ParentDashboardPage() {
             <span className="h-7 w-7 rounded-full bg-brass/20 border border-brass-bright flex items-center justify-center text-brass-bright">
               <HeartHandshake className="h-4 w-4" />
             </span>
-            <span>PathFinders</span>
+            <span>CareerCap</span>
           </span>
         </div>
         <div className="flex items-center gap-2">
@@ -464,7 +464,7 @@ export default function ParentDashboardPage() {
                 <HeartHandshake className="h-5 w-5 text-brass-bright" />
               </span>
               <div>
-                <span className="font-display font-bold text-lg text-parchment group-hover:text-brass-bright transition-colors tracking-wide">PathFinders</span>
+                <span className="font-display font-bold text-lg text-parchment group-hover:text-brass-bright transition-colors tracking-wide">CareerCap</span>
                 <span className="block text-[0.62rem] font-mono text-brass-bright uppercase tracking-widest mt-0.5 font-semibold">PARENT PORTAL</span>
               </div>
             </Link>
@@ -827,7 +827,7 @@ export default function ParentDashboardPage() {
                       <span>💡 Direct Parent Counselling &amp; Support Mode</span>
                     </div>
                     <p className="text-[#524636] leading-relaxed">
-                      You are using the Parent Portal for direct counselling and stream advisory. Your child does <strong>not</strong> need to have a PathFinders account for you to complete parent assessments, explore stream options, or book 1-on-1 counsellor calls.
+                      You are using the Parent Portal for direct counselling and stream advisory. Your child does <strong>not</strong> need to have a CareerCap account for you to complete parent assessments, explore stream options, or book 1-on-1 counsellor calls.
                     </p>
                   </div>
 
@@ -933,7 +933,7 @@ export default function ParentDashboardPage() {
                   <div className="p-4 rounded-xl border border-blue-200 bg-blue-50 text-xs text-blue-900 flex items-center justify-between flex-wrap gap-3">
                     <div className="flex items-center gap-2">
                       <Users className="h-5 w-5 text-blue-600 shrink-0" />
-                      <span>Want your child to create a PathFinders account later? You can link their account or send an invite link.</span>
+                      <span>Want your child to create a CareerCap account later? You can link their account or send an invite link.</span>
                     </div>
                     <button
                       onClick={() => setShowLinkModal(true)}

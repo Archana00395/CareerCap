@@ -231,7 +231,7 @@ export const VERIFIED_CAREER_DATABASE = {
     pathway: 'Background in any field that uses reports or numbers → Upskill in Excel, SQL, Power BI or Tableau, and data storytelling → Build 3 portfolio dashboards using real or public data → Move into an analyst role.',
     entranceExams: ['Microsoft Power BI Data Analyst (PL-300)', 'Google Data Analytics Professional Certificate'],
     fees: 'Certification & Course Fees: ₹10,000 – ₹25,000 total.',
-    institutes: ['Microsoft Learn', 'Google Career Certificates', 'Coursera', 'PathFinders Analytics Lab'],
+    institutes: ['Microsoft Learn', 'Google Career Certificates', 'Coursera', 'CareerCap Analytics Lab'],
     incomeRange: 'Starting Analyst: ₹6L – ₹12L LPA; Senior Analyst: ₹14L – ₹22L LPA; Analytics Manager / Head: ₹28L – ₹45L LPA.',
     growthPath: 'Data Analyst → Senior Analyst → Analytics Manager → Head of Analytics.',
     whyItFits: 'Suits operations, sales, finance, marketing, teaching, admin or any role that already works with reports.'
@@ -248,7 +248,7 @@ export const VERIFIED_CAREER_DATABASE = {
     pathway: 'Background in operations, support, QA or finance → Upskill in requirement gathering, process mapping, basic SQL, Agile and Scrum → Document one real business problem as a case study → Move into a Business Analyst role.',
     entranceExams: ['IIBA ECBA (Entry Certificate in Business Analysis) or CCBA', 'Scrum Product Owner certificate (optional)'],
     fees: 'IIBA Exam & Training: ₹15,000 – ₹35,000 total.',
-    institutes: ['International Institute of Business Analysis (IIBA)', 'Scrum Alliance', 'PathFinders BA Academy'],
+    institutes: ['International Institute of Business Analysis (IIBA)', 'Scrum Alliance', 'CareerCap BA Academy'],
     incomeRange: 'Starting BA: ₹7L – ₹13L LPA; Senior BA: ₹15L – ₹24L LPA; Product Owner / Head of BA: ₹30L – ₹50L LPA.',
     growthPath: 'Business Analyst → Senior Business Analyst → Product Owner or Product Manager → Head of Product or Business Analysis.',
     whyItFits: 'Suits operations, QA, customer support, finance, IT support.'
@@ -265,7 +265,7 @@ export const VERIFIED_CAREER_DATABASE = {
     pathway: 'Background in design, content, marketing or front-end work → Upskill in user research, wireframing, Figma and usability testing → Build 2 to 3 case studies showing your process → Move into a UX role.',
     entranceExams: ['Google UX Design Professional Certificate (Portfolio matters most)'],
     fees: 'Portfolio Courses & Tools: ₹12,000 – ₹30,000 total.',
-    institutes: ['Google Career Certificates', 'Interaction Design Foundation (IxDF)', 'PathFinders Design Studio'],
+    institutes: ['Google Career Certificates', 'Interaction Design Foundation (IxDF)', 'CareerCap Design Studio'],
     incomeRange: 'Starting UX Designer: ₹6.5L – ₹12L LPA; Senior UX Designer: ₹16L – ₹28L LPA; Head of Design: ₹35L – ₹65L LPA.',
     growthPath: 'UX Designer → Senior UX Designer → Lead or Principal Designer → Head of Design.',
     whyItFits: 'Suits graphic design, teaching, marketing, front-end development, content.'
@@ -282,7 +282,7 @@ export const VERIFIED_CAREER_DATABASE = {
     pathway: 'Background in sales, content or offline marketing → Upskill in SEO, paid ads, analytics (GA4), email and marketing automation → Run one live campaign (your own or a small business) and report results → Move into a digital marketing role.',
     entranceExams: ['Google Analytics (GA4) Certification', 'Google Ads Certifications', 'HubSpot Academy Certifications'],
     fees: 'Certifications are free; Ad campaign practice budget: ₹5,000 – ₹15,000.',
-    institutes: ['Google Skillshop', 'HubSpot Academy', 'Meta Blueprint', 'PathFinders Growth Labs'],
+    institutes: ['Google Skillshop', 'HubSpot Academy', 'Meta Blueprint', 'CareerCap Growth Labs'],
     incomeRange: 'Marketing Executive: ₹5L – ₹9L LPA; Growth/Performance Marketer: ₹12L – ₹22L LPA; Head of Marketing: ₹25L – ₹50L LPA.',
     growthPath: 'Marketing Executive → Growth or Performance Marketer → Marketing Manager → Head of Marketing.',
     whyItFits: 'Suits sales, media, content, traditional marketing, event management.'
@@ -299,7 +299,7 @@ export const VERIFIED_CAREER_DATABASE = {
     pathway: 'Background in a role that coordinates people, deadlines or budgets → Upskill in planning, risk, budgeting, stakeholder communication and tools such as Jira or MS Project → Document one project you led → Move into a project coordinator or manager role.',
     entranceExams: ['CAPM (entry level)', 'PMP (needs experience)', 'PRINCE2'],
     fees: 'PMI Membership & Exam: ₹25,000 – ₹45,000 total.',
-    institutes: ['Project Management Institute (PMI)', 'AXELOS (PRINCE2)', 'PathFinders PM Academy'],
+    institutes: ['Project Management Institute (PMI)', 'AXELOS (PRINCE2)', 'CareerCap PM Academy'],
     incomeRange: 'Project Coordinator: ₹7L – ₹12L LPA; Project Manager: ₹14L – ₹25L LPA; Head of PMO / Director: ₹30L – ₹60L LPA.',
     growthPath: 'Project Coordinator → Project Manager → Program Manager → Head of PMO or Director.',
     whyItFits: 'Suits engineering, construction, operations, teaching, defence, event management.'
@@ -316,7 +316,7 @@ export const VERIFIED_CAREER_DATABASE = {
     pathway: 'Background in teaching, training or HR → Upskill in learning design (ADDIE), e-learning tools such as Articulate, assessment design and learning analytics → Build a short e-learning course as a portfolio piece → Move into corporate L&D or EdTech.',
     entranceExams: ['ATD APTD', 'ATD CPTD'],
     fees: 'Courseware & Authoring Tools: ₹15,000 – ₹40,000 total.',
-    institutes: ['Association for Talent Development (ATD)', 'Articulate 360 Training', 'PathFinders EdTech Studio'],
+    institutes: ['Association for Talent Development (ATD)', 'Articulate 360 Training', 'CareerCap EdTech Studio'],
     incomeRange: 'Instructional Designer: ₹6L – ₹11L LPA; Senior L&D Specialist: ₹12L – ₹20L LPA; Head of Learning: ₹25L – ₹45L LPA.',
     growthPath: 'Instructional Designer → Senior L&D Specialist → L&D Manager → Head of Learning.',
     whyItFits: 'Suits teachers, trainers, HR, subject experts.'
@@ -333,7 +333,7 @@ export const VERIFIED_CAREER_DATABASE = {
     pathway: 'Background in accounting, banking or audit → Upskill in financial modelling, budgeting and forecasting, Power BI and basic Python → Build a model for a real or public company → Move into FP&A or risk analysis.',
     entranceExams: ['CMA', 'FRM (for risk)', 'CFA (optional, long-term)'],
     fees: 'Certification & Modeling Courses: ₹30,000 – ₹80,000 total.',
-    institutes: ['IMA (Institute of Management Accountants)', 'GARP (Global Association of Risk Professionals)', 'CFA Institute (Optional)', 'PathFinders Finance Lab'],
+    institutes: ['IMA (Institute of Management Accountants)', 'GARP (Global Association of Risk Professionals)', 'CFA Institute (Optional)', 'CareerCap Finance Lab'],
     incomeRange: 'Financial Analyst: ₹8L – ₹15L LPA; Senior Analyst / FP&A Manager: ₹18L – ₹30L LPA; Finance Controller / CFO Track: ₹40L – ₹80L+ LPA.',
     growthPath: 'Financial Analyst → Senior Analyst or FP&A Manager → Finance Controller or Head of FP&A → CFO track.',
     whyItFits: 'Suits accountants, CAs, bankers, auditors, credit analysts.'
@@ -350,7 +350,7 @@ export const VERIFIED_CAREER_DATABASE = {
     pathway: 'Background in web or backend development → Upskill in Python, LLM APIs, vector databases, RAG and FastAPI → Build 2 working apps, for example a document question-and-answer tool → Move into an AI developer role.',
     entranceExams: ['AWS Certified Machine Learning Engineer – Associate or Generative AI Developer – Professional', 'LangChain Certified Agent Engineer', 'Hugging Face Generative AI Development Specialization'],
     fees: 'Cloud Labs & Specialized Training: ₹15,000 – ₹45,000 total.',
-    institutes: ['DeepLearning.AI', 'Hugging Face', 'LangChain Academy', 'AWS Training', 'PathFinders AI Lab'],
+    institutes: ['DeepLearning.AI', 'Hugging Face', 'LangChain Academy', 'AWS Training', 'CareerCap AI Lab'],
     incomeRange: 'Starting AI Developer: ₹12L – ₹24L LPA; Senior/Lead AI Engineer: ₹28L – ₹55L LPA; AI Architect: ₹60L – ₹1 Cr+ LPA.',
     growthPath: 'Software Developer → AI Application Developer → Senior or Lead AI Engineer → AI Architect.',
     whyItFits: 'Suits web, backend or software developers only.'

@@ -29,7 +29,7 @@ export default function Navbar() {
               <path d="M8 2 L9.6 7.6 L8 14 L6.4 7.6 Z" fill="#d9a548" />
             </svg>
           </span>
-          <span>{t('nav.brand', {}, 'PathFinders')}</span>
+          <span>{t('nav.brand', {}, 'CareerCap')}</span>
         </Link>
 
         {/* Desktop Links */}

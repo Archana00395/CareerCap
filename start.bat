@@ -6,8 +6,8 @@ if not exist node_modules if not exist ..\node_modules (
   call npm install
   if errorlevel 1 goto :error
 )
-echo Starting PathFinders at http://localhost:3000
-start "PathFinders" /D "%~dp0frontend" cmd /k "npm run dev"
+echo Starting CareerCap at http://localhost:3000
+start "CareerCap" /D "%~dp0frontend" cmd /k "npm run dev"
 timeout /t 3 /nobreak >nul
 start "" http://localhost:3000
 exit /b 0

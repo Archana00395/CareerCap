@@ -1,6 +1,8 @@
 const fs = require('fs');
-const en = JSON.parse(fs.readFileSync('./pathfinders-next/lib/i18n/translations/en.json', 'utf8'));
-const hi = JSON.parse(fs.readFileSync('./pathfinders-next/lib/i18n/translations/hi.json', 'utf8'));
+const path = require('path');
+const translationsDir = path.join(__dirname, '..', 'lib', 'i18n', 'translations');
+const en = JSON.parse(fs.readFileSync(path.join(translationsDir, 'en.json'), 'utf8'));
+const hi = JSON.parse(fs.readFileSync(path.join(translationsDir, 'hi.json'), 'utf8'));
 
 function getVal(obj, path) {
   const parts = path.split('.');

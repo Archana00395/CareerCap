@@ -10,7 +10,7 @@
     "humanReviewRequired": []
   },
   "common": {
-    "appName": "PathFinders",
+    "appName": "CareerCap",
     "tagline": "സ്വപ്നങ്ങൾക്ക് ശരിയായ ദിശാബോധം നൽകുന്നു",
     "back": "പിന്നോട്ട്",
     "next": "മുന്നോട്ട്",
@@ -29,7 +29,7 @@
     "loggingOut": "Signing out?"
   },
   "navigation": {
-    "brand": "PathFinders",
+    "brand": "CareerCap",
     "trail": "യാത്രാപഥം",
     "kit": "ടൂൾകിറ്റ്",
     "routes": "പാതകൾ",
@@ -38,7 +38,7 @@
     "selectLanguage": "ഭാഷ"
   },
   "nav": {
-    "brand": "PathFinders",
+    "brand": "CareerCap",
     "trail": "യാത്രാപഥം",
     "kit": "ടൂൾകിറ്റ്",
     "routes": "പാതകൾ",
@@ -141,7 +141,7 @@
     "linkPrivacy": "സ്വകാര്യതാ നയം",
     "linkTerms": "നിബന്ധനകളും വ്യവസ്ഥകളും",
     "description": "നിങ്ങൾ ആരാണെന്നതിൽ നിന്ന് ആരംഭിക്കുന്ന എഐ കരിയർ കൗൺസിലിംഗ്, അല്ലാതെ മറ്റുള്ളവർ നിർദ്ദേശിക്കുന്ന ഒന്നല്ല.",
-    "copyright": "© 2026 PathFinders. All rights reserved.",
+    "copyright": "© 2026 CareerCap. All rights reserved.",
     "colProduct": "ഉൽപ്പന്നം",
     "colCompany": "സ്ഥാപനം",
     "colLegal": "നിയമപരം",
@@ -361,7 +361,7 @@
     "privacyHeading": "Student Ownership & Privacy First",
     "hasAccount": "My child has an account",
     "noAccount": "Doesn't have an account yet",
-    "emailLabel": "Child's Registered PathFinders Email",
+    "emailLabel": "Child's Registered CareerCap Email",
     "inviteButton": "Generate 7-Day Student Invite Link",
     "resend": "Resend Notification",
     "denied": "Request Not Approved"
@@ -369,7 +369,7 @@
   "academicBackground": {
     "badge": "Student Academic Background",
     "welcome": "Welcome, {name}! Map your academic coordinates.",
-    "description": "PathFinders uses your education level, year or class, and favorite subjects to recommend career routes that fit you.",
+    "description": "CareerCap uses your education level, year or class, and favorite subjects to recommend career routes that fit you.",
     "educationPrompt": "1. Where are you currently studying?",
     "personalPrompt": "2. Personal Details & Institution",
     "age": "Age",

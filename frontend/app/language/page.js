@@ -54,7 +54,7 @@ export default function LanguageSelectionPage() {
               <path d="M8 2 L9.6 7.6 L8 14 L6.4 7.6 Z" fill="#d9a548" />
             </svg>
           </span>
-          <span className="tracking-tight">{t('nav.brand', {}, 'PathFinders')}</span>
+          <span className="tracking-tight">{t('nav.brand', {}, 'CareerCap')}</span>
         </Link>
 
         <Link
@@ -78,7 +78,7 @@ export default function LanguageSelectionPage() {
             <div className="flex items-center justify-between gap-2 mb-3">
               <span className="font-mono text-[0.72rem] tracking-widest uppercase text-brass-bright font-bold flex items-center gap-1.5">
                 <Sparkles className="h-3.5 w-3.5" />
-                {t('switcher.step', {}, 'Step 1: Language Selection')} • {t('common.appName', {}, 'PathFinders')}
+                {t('switcher.step', {}, 'Step 1: Language Selection')} • {t('common.appName', {}, 'CareerCap')}
               </span>
               <span className="font-mono text-xs text-fog/60">33%</span>
             </div>
@@ -173,7 +173,7 @@ export default function LanguageSelectionPage() {
 
       {/* Footer */}
       <footer className="relative z-10 text-center py-6 font-mono text-xs text-fog/40">
-        PathFinders • © 2026 • AI Career Guidance
+        CareerCap • © 2026 • AI Career Guidance
       </footer>
     </div>
   );

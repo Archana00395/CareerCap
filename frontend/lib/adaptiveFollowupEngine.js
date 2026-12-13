@@ -1,4 +1,4 @@
-// PATHFINDERS Adaptive Follow-up Question Engine
+// CAREERCAP Adaptive Follow-up Question Engine
 // Takes Rapid Fire signals and synthesizes tailored follow-up questions for the Detailed Questionnaire
 
 /**

@@ -52,7 +52,7 @@ export default function CareerCardTemplate({ career, initialLang }) {
 
     // 1. Saved career status from localStorage
     try {
-      const savedRaw = localStorage.getItem('pathfinders_saved_careers');
+      const savedRaw = localStorage.getItem('careercap_saved_careers');
       if (savedRaw) {
         const savedList = JSON.parse(savedRaw);
         if (Array.isArray(savedList) && savedList.includes(career?.slug)) {
@@ -79,7 +79,7 @@ export default function CareerCardTemplate({ career, initialLang }) {
   // Toggle "Save to my list"
   const handleToggleSave = () => {
     try {
-      const savedRaw = localStorage.getItem('pathfinders_saved_careers');
+      const savedRaw = localStorage.getItem('careercap_saved_careers');
       let savedList = savedRaw ? JSON.parse(savedRaw) : [];
       if (!Array.isArray(savedList)) savedList = [];
 
@@ -93,7 +93,7 @@ export default function CareerCardTemplate({ career, initialLang }) {
         nextSaved = true;
         showToast(`Saved ${career.title} to your list!`);
       }
-      localStorage.setItem('pathfinders_saved_careers', JSON.stringify(savedList));
+      localStorage.setItem('careercap_saved_careers', JSON.stringify(savedList));
       setIsSaved(nextSaved);
     } catch (e) {
       console.warn('Error saving career:', e);
@@ -103,8 +103,8 @@ export default function CareerCardTemplate({ career, initialLang }) {
   // Open roadmap button action
   const handleOpenRoadmap = () => {
     try {
-      localStorage.setItem('pathfinders_selected_roadmap_career', career.title);
-      localStorage.setItem('pathfinders_selected_roadmap_slug', career.slug);
+      localStorage.setItem('careercap_selected_roadmap_career', career.title);
+      localStorage.setItem('careercap_selected_roadmap_slug', career.slug);
       showToast(`Selected ${career.title}! Opening your roadmap...`);
       setTimeout(() => {
         router.push(`/student-dashboard?tab=roadmap&career=${career.slug}`);

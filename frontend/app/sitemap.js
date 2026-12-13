@@ -2,7 +2,7 @@ import { LANGUAGES } from '@/lib/i18n/languages';
 import { getAllCareerCards } from '@/lib/careerCardsData';
 
 export default function sitemap() {
-  const baseUrl = process.env.NEXT_PUBLIC_SITE_URL || 'https://pathfinders.ai';
+  const baseUrl = (process.env.NEXT_PUBLIC_SITE_URL || 'http://localhost:3000').replace(/\/$/, '');
 
   const publicRoutes = [
     '',

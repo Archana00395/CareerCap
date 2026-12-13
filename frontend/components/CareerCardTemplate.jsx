@@ -167,8 +167,8 @@ export default function CareerCardTemplate({ career, initialLang }) {
   // Open roadmap button action
   const handleOpenRoadmap = () => {
     try {
-      localStorage.setItem('pathfinders_selected_roadmap_career', displayCareer.title);
-      localStorage.setItem('pathfinders_selected_roadmap_slug', displayCareer.slug);
+      localStorage.setItem('careercap_selected_roadmap_career', displayCareer.title);
+      localStorage.setItem('careercap_selected_roadmap_slug', displayCareer.slug);
       showToast(`Selected ${displayCareer.title}! Opening your roadmap...`);
       setTimeout(() => {
         router.push(`/student-dashboard?tab=roadmap&career=${displayCareer.slug}`);

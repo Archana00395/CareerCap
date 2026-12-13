@@ -1,7 +1,8 @@
 const fs = require('fs');
 const path = require('path');
 
-const en = JSON.parse(fs.readFileSync('./pathfinders-next/lib/i18n/translations/en.json', 'utf8'));
+const translationsDir = path.join(__dirname, '..', 'lib', 'i18n', 'translations');
+const en = JSON.parse(fs.readFileSync(path.join(translationsDir, 'en.json'), 'utf8'));
 
 function getVal(obj, p) {
   const parts = p.split('.');
@@ -33,7 +34,7 @@ console.log('Total leaf keys in en.json:', enLeaves.length);
 const allLangs = ['en', 'hi', 'bn', 'or', 'te', 'mr', 'gu', 'ur', 'kn', 'ml'];
 
 for (const lang of allLangs) {
-  const filePath = `./pathfinders-next/lib/i18n/translations/${lang}.json`;
+  const filePath = path.join(translationsDir, `${lang}.json`);
   const dict = JSON.parse(fs.readFileSync(filePath, 'utf8'));
   const missing = enLeaves.filter(k => getVal(dict, k) === undefined || getVal(dict, k) === '');
   const identical = enLeaves.filter(k => {

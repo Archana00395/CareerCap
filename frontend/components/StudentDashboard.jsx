@@ -216,8 +216,8 @@ export default function StudentDashboardComponent() {
       if (updated) setUserProfile(updated);
     };
 
-    window.addEventListener('pathfinders_profile_updated', handleProfileUpdated);
-    return () => window.removeEventListener('pathfinders_profile_updated', handleProfileUpdated);
+    window.addEventListener('careercap_profile_updated', handleProfileUpdated);
+    return () => window.removeEventListener('careercap_profile_updated', handleProfileUpdated);
   }, []);
 
   const fullName = userProfile.fullName || [userProfile.firstName, userProfile.middleName, userProfile.lastName].filter(Boolean).join(' ') || 'Vani Sharma';
@@ -313,13 +313,13 @@ export default function StudentDashboardComponent() {
   useEffect(() => {
     if (typeof window === 'undefined') return;
     const uid = userProfileService.getActiveUserId();
-    const userAssessmentKey = `pathfinders_student_assessment_${uid}`;
+    const userAssessmentKey = `careercap_student_assessment_${uid}`;
 
     try {
       let raw = localStorage.getItem(userAssessmentKey);
       if (!raw) {
         // Fallback only if this is an existing legacy session with valid matching answers
-        const legacyRaw = localStorage.getItem('pathfinders_student_assessment');
+        const legacyRaw = localStorage.getItem('careercap_student_assessment');
         const profile = userProfileService.getProfile();
         if (legacyRaw && (profile?.assessmentCompleted || (profile?.assessmentAnswers && Object.keys(profile.assessmentAnswers).length > 0))) {
           raw = legacyRaw;
@@ -451,14 +451,14 @@ export default function StudentDashboardComponent() {
   const [theme, setTheme] = useState('dark');
 
   useEffect(() => {
-    const savedTheme = localStorage.getItem('pathfinders_theme') || 'dark';
+    const savedTheme = localStorage.getItem('careercap_theme') || 'dark';
     setTheme(savedTheme);
   }, []);
 
   const toggleTheme = (newTheme) => {
     const target = newTheme || (theme === 'dark' ? 'light' : 'dark');
     setTheme(target);
-    localStorage.setItem('pathfinders_theme', target);
+    localStorage.setItem('careercap_theme', target);
     showToast(`Switched to ${target === 'dark' ? '🌙 Dark Mode' : '☀️ Light Mode'}`);
   };
 
@@ -621,7 +621,7 @@ export default function StudentDashboardComponent() {
       setChatbotKeywords(chatData.keywords);
     }
     if (typeof window !== 'undefined') {
-      localStorage.setItem('pathfinders_chatbot_completed', 'true');
+      localStorage.setItem('careercap_chatbot_completed', 'true');
     }
     userProfileService.saveChatbotResult(chatData);
     showToast('🎉 Career Matches UNLOCKED! Calibrated across Assessment, Rapid Fire, and your Counsellor chat.');
@@ -681,7 +681,7 @@ export default function StudentDashboardComponent() {
     if (typeof window === 'undefined') return;
     try {
       const uid = userProfileService.getActiveUserId();
-      const userKey = `pathfinders_student_assessment_${uid}`;
+      const userKey = `careercap_student_assessment_${uid}`;
       const payload = {
         answers,
         sliderAnswers,
@@ -692,7 +692,7 @@ export default function StudentDashboardComponent() {
         traitStats,
       };
       localStorage.setItem(userKey, JSON.stringify(payload));
-      localStorage.setItem('pathfinders_student_assessment', JSON.stringify(payload));
+      localStorage.setItem('careercap_student_assessment', JSON.stringify(payload));
     } catch {
       // ignore storage errors
     }
@@ -782,10 +782,10 @@ export default function StudentDashboardComponent() {
     if (typeof window !== 'undefined') {
       try {
         const uid = userProfileService.getActiveUserId();
-        localStorage.removeItem(`pathfinders_student_assessment_${uid}`);
-        localStorage.removeItem('pathfinders_student_assessment');
-        localStorage.removeItem(`pathfinders_chatbot_completed_${uid}`);
-        localStorage.removeItem('pathfinders_chatbot_completed');
+        localStorage.removeItem(`careercap_student_assessment_${uid}`);
+        localStorage.removeItem('careercap_student_assessment');
+        localStorage.removeItem(`careercap_chatbot_completed_${uid}`);
+        localStorage.removeItem('careercap_chatbot_completed');
       } catch (e) {}
     }
     userProfileService.saveProfile({
@@ -853,7 +853,7 @@ export default function StudentDashboardComponent() {
           </button>
           <span className="font-serif font-bold text-white flex items-center gap-2 text-base">
             <span className="h-6 w-6 rounded-full bg-[#C5922E]/20 border border-[#C5922E] flex items-center justify-center text-xs text-[#D4A034]">🧭</span>
-            <span>PathFinders</span>
+            <span>CareerCap</span>
           </span>
         </div>
         <div className="flex items-center gap-2">
@@ -910,7 +910,7 @@ export default function StudentDashboardComponent() {
                 </svg>
               </span>
               <div>
-                <span className="font-serif font-bold text-base text-white group-hover:text-[#D4A034] transition-colors tracking-wide">PathFinders</span>
+                <span className="font-serif font-bold text-base text-white group-hover:text-[#D4A034] transition-colors tracking-wide">CareerCap</span>
                 <span className="block text-[0.58rem] font-mono text-slate-400 uppercase tracking-widest">{t('studentDashboard.title', {}, 'Student Expedition Dashboard')}</span>
               </div>
             </Link>
@@ -2153,7 +2153,7 @@ export default function StudentDashboardComponent() {
                   <p className={`text-sm leading-relaxed ${isDark ? 'text-slate-300' : 'text-stone-600'}`}>
                     {!isAcademicCompleted ? (
                       <>
-                        Please complete your academic background first so PathFinders can calibrate your profile with the proper education track and difficulty coordinates.
+                        Please complete your academic background first so CareerCap can calibrate your profile with the proper education track and difficulty coordinates.
                       </>
                     ) : (
                       <>
@@ -3703,7 +3703,7 @@ export default function StudentDashboardComponent() {
                             <span className="font-bold text-white">Stored Chat Threads</span>
                             <span className="font-mono text-slate-400 text-[0.7rem]">14 Sessions</span>
                           </div>
-                          <p className="text-[0.72rem] text-slate-400">All your interactions with the PathFinders AI counselor are stored locally for continuous career guidance context.</p>
+                          <p className="text-[0.72rem] text-slate-400">All your interactions with the CareerCap AI counselor are stored locally for continuous career guidance context.</p>
                         </div>
                         <div className="flex gap-3">
                           <button onClick={() => showToast('Chat summary exported as PDF!')} className="py-2.5 px-4 rounded-xl bg-[#D4A034] text-slate-950 font-bold font-mono text-xs">Export Chat Summary (PDF)</button>
@@ -3835,7 +3835,7 @@ export default function StudentDashboardComponent() {
                             <span>🎨</span> Theme &amp; Visual Style
                           </h4>
                           <p className="text-slate-400 text-xs mt-1">
-                            Choose between dark mode and light mode across PathFinders.
+                            Choose between dark mode and light mode across CareerCap.
                           </p>
                         </div>
 
@@ -3904,7 +3904,7 @@ export default function StudentDashboardComponent() {
                             <span>{t('settings.language', {}, 'Language & Script')}</span>
                           </h4>
                           <p className="text-xs text-slate-400 mt-1 font-body">
-                            {t('settings.languageHelp', {}, 'Select the language you want across PathFinders. Changes apply immediately and are saved to your profile.')}
+                            {t('settings.languageHelp', {}, 'Select the language you want across CareerCap. Changes apply immediately and are saved to your profile.')}
                           </p>
                         </div>
 
@@ -3980,7 +3980,7 @@ export default function StudentDashboardComponent() {
 
                 {/* Modal Footer */}
                 <div className="px-6 py-3 border-t border-slate-800 bg-[#0B1322] flex justify-between items-center shrink-0 text-xs">
-                  <span className="text-slate-400 font-mono">PathFinders v2.6 • Active Session</span>
+                  <span className="text-slate-400 font-mono">CareerCap v2.6 • Active Session</span>
                   <button
                     type="button"
                     onClick={() => {

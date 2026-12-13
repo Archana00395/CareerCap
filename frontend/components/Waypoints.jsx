@@ -93,7 +93,7 @@ export default function Waypoints() {
             {t(
               'waypoints.subtitle',
               {},
-              'No generic quiz. PathFinders builds a picture of you camp by camp, checking its understanding with you at every stop.'
+              'No generic quiz. CareerCap builds a picture of you camp by camp, checking its understanding with you at every stop.'
             )}
           </p>
         </div>

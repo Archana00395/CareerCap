@@ -14,17 +14,17 @@ export async function generateMetadata({ params }) {
 
   if (!career) {
     return {
-      title: 'Career Not Found | PathFinders',
+      title: 'Career Not Found | CareerCap',
       description: 'The requested career pathway is not available.',
       robots: { index: false, follow: false },
     };
   }
 
   const isDraft = career.reviewStatus === 'draft';
-  const siteUrl = process.env.NEXT_PUBLIC_SITE_URL || 'https://pathfinders.ai';
+  const siteUrl = (process.env.NEXT_PUBLIC_SITE_URL || 'http://localhost:3000').replace(/\/$/, '');
 
   return {
-    title: `${career.title} Career Card | PathFinders`,
+    title: `${career.title} Career Card | CareerCap`,
     description: career.summary || career.tagline,
     keywords: [
       career.title,

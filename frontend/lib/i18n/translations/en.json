@@ -8,8 +8,8 @@
     "humanReviewRequired": []
   },
   "common": {
-    "appName": "PathFinders",
-    "tagline": "Where Dreams Meet Direction",
+    "appName": "CareerCap",
+    "tagline": "No Cap About Your Career",
     "back": "Back",
     "next": "Next",
     "continue": "Continue",
@@ -27,7 +27,7 @@
     "loggingOut": "Signing out?"
   },
   "navigation": {
-    "brand": "PathFinders",
+    "brand": "CareerCap",
     "trail": "The trail",
     "kit": "The kit",
     "routes": "Routes",
@@ -36,7 +36,7 @@
     "selectLanguage": "Language"
   },
   "nav": {
-    "brand": "PathFinders",
+    "brand": "CareerCap",
     "trail": "The trail",
     "kit": "The kit",
     "routes": "Routes",
@@ -49,7 +49,7 @@
     "titlePart1": "Where",
     "titleHighlight": "dreams",
     "titlePart2": "meet direction.",
-    "description": "PathFinders reads your academics, interests, and personality, then talks it through with you — so the career path you choose is actually yours.",
+    "description": "CareerCap reads your academics, interests, and personality, then talks it through with you — so the career path you choose is actually yours.",
     "ctaPrimary": "Begin the ascent",
     "ctaSecondary": "See the map",
     "badgeEst": "EST. 2026 № 001"
@@ -57,7 +57,7 @@
   "waypoints": {
     "eyebrow": "The route",
     "title": "Four waypoints from confusion to clarity.",
-    "subtitle": "No generic quiz. PathFinders builds a picture of you camp by camp, checking its understanding with you at every stop.",
+    "subtitle": "No generic quiz. CareerCap builds a picture of you camp by camp, checking its understanding with you at every stop.",
     "wp1Elev": "WAYPOINT 01 — START",
     "wp1Title": "Tell us about you",
     "wp1Body": "Academic record, personal background, and where you're starting from — the map's first pin.",
@@ -117,7 +117,7 @@
   },
   "postcard": {
     "quote": "I didn't need another quiz that called me an 'ENFP creative type.' I needed something to ask why I actually kept opening those biology tabs at 1am.",
-    "author": "— A PathFinders student, three months before choosing her major"
+    "author": "— A CareerCap student, three months before choosing her major"
   },
   "trailhead": {
     "badge": "Start Your Trail Today",
@@ -138,7 +138,7 @@
     "linkContact": "Contact",
     "linkPrivacy": "Privacy",
     "linkTerms": "Terms",
-    "copyright": "© 2026 PathFinders. Where dreams meet direction.",
+    "copyright": "© 2026 CareerCap. No Cap About Your Career.",
     "tagline": "Made for students and professionals everywhere.",
     "languageLabel": "Choose Language"
   },
@@ -165,7 +165,7 @@
     "alreadyAccount": "Already have an account?",
     "signInLink": "Sign in here",
     "returnHome": "Return to Home",
-    "consentLabel": "I consent to PathFinders processing my academic and career assessment details to provide personalized AI career counselling.",
+    "consentLabel": "I consent to CareerCap processing my academic and career assessment details to provide personalized AI career counselling.",
     "termsLabel": "I have read and agree to the Terms of Service and Privacy Policy.",
     "consentRequired": "You must agree to the processing consent to proceed.",
     "termsRequired": "You must accept the terms of service to create your profile."
@@ -227,13 +227,13 @@
   "settings": {
     "title": "Account & Preferences",
     "language": "Language & Script",
-    "languageHelp": "Select the language you want across PathFinders. Changes apply immediately and are saved to your profile.",
+    "languageHelp": "Select the language you want across CareerCap. Changes apply immediately and are saved to your profile.",
     "theme": "Theme & Appearance",
     "notifications": "Alert Preferences",
     "privacy": "Privacy & Sharing"
   },
   "chatbot": {
-    "title": "PathFinders AI Career Mentor",
+    "title": "CareerCap AI Career Mentor",
     "placeholder": "Ask about careers, subject choices, colleges...",
     "send": "Send Message",
     "suggestedPrompt1": "What subjects should I focus on for AI Engineering?",
@@ -344,7 +344,7 @@
     "privacyHeading": "Student Ownership & Privacy First",
     "hasAccount": "My child has an account",
     "noAccount": "Doesn't have an account yet",
-    "emailLabel": "Child's Registered PathFinders Email",
+    "emailLabel": "Child's Registered CareerCap Email",
     "inviteButton": "Generate 7-Day Student Invite Link",
     "resend": "Resend Notification",
     "denied": "Request Not Approved"
@@ -352,7 +352,7 @@
   "academicBackground": {
     "badge": "Student Academic Background",
     "welcome": "Welcome, {name}! Map your academic coordinates.",
-    "description": "PathFinders uses your education level, year or class, and favorite subjects to recommend career routes that fit you.",
+    "description": "CareerCap uses your education level, year or class, and favorite subjects to recommend career routes that fit you.",
     "educationPrompt": "1. Where are you currently studying?",
     "personalPrompt": "2. Personal Details & Institution",
     "age": "Age",

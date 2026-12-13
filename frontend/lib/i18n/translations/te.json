@@ -13,7 +13,7 @@
     ]
   },
   "common": {
-    "appName": "PathFinders",
+    "appName": "CareerCap",
     "tagline": "కలలు దిశను కనుగొనే చోటు",
     "back": "వెనుకకు",
     "next": "తదుపరి",
@@ -32,7 +32,7 @@
     "loggingOut": "Signing out?"
   },
   "navigation": {
-    "brand": "PathFinders",
+    "brand": "CareerCap",
     "trail": "మార్గం",
     "kit": "టూల్‌కిట్",
     "routes": "రూట్లు",
@@ -41,7 +41,7 @@
     "selectLanguage": "భాష"
   },
   "nav": {
-    "brand": "PathFinders",
+    "brand": "CareerCap",
     "trail": "మార్గం",
     "kit": "టూల్‌కిట్",
     "routes": "రూట్లు",
@@ -143,7 +143,7 @@
     "linkContact": "సంప్రదించండి",
     "linkPrivacy": "గోప్యతా విధానం",
     "linkTerms": "నిబంధనలు",
-    "copyright": "© 2026 PathFinders. కలలు దిశను కనుగొనే చోటు.",
+    "copyright": "? 2026 CareerCap. No Cap About Your Career.",
     "tagline": "విద్యార్థులు మరియు ఉద్యోగులందరి కోసం రూపొందించబడింది.",
     "languageLabel": "భాషను ఎంచుకోండి"
   },
@@ -349,7 +349,7 @@
     "privacyHeading": "Student Ownership & Privacy First",
     "hasAccount": "My child has an account",
     "noAccount": "Doesn't have an account yet",
-    "emailLabel": "Child's Registered PathFinders Email",
+    "emailLabel": "Child's Registered CareerCap Email",
     "inviteButton": "Generate 7-Day Student Invite Link",
     "resend": "Resend Notification",
     "denied": "Request Not Approved"
@@ -357,7 +357,7 @@
   "academicBackground": {
     "badge": "Student Academic Background",
     "welcome": "Welcome, {name}! Map your academic coordinates.",
-    "description": "PathFinders uses your education level, year or class, and favorite subjects to recommend career routes that fit you.",
+    "description": "CareerCap uses your education level, year or class, and favorite subjects to recommend career routes that fit you.",
     "educationPrompt": "1. Where are you currently studying?",
     "personalPrompt": "2. Personal Details & Institution",
     "age": "Age",
