@@ -1,5 +1,7 @@
 # CareerCap
 
+AI Career Guidance Platform
+
 Career exploration and guidance app built with Next.js 15 and React 19. The frontend and its Next.js API routes live in `frontend/`; model integration lives in `backend/`.
 
 ## Run locally on Windows
